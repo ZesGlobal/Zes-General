@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kuiz Bumi Tahun 4</title>
-<meta name="claude:search" content="Kuiz interaktif Sains Tahun 4 KSSR Semakan, Unit 9 Bumi. Murid menjawab 18 soalan tentang graviti, putaran dan peredaran Bumi, termasuk memutar Bumi dan menggerakkan Matahari, lalu melihat penerangan dan markah. Halaman kuning ceria dengan ilustrasi Bumi dan Matahari. Year 4 science quiz on Earth, gravity, rotation and revolution.">
+<meta name="claude:search" content="Kuiz interaktif Sains Tahun 4 KSSR Semakan, Unit 9 Bumi. Murid menjawab 18 soalan tentang graviti, putaran dan peredaran Bumi, termasuk memutar Bumi dan menggerakkan Matahari, sambil mengumpul mata, kombo, bintang dan lencana dengan kesan bunyi. Latar langit bergambar berubah dari pagi ke petang. Year 4 science quiz on Earth, gravity, rotation and revolution.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@500;700;800&display=swap">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffcf33,#12336b);--ink:light-dark(#10233f,#f4f7ff);--card:light-dark(#fff,#0b2148);
+--bg:light-dark(#6cc6ff,#0a1f4d);--ink:light-dark(#10233f,#f4f7ff);--card:light-dark(#fff,#0b2148);
 --soft:light-dark(#e9f1ff,#183a75);--line:light-dark(#7f93b3,#6b8ac0);--blue:light-dark(#0b50b8,#ffd84a);--onblue:light-dark(#fff,#10233f);
 --ok:light-dark(#0b7245,#7be3ae);--okbg:light-dark(#dcf6e8,#0f4636);--no:light-dark(#b3261e,#ffb0a6);--nobg:light-dark(#ffe6e1,#5a2430)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -64,9 +64,42 @@ input[type=range]{width:100%;height:44px;accent-color:var(--blue);margin:0;displ
 .rev{padding:0;margin:14px 0 0;list-style:none}.rev li{padding:14px 0;border-top:1px solid var(--line)}.rev p+p{margin-top:4px}
 .spin{animation:spin 24s linear infinite}@keyframes spin{from{transform:translateX(-400px)}to{transform:translateX(0)}}
 @media(prefers-reduced-motion:reduce){.spin{animation:none}}
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:light-dark(linear-gradient(#2f9df4,#8fdcff 65%,#fff0b8),linear-gradient(#071640,#123c86 65%,#1d6a9c))}
+#bg .dusk{position:absolute;inset:0;background:light-dark(linear-gradient(#2a62c9,#ff9a76 62%,#ffd36b),linear-gradient(#040d2b,#28407f 62%,#a3546b));opacity:var(--p,0);transition:opacity 1s}
+#bg .sun{position:absolute;width:clamp(80px,12vw,150px);left:calc(4% + var(--p,0)*80%);top:calc(42% - (1 - (2*var(--p,0) - 1)*(2*var(--p,0) - 1))*38%);transition:left 1s,top 1s}
+#bg .land{position:absolute;bottom:0;left:0;width:100%;height:42%}
+#bg .cl{position:absolute;width:clamp(110px,17vw,230px);animation:drift 16s ease-in-out infinite alternate}
+#bg .st{position:absolute;inset:0;width:100%;height:60%}#bg .st g{fill:light-dark(transparent,#fff)}
+@keyframes drift{to{transform:translateX(36px)}}
+.panel{background:var(--card);border-radius:26px;padding:clamp(18px,3.5vw,30px)}
+.hero{margin-bottom:14px;border:5px solid #fff}
+.how{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 20px;font-weight:700}.how span,.hud span{display:inline-flex;align-items:center;gap:6px}
+.ic{width:24px;flex:none}
+.hud{background:var(--card);border-radius:20px;padding:10px 12px 16px;margin-bottom:14px;font-weight:800}
+.hud .top{margin-bottom:16px;gap:12px}.hud .top>*{flex:none;white-space:nowrap}.hud .top .push{margin-left:auto}.hud .bar{margin:0 16px;background:var(--soft)}
+.bar i{background:linear-gradient(90deg,#f0442e,#ffb52e);transition:width .5s}.bar .rk{width:44px;top:-9px;margin-left:-18px}
+.mute{padding:6px 10px!important;min-width:44px;display:grid;place-items:center}
+.pts{font:700 24px/1 "Baloo 2",sans-serif;font-variant-numeric:tabular-nums}
+.opts button:not(:disabled):hover,.modes button:hover{transform:translateY(-2px)}button{transition:transform .12s}button:not(:disabled):active{transform:scale(.97)}
+.fb{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center}.fb .as{width:84px}.fb .plus{font:700 26px/1.1 "Baloo 2",sans-serif;color:var(--ok)}
+.fb h3{font-size:24px}
+.pop{animation:pop .45s cubic-bezier(.3,1.7,.5,1)}@keyframes pop{from{transform:scale(.6)}}
+.shake{animation:shake .4s}@keyframes shake{25%{transform:translateX(-7px)}60%{transform:translateX(6px)}}
+.win{text-align:center}.win .as{width:120px;margin:auto}.stars{display:flex;justify-content:center;gap:6px;margin:6px 0}.stars svg{width:62px}.stars svg:nth-child(2){width:78px}
+.off{opacity:.28;filter:grayscale(1)}
+.bad{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0 22px}.bad div{background:var(--soft);border-radius:16px;padding:14px;text-align:center;font-weight:800}.bad svg{width:58px;margin:0 auto 6px}.bad small{display:block;font-size:14px;font-weight:500}
+.cf{position:fixed;top:-20px;width:11px;height:16px;border-radius:3px;pointer-events:none;z-index:9;animation:fall 2.2s ease-in forwards}@keyframes fall{to{transform:translate(var(--x),108vh) rotate(var(--r))}}
+@media(max-width:560px){.fb .as{width:62px}.hud .top{gap:6px}.hud .top button{padding-inline:8px;font-size:14px}.hud span{gap:3px}.hud span .ic{width:18px}.pts{font-size:20px}.kw{position:absolute;opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<div id="bg" aria-hidden="true"><div class="dusk"></div>
+<svg class="st" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid slice"><g fill="#fff"><circle cx="60" cy="70" r="3"/><circle cx="180" cy="180" r="2"/><circle cx="290" cy="50" r="2.5"/><circle cx="420" cy="130" r="2"/><circle cx="560" cy="60" r="3"/><circle cx="690" cy="170" r="2"/><circle cx="800" cy="60" r="2.5"/><circle cx="930" cy="140" r="3"/><circle cx="110" cy="320" r="2"/><circle cx="880" cy="300" r="2"/></g></svg>
+<svg class="sun" viewBox="0 0 100 100"><circle cx="50" cy="50" r="49" fill="#ffd84a" opacity=".35"/><circle cx="50" cy="50" r="36" fill="#ffe26b"/></svg>
+<svg class="cl" style="left:2%;top:13%" viewBox="0 0 200 90"><path d="M35 82a28 28 0 0 1 4-56 46 46 0 0 1 82-6 34 34 0 0 1 48 28 18 18 0 0 1-4 34z" fill="#fff" opacity=".88"/></svg>
+<svg class="cl" style="right:3%;top:30%;animation-duration:22s" viewBox="0 0 200 90"><path d="M35 82a28 28 0 0 1 4-56 46 46 0 0 1 82-6 34 34 0 0 1 48 28 18 18 0 0 1-4 34z" fill="#fff" opacity=".75"/></svg>
+<svg class="land" viewBox="0 0 1000 400" preserveAspectRatio="none"><path d="M0 170Q130 20 270 130T520 90T760 110T1000 60V400H0z" fill="#3f8fb0"/><path d="M0 230Q200 110 420 210T1000 150V400H0z" fill="#3aa873"/><path d="M0 310Q260 210 540 290T1000 250V400H0z" fill="#23834f"/></svg></div>
 <main id="app"></main>
 <script>
 {
@@ -127,18 +160,38 @@ const Q=[
 const by=Object.fromEntries(Q.map(q=>[q.id,q]));
 const app=document.getElementById('app');
 let S={view:'start'};
+/* ---------- Ganjaran, bunyi, simpanan ---------- */
+const store={get(k){try{return JSON.parse(localStorage.getItem('kuizbumi-'+k))}catch{return null}},set(k,v){try{localStorage.setItem('kuizbumi-'+k,JSON.stringify(v))}catch{}}};
+let mute=!!store.get('mute'),ac;
+const tune={tap:[[620,0,.05]],ok:[[523,0,.12],[659,.09,.12],[784,.18,.12],[1047,.27,.3]],combo:[[659,0,.1],[784,.08,.1],[1047,.16,.1],[1319,.24,.1],[1568,.32,.35]],no:[[330,0,.18],[247,.17,.34]],end:[[523,0,.14],[523,.15,.14],[523,.3,.14],[698,.45,.3],[880,.72,.18],[1047,.9,.6]]};
+function play(name){if(mute)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume?.()?.catch?.(()=>{});
+ for(const [f,at,len] of tune[name]){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+at+.02;o.type=name==='no'?'sine':'triangle';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(name==='tap'?.07:.22,t+.015);g.gain.exponentialRampToValueAtTime(.0001,t+len);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+len+.03)}}catch{}}
+function confetti(n){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;for(let i=0;i<n;i++){const c=document.createElement('i');c.className='cf';c.style.cssText=`left:${Math.random()*100}%;background:${['#f0442e','#ffd84a','#1b78dd','#2fa866','#fff'][i%5]};--x:${Math.random()*120-60}px;--r:${Math.random()*900}deg;animation-delay:${Math.random()*.4}s`;c.addEventListener('animationend',()=>c.remove());document.body.append(c)}}
+const star=c=>`<svg class="${c||'ic'}" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l5.2 11.2L37 15.700l-8.700 8.400L30.500 36 20 30 9.500 36l2.200-11.900L3 15.700l11.800-1.500z" fill="#ffc928" stroke="#c77700" stroke-width="2" stroke-linejoin="round"/></svg>`;
+const flame='<svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M21 2q2 9 9 15t4 13-14 8-15-9 5-15q1 5 4 6 0-10 7-18z" fill="#f0442e"/><path d="M20 20q8 7 5 13t-10 0 5-13z" fill="#ffd84a"/></svg>';
+const rocket='<svg class="rk" viewBox="0 0 60 40" aria-hidden="true"><path d="M14 13L0 20l14 7z" fill="#ffb52e"/><path d="M14 10L8 2h12l8 9zM14 30l-6 8h12l8-9z" fill="#f0442e"/><path d="M12 9h24q16 2 22 11-6 9-22 11H12z" fill="#fff" stroke="#24406e" stroke-width="2.500"/><circle cx="36" cy="20" r="5.500" fill="#1b78dd" stroke="#24406e" stroke-width="2"/></svg>';
+const astro=happy=>`<svg class="as" viewBox="0 0 100 110" aria-hidden="true"><path d="${happy?'M26 74L8 52M74 74l18-22':'M26 74L12 96M74 74l14 22'}" stroke="#dfe8f7" stroke-width="14" stroke-linecap="round"/><rect x="24" y="62" width="52" height="44" rx="16" fill="#fff" stroke="#7f93b3" stroke-width="2.500"/><rect x="38" y="80" width="24" height="14" rx="4" fill="#f0442e"/><circle cx="50" cy="38" r="35" fill="#fff" stroke="#7f93b3" stroke-width="2.500"/><rect x="23" y="18" width="54" height="40" rx="19" fill="#174a9c"/><circle cx="39" cy="36" r="4.500" fill="#fff"/><circle cx="61" cy="36" r="4.500" fill="#fff"/><path d="${happy?'M40 45q10 10 20 0':'M42 50q8-6 16 0'}" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/></svg>`;
+const medal=(c,b)=>`<svg viewBox="0 0 60 70" aria-hidden="true"><path d="M16 38l-6 30 13-7 7 7 7-7 13 7-6-30z" fill="#f0442e"/><circle cx="30" cy="28" r="26" fill="${c}"/><circle cx="30" cy="28" r="20" fill="#fff" opacity=".92"/><g transform="translate(18 16) scale(.6)">${b}</g></svg>`;
+const muteBtn=()=>`<button class="mute" id="mute" aria-pressed="${!mute}" aria-label="Bunyi"><svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15v10h7l10 8V7l-10 8z" fill="currentColor"/>${mute?'<path d="M28 15l9 10M37 15l-9 10"/>':'<path d="M28 14q5 6 0 12M33 9q9 11 0 22"/>'}</svg></button>`;
+const names={all:'Semua soalan',g:G,p:P};
+const badges=()=>{const all=l=>l.every(q=>S.ans[q.id]),k=(p)=>Q.filter(q=>q.id[0]===p),m=S.mode,L=[];
+ if(m!=='p')L.push(['Wira Graviti','Semua soalan graviti betul',all(k('g')),'#2fa866','<path d="M20 2v28M8 20l12 14 12-14" fill="none" stroke="#167a45" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>']);
+ if(m!=='g')L.push(['Wira Putaran','Semua soalan putaran dan peredaran betul',all(k('p')),'#1b78dd','<path d="M34 20a14 14 0 1 1-5-11M31 1v10H21" fill="none" stroke="#0b50b8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'],['Pakar Simulasi','Kedua-dua simulasi betul',all(Q.filter(q=>q.t==='sim')),'#ffb52e','<circle cx="20" cy="20" r="14" fill="#ffc928" stroke="#c77700" stroke-width="4"/>']);
+ L.push(['Raja Kombo','5 jawapan betul berturut-turut',S.max>=5,'#f0442e','<path d="M21 2q2 9 9 15t4 13-14 8-15-9 5-15q1 5 4 6 0-10 7-18z" fill="#f0442e"/>']);return L};
 const shuffle=n=>{const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const fresh=q=>q.t==='sim'?q.init:q.t==='sort'?q.o.map(()=>null):q.t==='multi'?[]:null;
-function start(ids){S={view:'quiz',ids,i:0,ans:{},ord:Object.fromEntries(ids.map(id=>{const q=by[id],n=q.o?q.o.length:0;return[id,q.rev?[1,0]:q.fix?[...Array(n).keys()]:shuffle(n)]})),d:fresh(by[ids[0]]),done:false};draw(1)}
+function start(ids,mode){S={view:'quiz',mode,pts:0,streak:0,max:0,gain:0,ids,i:0,ans:{},ord:Object.fromEntries(ids.map(id=>{const q=by[id],n=q.o?q.o.length:0;return[id,q.rev?[1,0]:q.fix?[...Array(n).keys()]:shuffle(n)]})),d:fresh(by[ids[0]]),done:false};draw(1)}
 const right=(q,d)=>q.t==='sim'?q.test(d):q.t==='sort'?q.o.every((o,k)=>o[1]===d[k]):q.t==='multi'?q.o.every((o,k)=>!!o[1]===d.includes(k)):d===0;
 const ready=(q,d)=>q.t==='sim'?d!==q.init:q.t==='sort'?!d.includes(null):q.t==='multi'?d.length>0:d!==null;
 const answer=q=>q.t==='sim'?q.ans:q.t==='sort'?q.o.map(o=>`${o[0]}: ${q.c[o[1]].toLowerCase()}`).join('; ')+'.':q.t==='multi'?q.o.filter(o=>o[1]).map(o=>o[0]).join('; ')+'.':q.o[0]+'.';
 const count=s=>Q.filter(q=>q.s===s).length;
 
+const best=m=>{const b=store.get('best-'+m);return b?`, rekod ${b} mata`:''};
 function vStart(){return `<div class="hero">${svg('Bumi berputar pada paksinya dan beredar mengelilingi Matahari',`<rect width="600" height="300" fill="#0b2a63"/>${stars}<path d="M150-60Q560 40 560 160T330 390" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="7 9" opacity=".8"/>${sun(20,150,105)}<g transform="rotate(23 405 158)"><path d="M405 12V304" stroke="#ff6f5c" stroke-width="6" stroke-linecap="round"/>${globe(405,158,115,1)}</g>`,300)}</div>
-<h1 tabindex="-1">Kuiz Bumi</h1><p class="intro">Sains Tahun 4, Unit 9. Jawab setiap soalan, semak jawapan, kemudian baca penerangannya.</p>
-<div class="modes"><button class="go" data-m="all">Semua soalan<small>${Q.length} soalan</small></button><button data-m="g">${G}<small>${count(G)} soalan</small></button><button data-m="p">${P}<small>${count(P)} soalan</small></button></div>
-<p class="src">Mengikut skop KSSR (Semakan 2017). Soalan ini latihan tambahan, bukan bahan rasmi Kementerian Pendidikan Malaysia.</p>`}
+<div class="panel"><div class="top"><h1 tabindex="-1">Kuiz Bumi</h1><span style="margin-left:auto">${muteBtn()}</span></div><p class="intro">Sains Tahun 4, Unit 9. Jawab setiap soalan, semak jawapan, kemudian baca penerangannya.</p>
+<p class="how"><span>${star()}100 mata setiap jawapan betul</span><span>${flame}Kombo memberi mata bonus</span></p>
+<div class="modes"><button class="go" data-m="all">Semua soalan<small>${Q.length} soalan${best('all')}</small></button><button data-m="g">${G}<small>${count(G)} soalan${best('g')}</small></button><button data-m="p">${P}<small>${count(P)} soalan${best('p')}</small></button></div>
+<p class="src">Mengikut skop KSSR (Semakan 2017). Soalan ini latihan tambahan, bukan bahan rasmi Kementerian Pendidikan Malaysia.</p></div>`}
 
 function body(q){const d=S.d,x=S.done,ord=S.ord[q.id];
  if(q.t==='sim')return `<label class="sl" for="sim">${q.lab}<input id="sim" type="range" min="0" max="${q.max}" value="${d}" ${x?'disabled':''}><span class="ends"><span>${q.ends[0]}</span><span>${q.ends[1]}</span></span></label>`;
@@ -147,34 +200,38 @@ function body(q){const d=S.d,x=S.done,ord=S.ord[q.id];
  return `<div class="opts">${ord.map(k=>{const on=m?d.includes(k):d===k,good=m?!!q.o[k][1]:k===0,c=x?good?'ok':on?'no':'':'';return `<button id="o${k}" data-o="${k}" class="${c}" aria-pressed="${on}" ${x?'disabled':''}><span>${m?q.o[k][0]:q.o[k]}</span>${c?`<b>${c==='ok'?'Jawapan betul':'Pilihan kamu'}</b>`:''}</button>`}).join('')}</div>`}
 
 function vQuiz(){const q=by[S.ids[S.i]],n=S.ids.length,p=(S.i+(S.done?1:0))/n*100,ok=S.ans[q.id];
- return `<div class="top"><button id="quit">Keluar</button><span>${S.i+1} / ${n}</span><div class="bar"><i style="width:${p}%"></i><svg style="left:${p}%" viewBox="0 0 30 30" aria-hidden="true">${globe(15,15,14)}</svg></div></div>
+ return `<div class="hud"><div class="top"><button id="quit">Keluar</button><span>${S.i+1}/${n}</span><span class="push" title="Kombo">${S.streak>1?`${flame}<span class="${S.done?'pop':''}"><span class="kw">Kombo&nbsp;</span>×${S.streak}</span>`:''}</span><span class="pts ${S.done&&ok?'pop':''}" aria-label="${S.pts} mata">${star()}${S.pts}</span>${muteBtn()}</div><div class="bar"><i style="width:${p}%"></i><div style="position:absolute;left:${p}%;top:0">${rocket}</div></div></div>
 <section class="card">${q.t==='sim'?pic[q.pic](S.d):pic[q.pic]()}<div class="in"><p class="tag">${q.s}</p><h2 tabindex="-1">${q.o&&q.o.includes('Salah')?'Betul atau salah? ':''}${q.q}</h2>${q.data?`<table class="data"><tr><th scope="col">Masa</th><th scope="col">Panjang bayang-bayang</th></tr>${q.data.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>`:''}
-${body(q)}${S.done?`<div class="fb ${ok?'ok':'no'}" tabindex="-1" role="status"><h3>${ok?'Betul!':'Belum tepat'}</h3>${!ok&&q.t==='sim'?`<p><strong>${q.ans}</strong></p>`:''}<p>${q.e}</p></div><button class="go" id="next">${S.i+1<n?'Soalan seterusnya':'Lihat markah'}</button>`:`<button class="go" id="check" ${ready(q,S.d)?'':'disabled'}>Semak jawapan</button>`}</div></section>`}
+${body(q)}${S.done?`<div class="fb ${ok?'ok pop':'no shake'}" tabindex="-1" role="status">${astro(ok)}<div><h3>${ok?['Betul!','Hebat!','Syabas!','Tepat sekali!'][S.i%4]:'Belum tepat'}</h3>${ok?`<p class="plus">+${S.gain} mata${S.gain>100?` <small>(bonus kombo ${S.gain-100})</small>`:''}</p>`:''}${!ok&&q.t==='sim'?`<p><strong>${q.ans}</strong></p>`:''}<p>${q.e}</p></div></div><button class="go" id="next">${S.i+1<n?'Soalan seterusnya':'Lihat markah'}</button>`:`<button class="go" id="check" ${ready(q,S.d)?'':'disabled'}>Semak jawapan</button>`}</div></section>`}
 
-function vEnd(){const n=S.ids.length,ok=S.ids.filter(i=>S.ans[i]).length,wrong=S.ids.filter(i=>!S.ans[i]),r=ok/n;
+function vEnd(){const n=S.ids.length,ok=S.ids.filter(i=>S.ans[i]).length,wrong=S.ids.filter(i=>!S.ans[i]),r=ok/n,st=r>=.9?3:r>=.7?2:r>=.4?1:0;
  const msg=r===1?'Semua betul. Kamu sudah menguasai unit ini.':r>=.8?'Bagus! Semak semula beberapa perkara di bawah.':r>=.5?'Usaha yang baik. Baca penerangan, kemudian cuba soalan yang salah.':'Ulang kaji unit ini perlahan-lahan, kemudian cuba lagi.';
- return `<section class="card"><div class="in"><h2 tabindex="-1">Markah kamu</h2><p class="score">${ok} / ${n}</p><p>${msg}</p>
+ return `<section class="card"><div class="in"><div class="win">${astro(r>=.5)}<h2 tabindex="-1">Pangkat kamu: ${r>=.9?'Kapten Angkasa':r>=.7?'Angkasawan':r>=.4?'Juruterbang':'Kadet'}</h2><div class="stars" role="img" aria-label="${st} daripada 3 bintang">${[1,2,3].map(k=>star(k<=st?'pop':'off')).join('')}</div><p class="score">${S.pts}</p><p><strong>mata, ${ok} / ${n} soalan betul</strong></p>${S.rec?'<p><strong>Rekod baharu!</strong></p>':''}<p>${msg}</p></div>
+${S.mode?`<h3 style="margin-top:22px">Lencana</h3><div class="bad">${badges().map(([t,d,on,c,g])=>`<div><span class="${on?'':'off'}" style="display:block">${medal(c,g)}</span>${t}<small>${on?'Diperoleh':d}</small></div>`).join('')}</div>`:''}
 <div class="sub">${[G,P].map(s=>{const a=S.ids.filter(i=>by[i].s===s),c=a.filter(i=>S.ans[i]).length;return a.length?`<div><span><span>${s}</span><span>${c} / ${a.length}</span></span><div class="meter"><i style="width:${c/a.length*100}%"></i></div></div>`:''}).join('')}</div>
 <div class="acts">${wrong.length?'<button class="go" id="retry">Cuba soalan yang salah</button>':''}<button id="home">Pilih kuiz lain</button></div>
 ${wrong.length?`<h3 style="margin-top:30px">Ulang kaji</h3><ul class="rev">${wrong.map(i=>`<li><p><strong>${by[i].q}</strong></p><p>Jawapan: ${answer(by[i])}</p><p>${by[i].e}</p></li>`).join('')}</ul>`:''}</div></section>`}
 
 function draw(top){const f=document.activeElement?.id;app.innerHTML=S.view==='start'?vStart():S.view==='quiz'?vQuiz():vEnd();
- if(top){scrollTo(0,0);app.querySelector('h1,h2')?.focus({preventScroll:true})}else if(f)document.getElementById(f)?.focus({preventScroll:true});}
+ document.getElementById('bg').style.setProperty('--p',S.view==='start'?.12:S.view==='end'?1:S.i/S.ids.length);
+ if(top){if(S.view!=='end')document.querySelectorAll('.cf').forEach(c=>c.remove());scrollTo(0,0);app.querySelector('h1,h2')?.focus({preventScroll:true})}else if(f)document.getElementById(f)?.focus({preventScroll:true});}
 
 app.addEventListener('input',e=>{if(e.target.id!=='sim')return;const q=by[S.ids[S.i]];S.d=+e.target.value;
  if(q.pic==='spinSim')document.getElementById('turn').setAttribute('transform',`rotate(${-S.d} 330 130)`);else document.getElementById('shad').innerHTML=shadow(S.d);
  document.getElementById('check').disabled=!ready(q,S.d)});
 app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- if(b.dataset.m)return start(Q.filter(q=>b.dataset.m==='all'||q.id[0]===b.dataset.m).map(q=>q.id));
+ if(b.id==='mute'){mute=!mute;store.set('mute',mute);play('tap');return draw()}
+ if(b.dataset.m)return start(Q.filter(q=>b.dataset.m==='all'||q.id[0]===b.dataset.m).map(q=>q.id),b.dataset.m,play('tap'));
  if(b.id==='quit'||b.id==='home'){S={view:'start'};return draw(1)}
  if(b.id==='retry')return start(S.ids.filter(i=>!S.ans[i]));
  const q=by[S.ids[S.i]];
+ if(b.dataset.o||b.dataset.k)play('tap');
  if(b.dataset.o){const k=+b.dataset.o;S.d=q.t==='multi'?S.d.includes(k)?S.d.filter(x=>x!==k):[...S.d,k]:k;return draw()}
  if(b.dataset.k){S.d[+b.dataset.k]=+b.dataset.j;return draw()}
- if(b.id==='check'){S.ans[q.id]=right(q,S.d);S.done=true;draw();const f=app.querySelector('.fb');f.focus({preventScroll:true});document.getElementById('next').scrollIntoView({block:'nearest'});return}
- if(b.id==='next'){if(S.i+1<S.ids.length){S.i++;S.d=fresh(by[S.ids[S.i]]);S.done=false}else S.view='end';draw(1)}
+ if(b.id==='check'){const ok=S.ans[q.id]=right(q,S.d);S.done=true;S.streak=ok?S.streak+1:0;S.max=Math.max(S.max,S.streak);S.gain=ok?100+Math.min(S.streak-1,5)*20:0;S.pts+=S.gain;play(ok?S.streak>2?'combo':'ok':'no');if(ok)confetti(S.streak>2?44:22);draw();const f=app.querySelector('.fb');f.focus({preventScroll:true});document.getElementById('next').scrollIntoView({block:'nearest'});return}
+ if(b.id==='next'){if(S.i+1<S.ids.length){S.i++;S.d=fresh(by[S.ids[S.i]]);S.done=false}else{S.view='end';if(S.mode&&S.pts>(store.get('best-'+S.mode)||0)){S.rec=true;store.set('best-'+S.mode,S.pts)}play('end');if(S.ids.filter(i=>S.ans[i]).length>=S.ids.length*.7)confetti(80)}draw(1)}
 });
-const boot=d=>{if(d&&d.view&&(d.ids||[]).every(i=>by[i]))S=d;draw()};
+const boot=d=>{if(d&&d.view&&(d.ids||[]).every(i=>by[i]))S={pts:0,streak:0,max:0,gain:0,...d};draw()};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
 hot?.ready?hot.ready(boot):boot(hot?.data);
 }
