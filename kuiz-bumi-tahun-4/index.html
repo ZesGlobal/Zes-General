@@ -100,7 +100,7 @@ const pic={
  shadowSim:v=>svg('Matahari, tiang dan bayang-bayang. Timur di kiri, Barat di kanan.',day(`<g id="shad">${shadow(v)}</g><g fill="#10233f"><text x="14" y="248">Timur</text><text x="522" y="248">Barat</text></g>`))
 };
 const elev=v=>15+v*1.5;
-function shadow(v){const e=elev(v)*Math.PI/180,L=54/Math.tan(e);return `${sun(300-250*Math.cos(e),210-172*Math.sin(e),20)}<path d="M294 212h12l${L} 14h-12z" fill="#0c3b2a" opacity=".65"/><rect x="294" y="${212-84}" width="12" height="86" rx="4" fill="#7a4a2b"/>`}
+function shadow(v){const e=elev(v)*Math.PI/180,L=54/Math.tan(e);return `${sun(300-250*Math.cos(e),210-172*Math.sin(e),20)}<path d="M300 208H${300+L}V220H300z" fill="#0c3b2a" stroke="#0c3b2a" stroke-width="4" stroke-linejoin="round" opacity=".7"/><rect x="294" y="${212-84}" width="12" height="86" rx="4" fill="#7a4a2b"/>`}
 
 /* ---------- Soalan: jawapan betul mcq = pilihan pertama (dirawakkan semasa dipaparkan) ---------- */
 const G='Graviti Bumi',P='Putaran dan peredaran Bumi';
