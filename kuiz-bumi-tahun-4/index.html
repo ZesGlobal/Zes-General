@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kuiz Bumi Tahun 4</title>
+<meta name="claude:search" content="Kuiz interaktif Sains Tahun 4 KSSR Semakan, Unit 9 Bumi. Murid menjawab 18 soalan tentang graviti, putaran dan peredaran Bumi, termasuk memutar Bumi dan menggerakkan Matahari, lalu melihat penerangan dan markah. Halaman kuning ceria dengan ilustrasi Bumi dan Matahari. Year 4 science quiz on Earth, gravity, rotation and revolution.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffcf33,#12336b);--ink:light-dark(#10233f,#f4f7ff);--card:light-dark(#fff,#0b2148);
+--soft:light-dark(#e9f1ff,#183a75);--line:light-dark(#7f93b3,#6b8ac0);--blue:light-dark(#0b50b8,#ffd84a);--onblue:light-dark(#fff,#10233f);
+--ok:light-dark(#0b7245,#7be3ae);--okbg:light-dark(#dcf6e8,#0f4636);--no:light-dark(#b3261e,#ffb0a6);--nobg:light-dark(#ffe6e1,#5a2430)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+main{max-width:860px;margin:auto;padding:clamp(16px,3vw,36px) 16px 48px}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,8vw,52px)}h2{font-size:clamp(23px,4.4vw,30px);line-height:1.2}h3{font-size:20px}
+h1:focus,h2:focus,.fb:focus{outline:0}
+p{margin:0}svg{display:block;width:100%;height:auto}
+svg text{font:700 17px Nunito,sans-serif}
+@media(max-width:560px){svg text{font-size:24px}}
+button{font:800 17px/1.3 Nunito,sans-serif;color:inherit;min-height:48px;border-radius:14px;border:2px solid var(--line);background:var(--card);padding:10px 18px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:4px solid #f0442e;outline-offset:2px}
+button:disabled{cursor:default}
+.go{background:var(--blue);color:var(--onblue);border-color:var(--blue)}
+.go:disabled{opacity:.45}
+.hero{border-radius:26px;overflow:hidden;margin-bottom:22px}
+.intro{margin:8px 0 20px;max-width:60ch}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.modes button{text-align:left;padding:14px 18px}.modes small{display:block;font-size:15px;font-weight:500}
+.src{font-size:14px;margin-top:20px;max-width:70ch}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:14px;font-weight:800}
+.top button{min-height:44px;padding:6px 14px;font-size:15px}
+.bar{flex:1;height:10px;border-radius:9px;background:var(--card);margin-right:14px;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;background:#0b50b8;border-radius:9px}
+.bar svg{position:absolute;width:30px;top:-10px;margin-left:-15px}
+.card{background:var(--card);border-radius:26px;overflow:hidden}
+.in{padding:clamp(18px,3.5vw,30px)}
+.tag{font-size:15px;font-weight:700;margin-bottom:6px}
+.opts{display:grid;gap:10px;margin:18px 0}
+.opts button{text-align:left;display:flex;gap:12px;align-items:center;justify-content:space-between;opacity:1}
+.opts [aria-pressed=true],.seg [aria-pressed=true]{background:var(--soft);border-color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}
+.opts .ok,.row.ok{background:var(--okbg)!important;border-color:var(--ok)!important;box-shadow:none}
+.opts .no,.row.no{background:var(--nobg)!important;border-color:var(--no)!important;box-shadow:none}
+.opts b{font-size:15px;flex:none}.ok b{color:var(--ok)}.no b{color:var(--no)}
+.row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;border:2px solid var(--line);border-radius:14px;padding:8px 8px 8px 16px;font-weight:700}
+.seg{display:flex;gap:6px}.seg button{min-height:44px;padding:6px 12px;font-size:15px}
+.row em{grid-column:1/-1;font-style:normal;font-size:15px;color:var(--no)}
+@media(max-width:560px){.row{grid-template-columns:1fr;padding:12px}.seg button{flex:1}}
+.sl{display:block;margin:18px 0;font-weight:700}
+input[type=range]{width:100%;height:44px;accent-color:var(--blue);margin:0;display:block}
+.ends{display:flex;justify-content:space-between;font-size:15px}
+.fb{border-radius:16px;padding:14px 18px;margin-bottom:16px}
+.fb.ok{background:var(--okbg)}.fb.no{background:var(--nobg)}
+.fb h3{margin-bottom:4px}.fb.ok h3{color:var(--ok)}.fb.no h3{color:var(--no)}
+.data{width:100%;border-collapse:collapse;margin-top:14px;font-variant-numeric:tabular-nums}
+.data td,.data th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
+.score{font:700 clamp(60px,14vw,96px)/1 "Baloo 2",sans-serif}
+.sub{margin:18px 0;display:grid;gap:12px}.sub div>span{display:flex;justify-content:space-between;font-weight:700}
+.meter{height:14px;border-radius:9px;background:var(--soft);overflow:hidden}.meter i{display:block;height:100%;background:var(--blue)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.rev{padding:0;margin:14px 0 0;list-style:none}.rev li{padding:14px 0;border-top:1px solid var(--line)}.rev p+p{margin-top:4px}
+.spin{animation:spin 24s linear infinite}@keyframes spin{from{transform:translateX(-400px)}to{transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+{
+/* ---------- Ilustrasi ---------- */
+const land='<path d="M20-95q50-25 85 0t10 60-45 25-20 50-35-10-10-60zM120 20q35-15 50 15t-20 65-35-20zM225-80q60-40 120-10t20 60-50 30-30 40-35-30-40-20zM290 45q40-20 60 5t-25 35-35-40z" fill="#2fa866"/>';
+let uid=0;
+const globe=(x,y,r,spin)=>{const c='c'+uid++;return `<g transform="translate(${x} ${y}) scale(${r/130})"><clipPath id="${c}"><circle r="130"/></clipPath><g clip-path="url(#${c})"><circle r="130" fill="#1b78dd"/><g ${spin?'class="spin"':'transform="translate(-200)"'}>${[0,400].map(d=>`<g transform="translate(${d-130})">${land}</g>`).join('')}</g><path d="M40-130A150 150 0 0 1 40 130L140 130V-130z" fill="#062a5c" opacity=".38"/></g></g>`};
+const sun=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r*1.35}" fill="#ffb52e" opacity=".45"/><circle cx="${x}" cy="${y}" r="${r}" fill="#ffd84a"/>`;
+const stars=[[40,40],[130,215],[215,30],[330,225],[405,45],[520,30],[570,150],[470,235],[70,140],[285,110]].map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="${i%3+1.2}" fill="#fff"/>`).join('');
+const svg=(label,body,h=260)=>`<svg viewBox="0 0 600 ${h}" role="img" aria-label="${label}">${body}</svg>`;
+const space=b=>`<rect width="600" height="300" fill="#0b2a63"/>${stars}${b}`;
+const day=b=>`<rect width="600" height="260" fill="#9bdcff"/><path d="M0 205q150-40 310-12t290-8v75H0z" fill="#58b868"/>${b}`;
+const kid=(x,y,c='#f0442e',up)=>`<g transform="translate(${x} ${y})"><path d="M-8-32V0M8-32V0" stroke="#24406e" stroke-width="10" stroke-linecap="round"/><path d="${up?'M-14-66l-14-24M14-66l14-24':'M-14-66l-14 24M14-66l22 12'}" stroke="#b8734a" stroke-width="8" stroke-linecap="round"/><rect x="-17" y="-74" width="34" height="46" rx="10" fill="${c}"/><circle cy="-92" r="19" fill="#b8734a"/><path d="M-20-94a20 20 0 0 1 40 0q-20-12-40 0z" fill="#2a1a17"/><circle cx="-6" cy="-89" r="2.4"/><circle cx="7" cy="-89" r="2.4"/></g>`;
+const ball=(x,y,r=13)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="#f0442e" stroke-width="5"/>`;
+const arrow=(x1,y1,x2,y2,c='#10233f')=>{const a=Math.atan2(y2-y1,x2-x1),p=d=>`${x2-14*Math.cos(a+d)} ${y2-14*Math.sin(a+d)}`;return `<path d="M${x1} ${y1}L${x2} ${y2}M${p(.6)}L${x2} ${y2}L${p(-.6)}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`};
+const table=`<rect width="600" height="260" fill="#ffe3b0"/><rect y="215" width="600" height="45" fill="#d99a5b"/><rect x="150" y="130" width="300" height="16" rx="5" fill="#8a4f2a"/><path d="M175 146v84M425 146v84" stroke="#8a4f2a" stroke-width="14"/>`;
+const pic={
+ apple:()=>svg('Epal jatuh dari pokok',day(`<path d="M285 210q18-60 2-110h36q-14 60 6 110z" fill="#8a4f2a"/><path d="M200 90q-10-60 60-62 40-35 90 0 70 0 60 62-25 50-105 38-85 10-105-38z" fill="#2b9150"/>${[[245,70],[310,55],[360,95]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="11" fill="#e5352b"/>`).join('')}<circle cx="395" cy="172" r="12" fill="#e5352b"/><path d="M395 118v32M383 126v14M407 126v14" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`)),
+ under:()=>svg('Seorang murid berdiri di bahagian bawah gambar Bumi sambil memegang bola. Anak panah P menuju ke Bumi, Q menjauhi Bumi, R ke sisi.',space(globe(300,40,110)+`<g transform="translate(270 150) rotate(180) scale(.62)">${kid(0,0,'#ffd84a')}</g>${ball(345,205,10)}${arrow(345,190,340,158,'#fff')}${arrow(345,221,345,250,'#fff')}${arrow(361,205,405,205,'#fff')}<g fill="#fff"><text x="356" y="176">P</text><text x="358" y="246">Q</text><text x="412" y="211">R</text></g>`)),
+ toss:()=>svg('Murid melambung bola ke atas',day(kid(270,225,'#f0442e',1)+ball(330,48)+arrow(312,120,322,76))),
+ float:()=>svg('Seorang murid, bola dan buku terapung',space(`<g transform="rotate(-24 200 170)">${kid(200,185,'#ffd84a',1)}</g>${ball(330,80)}<g transform="rotate(18 430 150)"><rect x="390" y="125" width="80" height="54" rx="5" fill="#f0442e"/><path d="M400 135v34" stroke="#fff" stroke-width="4"/></g>`)),
+ book:()=>svg('Buku di atas meja',table+`<rect x="245" y="96" width="120" height="17" rx="4" fill="#0b50b8"/><rect x="235" y="113" width="120" height="17" rx="4" fill="#f0442e"/>`),
+ drop:()=>svg('Pemadam, pensel dan gumpalan kertas dilepaskan dari ketinggian yang sama',`<rect width="600" height="260" fill="#ffe3b0"/><rect y="215" width="600" height="45" fill="#d99a5b"/><path d="M110 50H490" stroke="#24406e" stroke-width="3" stroke-dasharray="8 8"/><rect x="142" y="58" width="50" height="26" rx="6" fill="#ff8d9c"/><path d="M275 68h54l16 7-16 7h-54z" fill="#0b50b8"/><path d="M425 62l22-6 16 14-4 20-22 5-16-12z" fill="#fff" stroke="#7f93b3" stroke-width="2"/><g fill="#10233f" text-anchor="middle"><text x="167" y="242">Pemadam</text><text x="310" y="242">Pensel</text><text x="444" y="242">Kertas</text></g>`),
+ rain:()=>svg('Hujan turun dan seorang murid berjalan',day(`<path d="M150 90q-45-5-35-40 12-26 45-18 25-38 70-15 50-8 45 38 5 32-35 35z" fill="#fff"/>${[150,185,220,255].map((x,i)=>`<path d="M${x} ${110+i%2*18}v26" stroke="#0b50b8" stroke-width="5" stroke-linecap="round"/>`).join('')}${kid(410,228)}`)),
+ both:()=>svg('Bumi dan Matahari dengan garisan orbit',space(`<ellipse cx="300" cy="130" rx="230" ry="88" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="7 8"/>${sun(300,130,42)}${globe(518,130,30)}`)),
+ axis:()=>svg('Glob Bumi dengan paksi, Barat di kiri dan Timur di kanan',space(`<g transform="rotate(23 300 130)"><path d="M300 8V252" stroke="#ff6f5c" stroke-width="5" stroke-linecap="round"/>${globe(300,130,92)}</g><g fill="#fff"><text x="115" y="136">Barat</text><text x="440" y="136">Timur</text><text x="365" y="28">Paksi</text></g>`)),
+ sky:()=>svg('Matahari pada waktu pagi, tengah hari dan petang',day(`<path d="M80 165Q300-75 520 165" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="7 8"/>${sun(98,146,20)}${sun(300,46,20)}${sun(502,146,20)}<g fill="#10233f" text-anchor="middle"><text x="98" y="240">Timur, pagi</text><text x="300" y="100">Tengah hari</text><text x="500" y="240">Barat, petang</text></g>`)),
+ morning:()=>svg('Matahari rendah di timur dan sebatang tiang',day(sun(70,130,26)+`<rect x="295" y="110" width="12" height="112" rx="4" fill="#7a4a2b"/><g fill="#10233f"><text x="40" y="240">Timur</text><text x="515" y="240">Barat</text></g>`)),
+ stick:()=>svg('Kayu pengukur dan pembaris di padang',day(sun(490,55,28)+`<rect x="220" y="90" width="12" height="125" rx="4" fill="#7a4a2b"/><g transform="translate(226 212)"><rect width="190" height="20" rx="3" fill="#ffd84a" stroke="#10233f" stroke-width="2"/>${[...Array(9)].map((_,i)=>`<path d="M${19*(i+1)} 0v${i%2?12:7}" stroke="#10233f" stroke-width="2"/>`).join('')}</g>`)),
+ spinSim:a=>svg('Bumi dilihat dari atas Kutub Utara. Matahari di sebelah kiri. Titik merah ialah Malaysia.',space(sun(20,130,60)+`<g stroke="#ffd84a" stroke-width="4" stroke-linecap="round"><path d="M120 85h70M130 130h50M120 175h70"/></g><g id="turn" transform="rotate(${-a} 330 130)"><circle cx="330" cy="130" r="98" fill="#1b78dd"/><path d="M262 95q30-40 70-30t62 20-14 40-60-5-50 16zM290 175q30-20 55 0t-22 32z" fill="#2fa866"/><circle cx="330" cy="130" r="5" fill="#fff"/><circle cx="238" cy="130" r="13" fill="#f0442e" stroke="#fff" stroke-width="4"/></g><path d="M330 32a98 98 0 0 1 0 196z" fill="#04142f" opacity=".62"/><g fill="#fff"><circle cx="462" cy="52" r="9" fill="#f0442e" stroke="#fff" stroke-width="3"/><text x="480" y="58">Malaysia</text><text x="100" y="246">Cahaya Matahari</text></g>`)),
+ shadowSim:v=>svg('Matahari, tiang dan bayang-bayang. Timur di kiri, Barat di kanan.',day(`<g id="shad">${shadow(v)}</g><g fill="#10233f"><text x="14" y="248">Timur</text><text x="522" y="248">Barat</text></g>`))
+};
+const elev=v=>15+v*1.5;
+function shadow(v){const e=elev(v)*Math.PI/180,L=54/Math.tan(e);return `${sun(300-250*Math.cos(e),210-172*Math.sin(e),20)}<path d="M294 212h12l${L} 14h-12z" fill="#0c3b2a" opacity=".65"/><rect x="294" y="${212-84}" width="12" height="86" rx="4" fill="#7a4a2b"/>`}
+
+/* ---------- Soalan: jawapan betul mcq = pilihan pertama (dirawakkan semasa dipaparkan) ---------- */
+const G='Graviti Bumi',P='Putaran dan peredaran Bumi';
+const Q=[
+{id:'g1',s:G,pic:'apple',q:'Epal yang masak jatuh dari pokok ke tanah. Daya apakah yang menarik epal itu?',o:['Daya tarikan graviti Bumi','Daya geseran','Daya magnet','Daya tarikan Matahari'],e:'Graviti ialah daya yang menarik semua objek ke arah pusat Bumi.'},
+{id:'g2',s:G,pic:'under',q:'Murid ini berdiri di bahagian bawah gambar Bumi. Jika bola dilepaskan, ke arah manakah bola itu bergerak?',o:['P, ke arah Bumi','Q, menjauhi Bumi','R, ke sisi'],fix:1,e:'Di mana-mana sahaja di Bumi, “bawah” bermaksud ke arah pusat Bumi. Jadi bola bergerak ke arah P.'},
+{id:'g3',s:G,pic:'toss',q:'Bola yang dilambung ke atas akan jatuh semula ke bawah kerana daya tarikan graviti Bumi.',o:['Betul','Salah'],fix:1,e:'Graviti sentiasa menarik bola ke bawah. Bola semakin perlahan semasa naik, kemudian jatuh semula.'},
+{id:'g4',s:G,pic:'drop',q:'Aina melepaskan tiga objek dari ketinggian yang sama. Semuanya jatuh ke lantai. Apakah inferens yang paling sesuai?',o:['Semua objek ditarik ke bawah oleh graviti Bumi','Hanya objek berat ditarik oleh graviti Bumi','Lantai menarik objek seperti magnet','Objek jatuh kerana ditolak oleh cahaya'],e:'Objek ringan dan objek berat sama-sama jatuh kerana graviti Bumi menarik semua objek.'},
+{id:'g5',s:G,pic:'book',q:'Mengapakah buku di atas meja kekal pada kedudukannya dan tidak terapung?',o:['Graviti Bumi menarik buku ke bawah','Buku melekat pada permukaan meja','Tiada daya bertindak ke atas buku','Udara di dalam bilik tidak bergerak'],e:'Graviti tetap bertindak ke atas objek yang pegun. Graviti menarik buku ke bawah dan meja menyokongnya.'},
+{id:'g6',s:G,pic:'float',t:'sort',q:'Adakah keadaan ini berlaku dengan graviti atau tanpa graviti?',c:['Dengan graviti','Tanpa graviti'],o:[['Air sungai mengalir ke tempat rendah',0],['Pensel yang dilepaskan terapung',1],['Kerusi kekal di atas lantai',0],['Air terapung keluar dari cawan',1]],e:'Graviti menyebabkan objek jatuh ke bawah atau kekal pada kedudukannya. Tanpa graviti, objek akan terapung.'},
+{id:'g7',s:G,pic:'rain',t:'multi',q:'Apakah kepentingan graviti kepada kehidupan di Bumi? Pilih semua jawapan yang betul.',o:[['Kita dapat berjalan di atas tanah',1],['Air hujan turun ke Bumi',1],['Objek di sekeliling kita tidak terapung',1],['Bumi mendapat cahaya',0]],e:'Graviti mengekalkan manusia, air dan objek di permukaan Bumi. Cahaya pula datang daripada Matahari.'},
+{id:'g8',s:G,pic:'float',q:'Bayangkan graviti Bumi hilang. Masalah manakah yang akan dihadapi semasa makan?',o:['Makanan terapung dan tidak kekal di dalam pinggan','Makanan melekat lebih kuat pada pinggan','Makanan menjadi lebih berat','Makanan jatuh lebih cepat ke lantai'],e:'Tanpa graviti, tiada daya yang menarik makanan ke bawah. Makanan akan terapung.'},
+{id:'p1',s:P,pic:'both',q:'Pernyataan manakah betul tentang pergerakan Bumi?',o:['Bumi berputar pada paksinya sambil beredar mengelilingi Matahari','Bumi berputar pada paksinya tetapi tidak beredar','Bumi beredar mengelilingi Matahari tetapi tidak berputar','Matahari beredar mengelilingi Bumi'],e:'Kedua-dua pergerakan berlaku serentak: Bumi berputar pada paksinya dan beredar mengelilingi Matahari mengikut orbitnya.'},
+{id:'p2',s:P,pic:'both',t:'sort',q:'Putaran atau peredaran? Kelaskan setiap maklumat.',c:['Putaran','Peredaran'],o:[['Bumi bergerak pada paksinya',0],['Bumi bergerak mengelilingi Matahari',1],['Lengkap dalam 24 jam atau 1 hari',0],['Lengkap dalam 365¼ hari atau 1 tahun',1],['Menyebabkan siang dan malam',0]],e:'Putaran: pada paksi, 24 jam, menyebabkan siang dan malam. Peredaran: mengelilingi Matahari, 365¼ hari.'},
+{id:'p3',s:P,pic:'axis',q:'Apakah arah putaran Bumi pada paksinya?',o:['Dari barat ke timur','Dari timur ke barat','Dari utara ke selatan','Dari selatan ke utara'],e:'Bumi berputar dari barat ke timur. Dilihat dari atas Kutub Utara, arahnya lawan arah jam.'},
+{id:'p4',s:P,pic:'axis',q:'Berapakah masa yang diambil oleh Bumi untuk melengkapkan 3 putaran pada paksinya?',o:['72 jam','24 jam','36 jam','365¼ hari'],e:'Satu putaran lengkap mengambil masa 24 jam. Maka 3 × 24 jam = 72 jam, iaitu 3 hari.'},
+{id:'p5',s:P,t:'sim',pic:'spinSim',max:360,init:0,ends:['Mula','Satu putaran'],lab:'Putar Bumi',q:'Putarkan Bumi sehingga Malaysia mengalami waktu malam.',test:v=>Math.cos(v*Math.PI/180)<-.12,ans:'Malaysia berada di bahagian gelap, membelakangi Matahari.',e:'Bahagian Bumi yang menghadap Matahari mengalami siang. Bahagian yang membelakangi Matahari mengalami malam.'},
+{id:'p6',s:P,pic:'both',q:'Siang dan malam berlaku kerana Matahari bergerak mengelilingi Bumi.',o:['Salah','Betul'],rev:1,e:'Siang dan malam berlaku kerana Bumi berputar pada paksinya, bukan kerana Matahari mengelilingi Bumi.'},
+{id:'p7',s:P,pic:'sky',q:'Dari Bumi, Matahari kelihatan bergerak dari timur ke barat. Mengapa?',o:['Bumi berputar dari barat ke timur','Matahari mengelilingi Bumi setiap hari','Awan menolak Matahari ke barat','Bumi berhenti berputar pada waktu malam'],e:'Matahari hanya seolah-olah berubah kedudukan. Sebenarnya kita yang bergerak bersama-sama Bumi yang berputar.'},
+{id:'p8',s:P,t:'sim',pic:'shadowSim',max:100,init:8,ends:['Pagi','Petang'],lab:'Gerakkan Matahari',q:'Gerakkan Matahari sehingga bayang-bayang tiang menjadi paling pendek.',test:v=>Math.abs(elev(v)-90)<=10,ans:'Matahari berada tinggi di atas tiang, iaitu pada waktu tengah hari.',e:'Pada waktu tengah hari, Matahari berada tinggi di langit, jadi bayang-bayang paling pendek. Pada waktu pagi dan petang, bayang-bayang lebih panjang.'},
+{id:'p9',s:P,pic:'morning',q:'Pada waktu pagi, Matahari berada rendah di timur. Bagaimanakah bayang-bayang tiang ini?',o:['Panjang dan ke arah barat','Panjang dan ke arah timur','Pendek dan ke arah barat','Tiada bayang-bayang'],e:'Bayang-bayang terbentuk pada arah yang bertentangan dengan Matahari. Matahari yang rendah menghasilkan bayang-bayang yang panjang.'},
+{id:'p10',s:P,pic:'stick',data:[['8.00 pagi','170 cm'],['10.00 pagi','60 cm'],['12.00 tengah hari','5 cm'],['2.00 petang','60 cm'],['4.00 petang','?']],q:'Murid mengukur bayang-bayang sebatang kayu. Ramalkan panjang bayang-bayang pada pukul 4.00 petang.',o:['Kira-kira 170 cm','Kira-kira 60 cm','Kira-kira 30 cm','Kira-kira 5 cm'],e:'Bayang-bayang memendek hingga tengah hari, kemudian memanjang semula. Pola ini menunjukkan bacaan 4.00 petang hampir sama dengan 8.00 pagi.'}
+];
+const by=Object.fromEntries(Q.map(q=>[q.id,q]));
+const app=document.getElementById('app');
+let S={view:'start'};
+const shuffle=n=>{const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const fresh=q=>q.t==='sim'?q.init:q.t==='sort'?q.o.map(()=>null):q.t==='multi'?[]:null;
+function start(ids){S={view:'quiz',ids,i:0,ans:{},ord:Object.fromEntries(ids.map(id=>{const q=by[id],n=q.o?q.o.length:0;return[id,q.rev?[1,0]:q.fix?[...Array(n).keys()]:shuffle(n)]})),d:fresh(by[ids[0]]),done:false};draw(1)}
+const right=(q,d)=>q.t==='sim'?q.test(d):q.t==='sort'?q.o.every((o,k)=>o[1]===d[k]):q.t==='multi'?q.o.every((o,k)=>!!o[1]===d.includes(k)):d===0;
+const ready=(q,d)=>q.t==='sim'?d!==q.init:q.t==='sort'?!d.includes(null):q.t==='multi'?d.length>0:d!==null;
+const answer=q=>q.t==='sim'?q.ans:q.t==='sort'?q.o.map(o=>`${o[0]}: ${q.c[o[1]].toLowerCase()}`).join('; ')+'.':q.t==='multi'?q.o.filter(o=>o[1]).map(o=>o[0]).join('; ')+'.':q.o[0]+'.';
+const count=s=>Q.filter(q=>q.s===s).length;
+
+function vStart(){return `<div class="hero">${svg('Bumi berputar pada paksinya dan beredar mengelilingi Matahari',`<rect width="600" height="300" fill="#0b2a63"/>${stars}<path d="M150-60Q560 40 560 160T330 390" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="7 9" opacity=".8"/>${sun(20,150,105)}<g transform="rotate(23 405 158)"><path d="M405 12V304" stroke="#ff6f5c" stroke-width="6" stroke-linecap="round"/>${globe(405,158,115,1)}</g>`,300)}</div>
+<h1 tabindex="-1">Kuiz Bumi</h1><p class="intro">Sains Tahun 4, Unit 9. Jawab setiap soalan, semak jawapan, kemudian baca penerangannya.</p>
+<div class="modes"><button class="go" data-m="all">Semua soalan<small>${Q.length} soalan</small></button><button data-m="g">${G}<small>${count(G)} soalan</small></button><button data-m="p">${P}<small>${count(P)} soalan</small></button></div>
+<p class="src">Mengikut skop KSSR (Semakan 2017). Soalan ini latihan tambahan, bukan bahan rasmi Kementerian Pendidikan Malaysia.</p>`}
+
+function body(q){const d=S.d,x=S.done,ord=S.ord[q.id];
+ if(q.t==='sim')return `<label class="sl" for="sim">${q.lab}<input id="sim" type="range" min="0" max="${q.max}" value="${d}" ${x?'disabled':''}><span class="ends"><span>${q.ends[0]}</span><span>${q.ends[1]}</span></span></label>`;
+ if(q.t==='sort')return `<div class="opts">${ord.map(k=>{const o=q.o[k],good=d[k]===o[1];return `<div class="row ${x?good?'ok':'no':''}" role="group" aria-label="${o[0]}"><span>${o[0]}</span><span class="seg">${q.c.map((c,j)=>`<button id="s${k}${j}" data-k="${k}" data-j="${j}" aria-pressed="${d[k]===j}" ${x?'disabled':''}>${c}</button>`).join('')}</span>${x&&!good?`<em>Sepatutnya: ${q.c[o[1]].toLowerCase()}</em>`:''}</div>`}).join('')}</div>`;
+ const m=q.t==='multi';
+ return `<div class="opts">${ord.map(k=>{const on=m?d.includes(k):d===k,good=m?!!q.o[k][1]:k===0,c=x?good?'ok':on?'no':'':'';return `<button id="o${k}" data-o="${k}" class="${c}" aria-pressed="${on}" ${x?'disabled':''}><span>${m?q.o[k][0]:q.o[k]}</span>${c?`<b>${c==='ok'?'Jawapan betul':'Pilihan kamu'}</b>`:''}</button>`}).join('')}</div>`}
+
+function vQuiz(){const q=by[S.ids[S.i]],n=S.ids.length,p=(S.i+(S.done?1:0))/n*100,ok=S.ans[q.id];
+ return `<div class="top"><button id="quit">Keluar</button><span>${S.i+1} / ${n}</span><div class="bar"><i style="width:${p}%"></i><svg style="left:${p}%" viewBox="0 0 30 30" aria-hidden="true">${globe(15,15,14)}</svg></div></div>
+<section class="card">${q.t==='sim'?pic[q.pic](S.d):pic[q.pic]()}<div class="in"><p class="tag">${q.s}</p><h2 tabindex="-1">${q.o&&q.o.includes('Salah')?'Betul atau salah? ':''}${q.q}</h2>${q.data?`<table class="data"><tr><th scope="col">Masa</th><th scope="col">Panjang bayang-bayang</th></tr>${q.data.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>`:''}
+${body(q)}${S.done?`<div class="fb ${ok?'ok':'no'}" tabindex="-1" role="status"><h3>${ok?'Betul!':'Belum tepat'}</h3>${!ok&&q.t==='sim'?`<p><strong>${q.ans}</strong></p>`:''}<p>${q.e}</p></div><button class="go" id="next">${S.i+1<n?'Soalan seterusnya':'Lihat markah'}</button>`:`<button class="go" id="check" ${ready(q,S.d)?'':'disabled'}>Semak jawapan</button>`}</div></section>`}
+
+function vEnd(){const n=S.ids.length,ok=S.ids.filter(i=>S.ans[i]).length,wrong=S.ids.filter(i=>!S.ans[i]),r=ok/n;
+ const msg=r===1?'Semua betul. Kamu sudah menguasai unit ini.':r>=.8?'Bagus! Semak semula beberapa perkara di bawah.':r>=.5?'Usaha yang baik. Baca penerangan, kemudian cuba soalan yang salah.':'Ulang kaji unit ini perlahan-lahan, kemudian cuba lagi.';
+ return `<section class="card"><div class="in"><h2 tabindex="-1">Markah kamu</h2><p class="score">${ok} / ${n}</p><p>${msg}</p>
+<div class="sub">${[G,P].map(s=>{const a=S.ids.filter(i=>by[i].s===s),c=a.filter(i=>S.ans[i]).length;return a.length?`<div><span><span>${s}</span><span>${c} / ${a.length}</span></span><div class="meter"><i style="width:${c/a.length*100}%"></i></div></div>`:''}).join('')}</div>
+<div class="acts">${wrong.length?'<button class="go" id="retry">Cuba soalan yang salah</button>':''}<button id="home">Pilih kuiz lain</button></div>
+${wrong.length?`<h3 style="margin-top:30px">Ulang kaji</h3><ul class="rev">${wrong.map(i=>`<li><p><strong>${by[i].q}</strong></p><p>Jawapan: ${answer(by[i])}</p><p>${by[i].e}</p></li>`).join('')}</ul>`:''}</div></section>`}
+
+function draw(top){const f=document.activeElement?.id;app.innerHTML=S.view==='start'?vStart():S.view==='quiz'?vQuiz():vEnd();
+ if(top){scrollTo(0,0);app.querySelector('h1,h2')?.focus({preventScroll:true})}else if(f)document.getElementById(f)?.focus({preventScroll:true});}
+
+app.addEventListener('input',e=>{if(e.target.id!=='sim')return;const q=by[S.ids[S.i]];S.d=+e.target.value;
+ if(q.pic==='spinSim')document.getElementById('turn').setAttribute('transform',`rotate(${-S.d} 330 130)`);else document.getElementById('shad').innerHTML=shadow(S.d);
+ document.getElementById('check').disabled=!ready(q,S.d)});
+app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.m)return start(Q.filter(q=>b.dataset.m==='all'||q.id[0]===b.dataset.m).map(q=>q.id));
+ if(b.id==='quit'||b.id==='home'){S={view:'start'};return draw(1)}
+ if(b.id==='retry')return start(S.ids.filter(i=>!S.ans[i]));
+ const q=by[S.ids[S.i]];
+ if(b.dataset.o){const k=+b.dataset.o;S.d=q.t==='multi'?S.d.includes(k)?S.d.filter(x=>x!==k):[...S.d,k]:k;return draw()}
+ if(b.dataset.k){S.d[+b.dataset.k]=+b.dataset.j;return draw()}
+ if(b.id==='check'){S.ans[q.id]=right(q,S.d);S.done=true;draw();const f=app.querySelector('.fb');f.focus({preventScroll:true});document.getElementById('next').scrollIntoView({block:'nearest'});return}
+ if(b.id==='next'){if(S.i+1<S.ids.length){S.i++;S.d=fresh(by[S.ids[S.i]]);S.done=false}else S.view='end';draw(1)}
+});
+const boot=d=>{if(d&&d.view&&(d.ids||[]).every(i=>by[i]))S=d;draw()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
+hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+</script>
+</body>
+</html>
