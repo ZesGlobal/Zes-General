@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Misi 30 Hari Ramadan</title>
-<meta name="claude:search" content="Aplikasi Ramadan kanak-kanak dalam Bahasa Melayu: cabaran 30 kunci. Siapkan 10 misi setiap hari, dari pagi hingga malam: ilmu, hafalan, kata Arab, game, latih minda, kisah teladan, aktiviti, kebaikan, checklist ibadah dan diari, untuk membuka satu kunci dan mendapat huruf rahsia. Diari Ramadan dengan tulisan dan lukisan disimpan setiap tahun, boleh dicetak, dan aplikasi boleh digunakan semula pada Ramadan berikutnya. Ramadan 30-day lock challenge, checklist and mini-game app for kids, four illustrated Ramadan worlds with golden locks.">
+<meta name="claude:search" content="Aplikasi Ramadan kanak-kanak dalam Bahasa Melayu: cabaran 30 kunci. Siapkan 10 misi setiap hari, dari pagi hingga malam: ilmu, hafalan, kata Arab, game, latih minda, kisah teladan, aktiviti, kebaikan, checklist ibadah dan diari, untuk membuka satu kunci dan mendapat huruf rahsia. Diari Ramadan dengan tulisan dan lukisan disimpan setiap tahun, boleh dicetak, dan aplikasi boleh digunakan semula pada Ramadan berikutnya. Buku cerita kisah teladan bergambar dan lagu latar permainan. Ramadan 30-day lock challenge, checklist and mini-game app for kids, four illustrated Ramadan worlds with golden locks.">
 <style>
 /*FON*/
 .arab{font-family:AQ,serif;direction:rtl;font-weight:400}
@@ -45,6 +45,11 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;bo
 .rsa{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:14px 0 4px}.rsa button{font-size:12px;padding-inline:0!important;border-radius:16px;padding:8px 0 7px;color:var(--lembut)}.rsa svg{display:block;width:46px;max-width:84%;margin:0 auto 5px}.rsa .ok{background:#fff0c9;color:var(--ink);font-weight:800;box-shadow:inset 0 0 0 2.5px var(--kuning)}
 .lap{display:grid;grid-template-columns:1fr 1fr;gap:8px}.lap div{background:#f7f2fc;border-radius:16px;padding:11px 13px;font-size:14px;line-height:1.25;color:var(--lembut)}.lap b{display:block;font:800 26px/1.1 B;color:var(--ink)}.jrl{display:flex;gap:12px;margin-bottom:12px}.jrl svg{width:38px;height:38px;flex:none}.jrl p{overflow-wrap:anywhere}
 .btn:disabled{filter:grayscale(1) opacity(.5)}
+/* buku cerita dan lagu */
+.mjh .lgb{margin-left:auto;margin-right:8px;display:grid;place-items:center}.mjh .lgb svg{width:23px;height:23px}.mjh .lgb+.ttp{margin-left:0}
+.ksh .gb>svg{display:block;width:100%;height:100%}.ksh .gb .pj{position:absolute;inset:0;width:110px;height:110px;margin:auto}.bc{margin-top:14px;display:inline-flex!important;align-items:center;gap:8px}.bc svg{width:22px;height:22px}.bc.ok{background:#fff0c9}
+.slk{display:flex;gap:10px;margin-top:16px}.slk .k{flex:1}
+.rak{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}.rak button{background:#f7f2fc;border-radius:6px 14px 14px 6px;overflow:hidden;border-left:6px solid #cdbfe4;font-size:13px;line-height:1.2;text-align:left;display:flex;flex-direction:column}.rak svg{display:block;width:100%}.rak span{padding:7px 8px 9px;font-weight:800}
 /* diari */
 .mjb.drj{justify-content:flex-start}.dulu,.srt{background:#fff0c9!important;border-radius:20px}.dulu{padding:13px 16px;margin-bottom:16px}.srt p,.dulu p{white-space:pre-wrap;overflow-wrap:anywhere}
 .lks{background:#fff;border-radius:18px;overflow:hidden;box-shadow:inset 0 0 0 2px #e3d8f2}.lks svg{display:block;width:100%}#mj .lks{touch-action:none;cursor:crosshair}
@@ -109,7 +114,7 @@ const keT=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)}, t
 // Anggaran 1 Ramadan bermula 8 Februari 2027 (1448H). Tahun hijrah purata 354.367 hari; ibu bapa boleh ubah tarikh.
 const ASAS='2027-02-08', anggar=had=>{for(let k=0;;k++){const t=tmb(ASAS,Math.round(354.367*k));if(t>=had)return t}};
 const musim=m=>`Ramadan ${1448+Math.round(beza(ASAS,m)/354.367)}H`, tarikhP=s=>keT(s).toLocaleDateString('ms-MY',{day:'numeric',month:'long',year:'numeric'});
-const KUNCI='misi30ramadan', BAKU=()=>({v:2,aktif:0,mula:anggar(tmb(tkh(),-40)),uji:false,kejar:false,sasar:99,penuh:true,bunyi:true,kenal:false,anak:[{nama:'',watak:'adam',hari:{},tambah:[]}]});
+const KUNCI='misi30ramadan', BAKU=()=>({v:2,aktif:0,mula:anggar(tmb(tkh(),-40)),uji:false,kejar:false,sasar:99,penuh:true,bunyi:true,lagu:'lagu',kenal:false,anak:[{nama:'',watak:'adam',hari:{},tambah:[]}]});
 let S=BAKU(); try{const t=JSON.parse(localStorage.getItem(KUNCI));if(t?.anak?.length)S={...S,v:1,...t}}catch{}
 const simpan=()=>{try{localStorage.setItem(KUNCI,JSON.stringify(S))}catch{toast('Simpanan gagal. Minta ibu bapa simpan sandaran')}};
 const anak=()=>S.anak[S.aktif]||S.anak[S.aktif=0];
@@ -195,6 +200,8 @@ const manggaG=(jenis,tx='')=>{const[b,t,g]={buka:['url(#gH)','#fff','#06594e'],k
 navigator.storage?.persist?.().catch(()=>{});
 if((S.v||1)<2){for(const a of S.anak)for(const h of Object.values(a.hari))if(h.main)h.buka='2000-01-01';S.v=2;S.uji=false;delete S.semua}
 
+/*BABAK*/
+/*LAGU*/
 /* ---------- skrin ---------- */
 function lukis(){
  tema(mg(tab=='hari'?hari:hariUtama()));
@@ -241,7 +248,7 @@ const siapM=m=>[...D.minggu[m].kod].every((_,i)=>terbuka(mula[m]+i));
 function sGanjaran(){
  const H_=Object.values(anak().hari),p=H_.filter(h=>h.puasa=='penuh').length,s=H_.reduce((a,h)=>a+['subuh','zuhur','asar','maghrib','isyak'].filter(k=>h.c[k]).length,0),b=H_.filter(h=>h.c.misi).length;
  return `${tajuk('Peti Tok Wan','Setiap kunci memberi satu huruf. Lengkapkan perkataan untuk membuka peti.',mg(hariUtama()))}<div class="helai">${D.minggu.map((w,m)=>`<div class="ptk" style="--a:${DUNIA[m].a};--b:${DUNIA[m].b};--c:${DUNIA[m].c}"><div class="pt"><svg viewBox="0 -12 120 106" aria-hidden="true">${siapM(m)?G.petiBuka:G.peti}</svg><div><h2>${w.nama}</h2><p>${siapM(m)?w.maksud:`${DUNIA[m].n} · Hari ${mula[m]} hingga ${mula[m]+w.kod.length-1}`}</p></div></div><div class="huruf">${[...w.kod].map((c,i)=>{const o=terbuka(mula[m]+i);return`<span class="${o?'ok':''}">${o?c:''}</span>`}).join('')}</div></div>`).join('')}
- <div class="kad"><h2>Lencana pangkat</h2><div class="pgk">${TAHAP.map(([n,t],i)=>`<div class="${jKunci()>=n?'':'x'}"><svg viewBox="0 0 60 66" aria-hidden="true"><path d="M16 36l-6 27 12-6 8 8V40zM44 36l6 27-12-6-8 8V40z" fill="${DUNIA[i%4].k}"/><circle cx="30" cy="26" r="25" fill="#a8660a"/><circle cx="30" cy="24" r="25" fill="url(#gE)"/><circle cx="30" cy="24" r="18" fill="${DUNIA[i%4].b}"/><text x="30" y="31" text-anchor="middle" font-family="B" font-weight="800" font-size="19" fill="#fff">${n||'★'}</text></svg>${t}</div>`).join('')}</div></div><div class="kad"><h2>Usaha ${esc(anak().nama||'kamu')} setakat ini</h2><p>${p} hari puasa penuh, ${s} solat fardu dan ${b} misi kebaikan.</p></div></div>`;
+ ${(L=>L.length?`<div class="kad"><h2>Rak buku cerita</h2><p>${L.length} daripada 30 kisah sudah dikumpul. Tekan untuk baca semula.</p><div class="rak">${L.map(n=>{const k=D.kisah[(n-1+pus()*11)%30];return`<button data-kisah="${n}">${babak(k[1][0][0],'r'+n)}<span>${k[0]}</span></button>`}).join('')}</div></div>`:'')(Object.keys(anak().hari).filter(n=>anak().hari[n].ks))}<div class="kad"><h2>Lencana pangkat</h2><div class="pgk">${TAHAP.map(([n,t],i)=>`<div class="${jKunci()>=n?'':'x'}"><svg viewBox="0 0 60 66" aria-hidden="true"><path d="M16 36l-6 27 12-6 8 8V40zM44 36l6 27-12-6-8 8V40z" fill="${DUNIA[i%4].k}"/><circle cx="30" cy="26" r="25" fill="#a8660a"/><circle cx="30" cy="24" r="25" fill="url(#gE)"/><circle cx="30" cy="24" r="18" fill="${DUNIA[i%4].b}"/><text x="30" y="31" text-anchor="middle" font-family="B" font-weight="800" font-size="19" fill="#fff">${n||'★'}</text></svg>${t}</div>`).join('')}</div></div><div class="kad"><h2>Usaha ${esc(anak().nama||'kamu')} setakat ini</h2><p>${p} hari puasa penuh, ${s} solat fardu dan ${b} misi kebaikan.</p></div></div>`;
 }
 function laporan(H_=anak().hari){
  const h=Object.values(H_),c=k=>h.filter(x=>x[k]).length,md=h.filter(x=>x.md),sol=h.reduce((a,x)=>a+Object.keys(SOL).filter(k=>x.c[k]).length,0);
@@ -268,7 +275,7 @@ async function failS(){
 const TK=/^\d{4}-\d\d-\d\d$/, bersih=o=>Object.fromEntries(Object.entries(o||{}).filter(([n])=>n>=1&&n<=30).map(([n,h])=>[+n,{c:{...h.c},puasa:PUASA.some(p=>p[0]==h.puasa)?h.puasa:'',main:h.main?1:0,il:h.il?1:0,hf:h.hf?1:0,kt:h.kt?1:0,ks:h.ks?1:0,ak:h.ak?1:0,md:Math.min(6,Math.max(0,h.md|0)),jr:h.jr&&h.jr.m>=0&&h.jr.m<5?{m:h.jr.m|0,t:String(h.jr.t).slice(0,240),k:String(h.jr.k||'').slice(0,600),g:GARIS.test(h.jr.g)?h.jr.g:'',d:TK.test(h.jr.d)?h.jr.d:''}:null,buka:TK.test(h.buka)?h.buka:''}]));
 function pulih(kod){try{const t=JSON.parse(decodeURIComponent(escape(atob(kod.trim()))));
    if(!Array.isArray(t.anak)||!t.anak.length||!TK.test(t.mula))throw 0;
-   S={...BAKU(),aktif:0,mula:t.mula,uji:!!t.uji,kejar:!!t.kejar,kenal:true,penuh:t.penuh!==false,sasar:[3,5].includes(t.sasar)?t.sasar:99,bunyi:!!t.bunyi,anak:t.anak.slice(0,5).map(a=>({nama:String(a.nama||'').slice(0,16),watak:a.watak=='sofea'?'sofea':'adam',aras:[1,2,3].includes(a.aras)?a.aras:2,tambah:(Array.isArray(a.tambah)?a.tambah:[]).map(x=>({id:+x.id||0,nama:String(x.nama).slice(0,40)})),hari:bersih(a.hari),surat:String(a.surat||'').slice(0,800),arkib:(Array.isArray(a.arkib)?a.arkib:[]).filter(x=>TK.test(x?.mula)).map(x=>({mula:x.mula,hari:bersih(x.hari),surat:String(x.surat||'').slice(0,800)}))}))};
+   S={...BAKU(),aktif:0,mula:t.mula,uji:!!t.uji,kejar:!!t.kejar,kenal:true,penuh:t.penuh!==false,sasar:[3,5].includes(t.sasar)?t.sasar:99,bunyi:!!t.bunyi,lagu:['lagu','kompang',''].includes(t.lagu)?t.lagu:'lagu',anak:t.anak.slice(0,5).map(a=>({nama:String(a.nama||'').slice(0,16),watak:a.watak=='sofea'?'sofea':'adam',aras:[1,2,3].includes(a.aras)?a.aras:2,tambah:(Array.isArray(a.tambah)?a.tambah:[]).map(x=>({id:+x.id||0,nama:String(x.nama).slice(0,40)})),hari:bersih(a.hari),surat:String(a.surat||'').slice(0,800),arkib:(Array.isArray(a.arkib)?a.arkib:[]).filter(x=>TK.test(x?.mula)).map(x=>({mula:x.mula,hari:bersih(x.hari),surat:String(x.surat||'').slice(0,800)}))}))};
    msm=-1;hari=hariUtama();simpan();lukis();toast('Simpanan dipulihkan')}catch{toast('Simpanan tidak sah. Guna fail atau kod penuh.')}}
 function sIbu(){
  const a=anak();
@@ -278,7 +285,7 @@ function sIbu(){
  <div class="kad"><h2>Anak</h2><div class="org">${S.anak.map((x,i)=>`<button data-anak="${i}" aria-pressed="${i==S.aktif}" class="${i==S.aktif?'ok':''}"><svg viewBox="6 0 88 100" aria-hidden="true">${G[x.watak]}</svg>${esc(x.nama||'Anak '+(i+1))}</button>`).join('')}</div>
  <label class="f" for="nama">Nama anak<input id="nama" maxlength="16" autocomplete="off" value="${esc(a.nama)}"></label><p class="lb">Aras latih minda</p><div class="pil">${['7–8 tahun','9–10 tahun','11–12 tahun'].map((t,i)=>`<button data-aras="${i+1}" aria-pressed="${aras()==i+1}" class="${aras()==i+1?'ok':''}">${t}</button>`).join('')}</div><div class="btns"><button class="btn g" data-watak="adam">Guna Adam</button><button class="btn g" data-watak="sofea">Guna Sofea</button>${S.anak.length<5?'<button class="btn k" data-baru>Tambah anak</button>':''}</div></div>
  <div class="kad"><h2>Checklist sendiri</h2>${a.tambah.map(t=>`<div class="tg"><span style="flex:1">${esc(t.nama)}</span><button class="btn g" data-buang="${t.id}">Buang</button></div>`).join('')}<form id="ft"><label class="f" for="tugas">Tugasan baharu<input id="tugas" maxlength="40" placeholder="Contoh: Hafal satu doa" autocomplete="off"></label><div class="btns"><button class="btn">Tambah</button></div></form></div>
- <div class="kad"><h2>Tetapan</h2><label class="f" for="mula">Hari pertama Ramadan<input type="date" id="mula" value="${S.mula}"></label><p style="margin:6px 0">Tukar jika tarikh rasmi berbeza.</p><p style="margin-top:14px">Bilangan misi untuk buka kunci</p><div class="pil" style="margin-top:8px">${[[1,'Penuh: 10 misi'],[0,'Ringkas: 5 misi']].map(([v,t])=>`<button data-penuh="${v}" aria-pressed="${S.penuh==!!v}" class="${S.penuh==!!v?'ok':''}">${t}</button>`).join('')}</div><p style="margin:6px 0;color:var(--lembut)">Mod ringkas sesuai untuk hari sekolah. Lima misi lain menjadi bonus.</p><p style="margin-top:14px">Checklist yang perlu ditanda untuk buka kunci</p><div class="pil" style="margin-top:8px">${[3,5,99].map(n=>`<button data-sasar="${n}" aria-pressed="${S.sasar==n}" class="${S.sasar==n?'ok':''}">${n==99?'Semua':n+' ibadah'}</button>`).join('')}</div><label class="tg"><input type="checkbox" id="kejar" ${S.kejar?'checked':''}>Benarkan anak mengejar hari yang tertinggal</label><label class="tg"><input type="checkbox" id="uji" ${S.uji?'checked':''}>Mod cubaan: tidak perlu tunggu esok</label><label class="tg"><input type="checkbox" id="bunyi" ${S.bunyi?'checked':''}>Bunyi permainan</label></div>
+ <div class="kad"><h2>Tetapan</h2><label class="f" for="mula">Hari pertama Ramadan<input type="date" id="mula" value="${S.mula}"></label><p style="margin:6px 0">Tukar jika tarikh rasmi berbeza.</p><p style="margin-top:14px">Bilangan misi untuk buka kunci</p><div class="pil" style="margin-top:8px">${[[1,'Penuh: 10 misi'],[0,'Ringkas: 5 misi']].map(([v,t])=>`<button data-penuh="${v}" aria-pressed="${S.penuh==!!v}" class="${S.penuh==!!v?'ok':''}">${t}</button>`).join('')}</div><p style="margin:6px 0;color:var(--lembut)">Mod ringkas sesuai untuk hari sekolah. Lima misi lain menjadi bonus.</p><p style="margin-top:14px">Checklist yang perlu ditanda untuk buka kunci</p><div class="pil" style="margin-top:8px">${[3,5,99].map(n=>`<button data-sasar="${n}" aria-pressed="${S.sasar==n}" class="${S.sasar==n?'ok':''}">${n==99?'Semua':n+' ibadah'}</button>`).join('')}</div><label class="tg"><input type="checkbox" id="kejar" ${S.kejar?'checked':''}>Benarkan anak mengejar hari yang tertinggal</label><label class="tg"><input type="checkbox" id="uji" ${S.uji?'checked':''}>Mod cubaan: tidak perlu tunggu esok</label><label class="tg"><input type="checkbox" id="bunyi" ${S.bunyi?'checked':''}>Bunyi kesan permainan</label><p class="lb">Lagu latar permainan</p><div class="pil">${[['lagu','Lagu penuh'],['kompang','Kompang sahaja'],['','Tutup']].map(([v,t])=>`<button data-lagu="${v}" aria-pressed="${S.lagu==v}" class="${S.lagu==v?'ok':''}">${t}</button>`).join('')}</div></div>
  <div class="kad"><h2>Ramadan tahun depan</h2><p>Mulakan 30 kunci dari awal untuk semua anak. Diari, lukisan dan laporan ${musim(S.mula)} disimpan dalam halaman Diari.</p>${sahkan?`<label class="f" for="mulaB">Hari pertama Ramadan baharu<input type="date" id="mulaB" value="${anggar([tmb(S.mula,300),tmb(tkh(),-40)].sort()[1])}"></label><p style="margin:6px 0">Ini tarikh anggaran. Semak dengan pengumuman rasmi.</p><div class="btns"><button class="btn k" data-musim>Mula Ramadan baharu</button><button class="btn g" data-sah="0">Batal</button></div>`:`<div class="btns"><button class="btn" data-sah="1">Sediakan Ramadan baharu</button>${bolehUndur()?`<button class="btn g" data-undurm>Kembali ke ${musim(a.arkib.at(-1).mula)}</button>`:''}</div>`}</div>
  <div class="kad"><h2>Nota untuk ibu bapa</h2><p>Bintang ialah ganjaran usaha dalam permainan, bukan ukuran pahala. Galakkan anak menanda dengan jujur. Rumi dalam hafalan hanya panduan, jadi bimbing sebutan anak dengan mushaf atau guru. Benarkan anak berbuka jika pening, lemah atau sakit.</p></div>
  <div class="kad"><h2>Simpanan</h2><p>Diari dan kemajuan disimpan dalam telefon ini sahaja. Simpan fail sandaran selepas setiap Ramadan, supaya diari tidak hilang jika telefon ditukar atau pelayar dibersihkan.</p><div class="btns"><button class="btn k" data-fail>Simpan fail sandaran</button><button class="btn g" data-salin>Salin kod</button></div><label class="f" for="fsb">Pulihkan daripada fail<input type="file" id="fsb" accept=".txt,text/plain"></label><p style="margin:6px 0;color:var(--lembut)">Simpanan yang dipulihkan menggantikan semua data dalam telefon ini.</p><label class="f" for="kod">Tampal kod simpanan<textarea id="kod" rows="3"></textarea></label><div class="btns"><button class="btn g" data-pulih>Pulihkan</button></div></div></div>`;
@@ -291,12 +298,14 @@ document.addEventListener('click',e=>{
  else if(d.aras){anak().aras=+d.aras;simpan();lukis()}
  else if(d.penuh){S.penuh=d.penuh=='1';simpan();lukis()}
  else if('lapor'in d){const t=`Laporan Ramadan ${anak().nama||'anak'}\n`+laporan().map(([n,t])=>`${t}: ${n}`).join('\n');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Laporan disalin'),()=>toast('Telefon ini tidak membenarkan salinan'))}
+ else if('lagu'in d){S.lagu=d.lagu;if(d.lagu)S.lagu0=d.lagu;simpan();lukis()}
  else if(d.sasar){S.sasar=+d.sasar;simpan();lukis()}
  else if(d.go){hari+=+d.go;pergi()}
  else if(d.hari){const n=+d.hari;if(capai(n)){hari=n;tab='hari';pergi()}else{bunyi(180);toast(n>semasa()?`Buka kunci ${semasa()} dahulu`:`Kunci ${n} boleh dicuba ${bila(n)}`)}}
  else if(d.sm){const h=H(hari);h.c[d.sm]=!h.c[d.sm];simpan();bunyi(...(h.c[d.sm]?[660,880]:[330]));lukis();$(`[data-sm="${d.sm}"]`).focus({preventScroll:true})}
  else if(d.puasa){const h=H(hari);h.puasa=h.puasa==d.puasa?'':d.puasa;simpan();bunyi(660,880);lukis();$(`[data-puasa="${d.puasa}"]`).focus({preventScroll:true})}
  else if('main'in d)mulaMain();
+ else if(d.kisah){hari=+d.kisah;mulaKisah()}
  else if(d.skrin)({ilmu:mulaIlmu,hafal:mulaHafal,kata:mulaKata,minda:mulaMinda,kisah:mulaKisah,aktiviti:mulaAktiviti,jurnal:mulaJurnal})[d.skrin]();
  else if(d.anak){S.aktif=+d.anak;msm=-1;hari=hariUtama();simpan();lukis()}
  else if(d.watak){anak().watak=d.watak;simpan();lukis()}
@@ -319,17 +328,19 @@ document.addEventListener('change',e=>{const t=e.target;if(t.id=='fsb'&&t.files[
 document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id=='fl'){const u=new Date().getFullYear()-$('#lahir').value;if(u>=18&&u<100){lulusIbu=true;lukis()}else toast('Minta ibu atau bapa masukkan tahun lahir');return}const v=$('#tugas').value.trim();if(v){anak().tambah.push({id:Date.now(),nama:v});simpan();lukis();toast('Tugasan ditambah')}});
 
 /* ---------- permainan ---------- */
-let henti=null, giliran=0;
-function tutup(){henti?.();henti=null;$('#mj').hidden=true;document.body.style.overflow='';lukis()}
+let henti=null, giliran=0, lgTidur=null;
+const berhenti=()=>{henti?.();henti=null;laguHenti();senyap()};
+function tutup(){berhenti();$('#mj').hidden=true;document.body.style.overflow='';lukis()}
+const IKL=()=>gl(S.lagu?'<path d="M9 18V5.500l11-2V16M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>':'<path d="M9 18V9M9 5.500l11-2V16M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM3 3l18 18"/>');
 function mulaMain(){
- henti?.();henti=null;giliran++;$('#tst').hidden=true;
+ berhenti();giliran++;$('#tst').hidden=true;
  const [,,,j,x]=D.hari[hari-1],m=$('#mj');m.hidden=false;document.body.style.overflow='hidden';
- m.innerHTML=`<div class="mjh"><div class="b">${NAMA[j]}</div><button aria-label="Tutup permainan">×</button></div><div class="mjb"></div>`;
- $('.mjh button').onclick=tutup;$('.mjh button').focus();
+ m.innerHTML=`<div class="mjh"><div class="b">${NAMA[j]}</div><button class="lgb" aria-label="Lagu latar" aria-pressed="${!!S.lagu}">${IKL()}</button><button class="ttp" aria-label="Tutup permainan">×</button></div><div class="mjb"></div>`;
+ $('.ttp').onclick=tutup;$('.ttp').focus();$('.lgb').onclick=()=>{const b=$('.lgb');S.lagu=S.lagu?'':S.lagu0||'lagu';simpan();b.innerHTML=IKL();b.setAttribute('aria-pressed',!!S.lagu);S.lagu?laguMula(LAGUG[j]):laguHenti()};laguMula(LAGUG[j]);
  const g=giliran;main[j]($('.mjb'),x,rawak(hari*977+pus()*7919+(H(hari).main?Date.now()%99991:0)),()=>{if(g==giliran&&!m.hidden)setTimeout(()=>{if(g==giliran&&!m.hidden)menang()},600)});
 }
 function skrin(t){
- henti?.();henti=null;giliran++;$('#tst').hidden=true;const m=$('#mj');m.hidden=false;m.scrollTop=0;document.body.style.overflow='hidden';
+ berhenti();giliran++;$('#tst').hidden=true;const m=$('#mj');m.hidden=false;m.scrollTop=0;document.body.style.overflow='hidden';
  m.innerHTML=`<div class="mjh"><div class="b">${t}</div><button aria-label="Tutup">×</button></div><div class="mjb"></div>`;$('.mjh button').onclick=tutup;$('.mjh button').focus();return $('.mjb');
 }
 function siapSkrin(e,t,p){
@@ -360,10 +371,20 @@ function soalMinda(a,r){
  return A.map(f=>f());
 }
 function mulaMinda(){const e=skrin('Latih minda');kuiz(e,soalMinda(aras(),rawak(hari*191+pus()*7919+aras()*13+(H(hari).md?Date.now()%9973:0))),k=>{const h=H(hari);h.md=Math.max(h.md||0,k+1);simpan();siapSkrin(e,`${k} / 5 tepat`,k==5?'Semua tepat pada cubaan pertama! Kamu dapat 3 bintang.':'Bagus, kamu selesaikan semuanya. Kamu dapat 3 bintang.')})}
+// Baca kuat menggunakan suara Melayu (atau Indonesia) dalam telefon, jika ada.
+const senyap=()=>{try{speechSynthesis.cancel()}catch{}};
+const suara=()=>{try{const v=speechSynthesis.getVoices();return v.find(x=>/^ms/i.test(x.lang))||v.find(x=>/^id/i.test(x.lang))}catch{}};
+function baca(t,b){
+ const aktif=b.classList.contains('ok');senyap();b.classList.remove('ok');if(aktif)return;const v=suara();if(!v)return toast('Telefon ini tiada suara Bahasa Melayu. Baca bersama ibu ayah');
+ const u=new SpeechSynthesisUtterance(t.replace(/ﷺ/g,'sallallahu alaihi wasallam'));u.voice=v;u.lang=v.lang;u.rate=.88;u.onend=u.onerror=()=>b.classList.remove('ok');b.classList.add('ok');speechSynthesis.speak(u);
+}
 function mulaKisah(){
- const[t,c,...q]=isi('kisah'),e=skrin('Kisah teladan');
- e.innerHTML=`<div class="ksh"><div class="gb">${latar(mg(hari),440,'dunia')}</div><div><h2>${t}</h2><p>${c}</p></div></div><button class="btn k besar" data-lagi style="margin-top:18px">Jawab satu soalan</button>`;
- $('[data-lagi]',e).onclick=()=>kuiz(e,[q],()=>{H(hari).ks=1;simpan();siapSkrin(e,'Syabas!','Ceritakan kisah ini kepada keluarga. Kamu dapat 2 bintang.')});
+ const[t,P,pg,...q]=isi('kisah'),e=skrin('Kisah teladan');let i=0;
+ const lk=()=>{senyap();const ak=i==P.length,tx=ak?pg:P[i][1];
+  e.innerHTML=`<div class="tit">${[...P,0].map((_,k)=>`<i class="${k<i?'ok':k==i?'kini':''}"></i>`).join('')}</div><div class="ksh"><div class="gb">${ak?`${latar(mg(hari),440,'dunia')}<svg class="pj" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#1d2350" stroke-width="2">${G.ikon.bintang}</g></svg>`:babak(P[i][0],i)}</div><div><h2>${ak?'Apa kita belajar?':t}</h2><p aria-live="polite">${tx}</p><button class="btn g bc">${gl('<path d="M4 9.500v5h4l5 4.500V5L8 9.500zM16.500 9a4.500 4.500 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/>')}Baca kuat</button></div></div><div class="slk">${i?'<button class="btn g" data-balik>Kembali</button>':''}<button class="btn k" data-lagi>${ak?'Jawab satu soalan':'Seterusnya'}</button></div>`;
+  $('.bc',e).onclick=v=>baca((ak||i?'':t+'. ')+tx,v.currentTarget);$('[data-balik]',e)?.addEventListener('click',()=>{i--;lk()});
+  $('[data-lagi]',e).onclick=()=>{if(ak){senyap();return kuiz(e,[q],()=>{const baru=!H(hari).ks;H(hari).ks=1;simpan();siapSkrin(e,'Syabas!','Ceritakan kisah ini kepada keluarga.'+(baru?' Kamu dapat 2 bintang.':''))})}i++;bunyi(520);lk();$('#mj').scrollTop=0};$('[data-lagi]',e).focus({preventScroll:true})};
+ lk();
 }
 function mulaAktiviti(){
  const[t,...L]=D.aktiviti[hari-1],e=skrin('Tanpa skrin'),q=new Set;
@@ -427,7 +448,7 @@ function mulaHafal(){
   $('[data-lagi]',e).onclick=()=>{bunyi(660);if(++p<3){t_();$('#mj').scrollTop=0;$('[data-lagi]',e).focus({preventScroll:true})}else{H(hari).hf=1;simpan();siapSkrin(e,'Syabas!','Baca hafalan ini di depan keluarga malam ini. Kamu dapat 2 bintang.')}}};t_();
 }
 function menang(){
- henti?.();henti=null;const h=H(hari),baru=!h.main;h.main=1;simpan();bunyi(523,659,784);
+ berhenti();const h=H(hari),baru=!h.main;h.main=1;simpan();bunyi(523,659,784);
  const n=siapT(hari).filter(Boolean).length,e=$('.mjb');e.className='mjb mng';
  e.innerHTML=`<h2>Game siap!</h2><svg viewBox="0 0 100 96" aria-hidden="true">${G.oyen}</svg><p>${!baru?'Bagus, kamu berlatih lagi!':n==TUGAS()?'Semua misi siap. Masa untuk buka kunci!':`Kamu dapat 3 bintang. Tinggal ${TUGAS()-n} misi lagi.`}</p><div class="btns" style="justify-content:center"><button class="btn k">Teruskan</button></div>`;
  const b=$('.btn',e);b.onclick=()=>{tutup();if(!siapT(hari).includes(false))scrollTo(0,0)};b.focus();
@@ -519,7 +540,7 @@ const main={
  }
 };
 const mulakan=d=>{hari=hariUtama();if(d?.hari&&capai(d.hari)){hari=d.hari;tab=d.tab}lukis()};
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&$('#mj').hidden&&tab!='ib'&&!$('.kenal'))lukis()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){senyap();lgTidur=lg?.nama;laguHenti()}else if(lgTidur&&!$('#mj').hidden&&$('.lgb')){laguMula(lgTidur);lgTidur=null}if(!document.hidden&&$('#mj').hidden&&tab!='ib'&&!$('.kenal'))lukis()});
 window.claude?.hot?.snapshot(()=>({hari,tab}));
 window.claude?.hot?.ready?window.claude.hot.ready(mulakan):mulakan(window.claude?.hot?.data);
 }

@@ -10,5 +10,5 @@ for w, n in zip(data["minggu"], (7,7,7,9)): assert len(w["kod"]) == n
 assert all(len(data[k]) == 30 for k in ("hari", "hafal", "kuiz", "kisah", "kata", "aktiviti", "jurnal"))
 j = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
 t = (D/"app/templat.html").read_text()
-for k, v in (("/*FON*/", fon), ("/*DATA*/null", j(data)), ("/*GAMBAR*/null", j(G))): assert t.count(k) == 1; t = t.replace(k, v)
+for k, v in (("/*BABAK*/", (D/"app/babak.js").read_text()), ("/*LAGU*/", (D/"app/lagu.js").read_text()), ("/*FON*/", fon), ("/*DATA*/null", j(data)), ("/*GAMBAR*/null", j(G))): assert t.count(k) == 1; t = t.replace(k, v)
 (D/"app/index.html").write_text(t); print("app", len(t)//1024, "KB")
