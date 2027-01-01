@@ -7,7 +7,7 @@ fon = "".join(f'@font-face{{font-family:{f};font-weight:{w};src:url(data:font/wo
 G = dict(adam=b.watak("adam",teruja=True), sofea=b.watak("sofea",teruja=True), oyen=b.oyen(), peti=b.peti(), petiBuka=b.peti(buka=True), ikon=b.IK)
 data = json.loads((D/"data.json").read_text())
 for w, n in zip(data["minggu"], (7,7,7,9)): assert len(w["kod"]) == n
-assert all(len(data[k]) == 30 for k in ("hari", "hafal", "kuiz"))
+assert all(len(data[k]) == 30 for k in ("hari", "hafal", "kuiz", "kisah", "kata", "aktiviti", "jurnal"))
 j = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
 t = (D/"app/templat.html").read_text()
 for k, v in (("/*FON*/", fon), ("/*DATA*/null", j(data)), ("/*GAMBAR*/null", j(G))): assert t.count(k) == 1; t = t.replace(k, v)
