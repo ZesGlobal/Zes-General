@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Misi 30 Hari Ramadan</title>
-<meta name="claude:search" content="Aplikasi Ramadan kanak-kanak dalam Bahasa Melayu: checklist ibadah harian, 30 misi, permainan mini setiap hari, peta bintang dan peti kod rahsia. Ramadan checklist and mini-game app for kids, night-sky illustrated style.">
+<meta name="claude:search" content="Aplikasi Ramadan kanak-kanak dalam Bahasa Melayu: cabaran 30 kunci. Siapkan ilmu, hafalan, game, misi dan checklist ibadah setiap hari untuk membuka satu kunci dan mendapat huruf rahsia. Ramadan 30-day lock challenge, checklist and mini-game app for kids, night-sky illustrated style.">
 <style>
 /*FON*/
+.arab{font-family:AQ,serif;direction:rtl;font-weight:400}
 :root{--malam:#232a6b;--malam2:#39408f;--ink:#1d2350;--kuning:#ffc53d;--teal:#1f9d8f;--krim:#fff8e6}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--malam);color:var(--ink);color-scheme:light;font:600 17px/1.45 N,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
@@ -42,7 +43,18 @@ label.f{display:block;margin-top:12px}input:not([type=checkbox]),textarea{displa
 .tp{position:relative;height:min(62vh,520px);background:var(--malam);border-radius:20px;overflow:hidden;touch-action:none}.tp svg{position:absolute;left:0;top:0;will-change:transform}
 .mng{text-align:center;align-items:center}.mng .gede{font:800 88px/120px B;width:120px;background:var(--kuning);border:5px solid var(--ink);border-radius:22px;margin:14px auto}.mng h2{font-size:34px}.mng svg{width:150px}
 .tst{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:#fff;border:3px solid var(--ink);border-radius:99px;padding:8px 18px;z-index:20;font-weight:800;width:max-content;max-width:92vw}
-@media(prefers-reduced-motion:no-preference){.pop{animation:p .35s}@keyframes p{50%{transform:scale(1.15)}}}
+.tg5{display:flex;align-items:center;gap:14px;width:100%;text-align:left;border-radius:20px;padding:16px 18px;margin-bottom:14px;background:var(--kuning)}.tg5.hf{background:#dcd2f6}.tg5 .b{font-size:23px;display:block}.tg5 small{font-size:14px}.tg5 .tk{margin-left:auto}
+.ayat{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:18px 12px;display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:center;font-size:clamp(28px,8.4vw,38px);line-height:2.1}.ayat button{min-width:44px;padding:0 6px;border-radius:12px;line-height:2.1}.ayat .sorok{background:var(--malam2);color:transparent}.rumi{margin-top:14px;font-weight:800}
+.pilih3{display:grid;gap:10px;margin-top:14px}.pilih3 button{background:#fff;border:3px solid var(--ink);border-radius:16px;min-height:60px;padding:8px 14px;font:600 19px/1.2 B}.pilih3 .ok{background:#8fdccf}.pilih3 .salah{background:#f59a86}
+.manggaB svg,.km svg,.kunci svg{overflow:visible}.bk .manggaB{margin-top:24px}
+.atas small{font-size:14px;color:#ffe08a}.kad small,.main small{font-size:14px}
+.kunci{display:grid;grid-template-columns:128px minmax(0,1fr);gap:18px;align-items:center;margin:14px 0}.kunci svg{display:block;width:100%}.kunci .b{font-size:26px}
+.bar{display:flex;gap:6px;margin:10px 0}.bar i{flex:1;height:14px;border-radius:9px;background:var(--malam2)}.bar .ok{background:var(--kuning)}
+.besar{width:100%;min-height:60px;font-size:23px;margin-bottom:16px}.hero .besar{margin-bottom:18px}
+.stat{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:center}.stat>div>b:first-child{display:block;font:800 40px/1 B}.stat b small{font-size:20px}.lvl{grid-column:1/-1}.bar2{height:16px;border-radius:9px;background:#e3e4f0;overflow:hidden;margin-bottom:6px}.bar2 i{display:block;height:100%;background:#e4572e}
+.km{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px 10px}.km svg{display:block;width:100%;max-width:92px;margin:auto}
+.mj .bk{position:relative;overflow:hidden;max-width:none;width:100%;background:var(--malam);color:#fff;margin:0}.bk .manggaB svg{width:210px}.bk .hasil{max-width:440px}.bk p{margin:8px 0}.bk .besar{margin-top:14px}.naik{background:var(--malam2);border-radius:16px;padding:10px 16px}.kf{position:absolute;top:-20px;width:11px;height:18px;border-radius:3px;opacity:0}
+@media(prefers-reduced-motion:no-preference){.sedia svg{animation:g 1.6s infinite}@keyframes g{0%,70%,100%{transform:none}78%,92%{transform:rotate(-7deg)}85%{transform:rotate(7deg)}}.bk .manggaB:not(.pop) svg{animation:g .45s infinite}.kf{animation:j 2.4s linear forwards}@keyframes j{0%{opacity:1}100%{opacity:1;transform:translateY(105vh) rotate(620deg)}}.pop{animation:p .35s}@keyframes p{50%{transform:scale(1.15)}}}
 </style></head><body>
 <div class="app" id="app"></div><nav class="tab" id="tab" aria-label="Menu utama"></nav><div class="mj" id="mj" role="dialog" aria-modal="true" aria-label="Permainan" hidden></div><div class="tst" id="tst" role="status" hidden></div>
 <script>
@@ -51,21 +63,19 @@ const D=/*DATA*/null, G=/*GAMBAR*/null;
 const $=(s,e=document)=>e.querySelector(s), $$=(s,e=document)=>[...e.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const ik=n=>`<svg viewBox="0 0 40 40" aria-hidden="true"><g stroke="#1d2350" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none">${G.ikon[n]}</g></svg>`;
-const KUNCI='misi30ramadan', BAKU=()=>({v:1,aktif:0,mula:'2027-02-08',semua:true,bunyi:true,anak:[{nama:'',watak:'adam',hari:{},tambah:[]}]});
-let S=BAKU(); try{const t=JSON.parse(localStorage.getItem(KUNCI));if(t?.anak?.length)S={...S,...t}}catch{}
+const KUNCI='misi30ramadan', BAKU=()=>({v:2,aktif:0,mula:'2027-02-08',uji:false,kejar:false,sasar:99,bunyi:true,anak:[{nama:'',watak:'adam',hari:{},tambah:[]}]});
+let S=BAKU(); try{const t=JSON.parse(localStorage.getItem(KUNCI));if(t?.anak?.length)S={...S,v:1,...t}}catch{}
 const simpan=()=>{try{localStorage.setItem(KUNCI,JSON.stringify(S))}catch{}};
 const anak=()=>S.anak[S.aktif]||S.anak[S.aktif=0];
-const H=n=>anak().hari[n]??={c:{},puasa:'',main:0};
+const H=n=>anak().hari[n]??={c:{},puasa:'',main:0,il:0,hf:0};
 const sen=()=>[...D.semak,...anak().tambah.map((t,i)=>['x'+t.id,t.nama])];
-const kira=n=>{const h=anak().hari[n];return h?Object.values(h.c).filter(Boolean).length+(h.puasa?1:0)+(h.main?3:0):0};
+const kira=n=>{const h=anak().hari[n];return h?Object.values(h.c).filter(Boolean).length+(h.puasa?1:0)+(h.main?3:0)+(h.il?1:0)+(h.hf?2:0)+(h.buka?5:0):0};
 const jumlah=()=>Object.keys(anak().hari).reduce((a,n)=>a+kira(n),0);
 const mg=n=>n<=7?0:n<=14?1:n<=21?2:3, mula=[1,8,15,22];
 const hrf=n=>D.minggu[mg(n)].kod[n-mula[mg(n)]];
 const tarikhMula=()=>{const[a,b,c]=S.mula.split('-').map(Number);return new Date(a,b-1,c)};
 const hariIni=()=>{const t=new Date();t.setHours(0,0,0,0);return Math.round((t-tarikhMula())/864e5)+1};
-const buka=n=>S.semua||n<=hariIni();
-let tab='hari', hari=Math.min(30,Math.max(1,hariIni()));
-if(hariIni()<1||hariIni()>30){hari=1;while(hari<30&&anak().hari[hari]?.main)hari++}
+let tab='hari', hari=1, lulusIbu=false;
 let ac;const bunyi=(...f)=>{if(!S.bunyi)return;try{ac??=new AudioContext();ac.resume();f.forEach((q,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.11;o.type='triangle';o.frequency.value=q;g.gain.setValueAtTime(.13,t);g.gain.exponentialRampToValueAtTime(.001,t+.2);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.21)})}catch{}};
 let tt;const toast=s=>{const e=$('#tst');e.textContent=s;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,2400)};
 const rawak=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
@@ -73,65 +83,95 @@ const kocok=(a,r)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r(
 const NAMA={maze:'Bawa Oyen keluar',sifer:'Pecahkan tulisan rahsia',ganda:'Jubin gandaan',cari:'Papan cari kata',betul:'Betul atau salah?',sudoku:'Sudoku juadah',padan:'Padankan kad',tangkap:'Tangkap dengan bakul'};
 const MUKA=()=>`<svg viewBox="6 0 88 100" aria-hidden="true">${G[anak().watak]}</svg>`;
 
+/* ---------- peraturan kunci ---------- */
+const tkh=(t=new Date())=>[t.getFullYear(),t.getMonth()+1,t.getDate()].map(v=>String(v).padStart(2,'0')).join('-');
+const TUGAS=5, PUASA=[['penuh','Penuh'],['separuh','Separuh hari'],['cuba','Beberapa jam'],['rehat','Tidak puasa'],['uzur','Uzur atau sakit']], ibadah=h=>sen().filter(([k])=>h.c[k]).length+(h.puasa&&h.puasa!='rehat'?1:0);
+// 99 = semua wajib ditanda. Anak yang uzur atau sakit tidak tersekat.
+const cukup=h=>h.puasa=='uzur'||(S.sasar>=99?!!h.puasa&&sen().every(([k])=>h.c[k]):ibadah(h)>=S.sasar);
+const siapT=n=>{const h=H(n);return[!!h.il,!!h.hf,!!h.main,!!h.c.misi,cukup(h)]};
+const terbuka=n=>!!anak().hari[n]?.buka;
+const jKunci=()=>Object.values(anak().hari).filter(h=>h.buka).length;
+const semasa=()=>{for(let n=1;n<=30;n++)if(!terbuka(n))return n;return 31};
+const akhirBuka=()=>Object.values(anak().hari).map(h=>h.buka||'').sort().at(-1)||'';
+// satu kunci sehari, mengikut susunan, dan tidak mendahului tarikh Ramadan
+const bolehMula=n=>S.uji||n==1||(n<=hariIni()&&(S.kejar||akhirBuka()<tkh()));
+const capai=n=>terbuka(n)||(n==semasa()&&bolehMula(n));
+const bila=n=>{const t=tarikhMula();t.setDate(t.getDate()+n-1);const e=new Date();e.setDate(e.getDate()+1);return tkh(t)>tkh(e)?'pada '+t.toLocaleDateString('ms-MY',{day:'numeric',month:'long'}):'esok'};
+const hariUtama=()=>{const n=semasa();return n>30?30:capai(n)?n:n-1};
+const TAHAP=[[0,'Perintis'],[5,'Pengembara'],[10,'Penjaga kunci'],[15,'Wira Ramadan'],[20,'Pemburu malam'],[25,'Jaguh kebaikan'],[30,'Juara 30 kunci']];
+const tahap=n=>TAHAP.filter(t=>n>=t[0]).length-1;
+const rentak=()=>{const d=new Set(Object.values(anak().hari).map(h=>h.buka).filter(Boolean)),t=new Date();let n=0;if(!d.has(tkh(t)))t.setDate(t.getDate()-1);while(d.has(tkh(t))){n++;t.setDate(t.getDate()-1)}return n};
+const mangga=(jenis,tx='')=>{const c={buka:'#1f9d8f',kini:'#ffc53d',tutup:'#8d91b8'}[jenis];return`<svg viewBox="0 0 80 96" aria-hidden="true"><g stroke="#1d2350" stroke-width="3.5" stroke-linejoin="round"><path class="gelung" d="M20 46V28a20 20 0 0 1 40 0V46H49V29a9 9 0 0 0-18 0V46Z" fill="#e6e8f5" ${jenis=='buka'?'transform="rotate(28 56 44) translate(3 -9)"':''}/><rect x="7" y="40" width="66" height="52" rx="12" fill="${c}"/></g>${tx!==''?`<text x="40" y="76" text-anchor="middle" font-family="B" font-weight="800" font-size="29" fill="${jenis=='buka'?'#fff':'#1d2350'}">${tx}</text>`:`<path d="M40 54a7 7 0 0 1 4 13l3 13H33l3-13a7 7 0 0 1 4-13Z" fill="#1d2350"/>`}</svg>`};
+if((S.v||1)<2){for(const a of S.anak)for(const h of Object.values(a.hari))if(h.main)h.buka='2000-01-01';S.v=2;S.uji=false;delete S.semua}
+
 /* ---------- skrin ---------- */
 function lukis(){
- $('#tab').innerHTML=[['hari','pelita','Hari ini'],['peta','bintang','Peta'],['gj','sampul','Ganjaran'],['ib','hati','Ibu bapa']].map(([k,i,t])=>`<button data-tab="${k}" class="${tab==k?'ok':''}" ${tab==k?'aria-current="page"':''}>${ik(i)}${t}</button>`).join('');
- const a=anak(), kepala=`<div class="atas"><div class="muka">${MUKA()}</div><div class="b">${a.nama?esc(a.nama):'Penjelajah'}</div><div class="mata" aria-label="${jumlah()} bintang">${ik('bintang')}${jumlah()}</div></div>`;
+ $('#tab').innerHTML=[['hari','pelita','Hari ini'],['peta','bintang','30 kunci'],['gj','sampul','Ganjaran'],['ib','hati','Ibu bapa']].map(([k,i,t])=>`<button data-tab="${k}" class="${tab==k?'ok':''}" ${tab==k?'aria-current="page"':''}>${ik(i)}${t}</button>`).join('');
+ const a=anak(), kepala=`<div class="atas"><div class="muka">${MUKA()}</div><div><div class="b" id="nm">${a.nama?esc(a.nama):'Penjelajah'}</div><small>${TAHAP[tahap(jKunci())][1]}</small></div><div class="mata" aria-label="${jumlah()} bintang">${ik('bintang')}${jumlah()}</div></div>`;
  $('#app').innerHTML=kepala+({hari:sHari,peta:sPeta,gj:sGanjaran,ib:sIbu}[tab])();
 }
 function sHari(){
- const h=H(hari),[t,il,ms,j]=D.hari[hari-1];
- return `<div class="hero"><div class="nav"><button class="bulat" data-go="-1" aria-label="Hari sebelum" ${hari<2?'disabled':''}>‹</button><small>Hari ${hari} · ${D.minggu[mg(hari)].nama}</small><button class="bulat" data-go="1" aria-label="Hari berikut" ${hari>29||!buka(hari+1)?'disabled':''}>›</button></div><h1>${t}</h1>${G.hero}</div>
- <div class="kad ilmu"><h2>Ilmu hari ini</h2><p>${il}</p></div>
- <button class="main ${h.main?'siap':''}" data-main>${h.main?`<span class="b" style="font-size:52px;width:64px;text-align:center">${hrf(hari)}</span>`:`<svg viewBox="8 0 92 96" aria-hidden="true">${G.oyen}</svg>`}<span><span class="b">${h.main?'Huruf sudah dijumpai!':NAMA[j]}</span>${h.main?'Main sekali lagi':'Main untuk dapat huruf rahsia dan 3 bintang'}</span></button>
- <div class="kad misi"><h2>Misi kebaikan</h2>${sm('misi',ms,h)}</div>
- <div class="kad"><h2>Checklist ibadah</h2><p>Puasa hari ini</p><div class="pil">${[['penuh','Penuh'],['separuh','Separuh hari'],['cuba','Beberapa jam'],['rehat','Tidak berpuasa']].map(([k,t])=>`<button data-puasa="${k}" aria-pressed="${h.puasa==k}" class="${h.puasa==k?'ok':''}">${t}</button>`).join('')}</div>${sen().map(([k,t])=>sm(k,esc(t),h)).join('')}</div>`;
+ const h=H(hari),[t,,ms,j]=D.hari[hari-1],s=siapT(hari),n=s.filter(Boolean).length,o=terbuka(hari),ib=sen().filter(([k])=>h.c[k]).length+(h.puasa?1:0),jm=sen().length+1;
+ const kad=(i,k,c,a,x)=>`<button class="tg5 ${c} ${s[i]?'ok':''}" data-skrin="${k}"><span><small>Tugasan ${i+1}${s[i]?' · Siap':''}</small><span class="b">${a}</span>${x}</span><span class="tk">${ik('bintang')}</span></button>`;
+ const ket=o?(hari==30?'Semua kunci sudah selesai. Tahniah!':capai(hari+1)?`Kunci ${hari+1} sudah sedia untuk kamu.`:`Kunci ${hari+1} boleh dicuba ${bila(hari+1)}.`):n==TUGAS?'Semua tugasan siap. Buka sekarang!':`Siapkan ${TUGAS-n} tugasan lagi untuk buka kunci ini.`;
+ return `<div class="hero"><div class="nav"><button class="bulat" data-go="-1" aria-label="Hari sebelum" ${hari<2?'disabled':''}>‹</button><small>Hari ${hari} daripada 30 · ${D.minggu[mg(hari)].nama}</small><button class="bulat" data-go="1" aria-label="Hari berikut" ${hari>29||!capai(hari+1)?'disabled':''}>›</button></div><h1>${t}</h1>
+ <div class="kunci"><div class="mg ${n==TUGAS&&!o?'sedia':''}">${mangga(o?'buka':n==TUGAS?'kini':'tutup',o?hrf(hari):hari)}</div><div><div class="b">${o?'Kunci dibuka!':`${n} / ${TUGAS} tugasan`}</div><div class="bar" aria-hidden="true">${s.map(x=>`<i class="${x?'ok':''}"></i>`).join('')}</div><p>${ket}</p></div></div>
+ ${!o&&n==TUGAS?`<button class="btn k besar" data-buka>Buka kunci ${hari}</button>`:o&&hari<30&&capai(hari+1)?`<button class="btn k besar" data-go="1">Ke kunci ${hari+1}</button>`:''}</div>
+ ${kad(0,'ilmu','','Ilmu baru','Baca dan jawab satu soalan')}${kad(1,'hafal','hf','Hafalan ringkas',esc(D.hafal[hari-1][0]))}
+ <button class="main ${h.main?'siap':''}" data-main><svg viewBox="8 0 92 96" aria-hidden="true">${G.oyen}</svg><span><small>Tugasan 3${h.main?' · Siap':''}</small><span class="b">${NAMA[j]}</span>${h.main?'Main sekali lagi':'Tekan untuk main'}</span></button>
+ <div class="kad misi"><small>Tugasan 4${h.c.misi?' · Siap':''}</small><h2>Misi kebaikan</h2>${sm('misi',ms,h)}</div>
+ <div class="kad"><small>Tugasan 5${s[4]?' · Siap':''}</small><h2>Checklist ibadah</h2>${h.puasa=='uzur'?'<p>Rehat dan jaga diri. Checklist hari ini dikira siap.</p>':S.sasar>=99?`<p>Tanda semua untuk buka kunci. Sekarang: <b>${ib} / ${jm}</b></p>`:`<p>Tanda sekurang-kurangnya ${S.sasar} ibadah. Sekarang: <b>${ibadah(h)}</b></p>`}<p style="margin-top:12px">Puasa hari ini</p><div class="pil" style="grid-template-columns:repeat(3,minmax(0,1fr))">${PUASA.map(([k,t])=>`<button data-puasa="${k}" aria-pressed="${h.puasa==k}" class="${h.puasa==k?'ok':''}">${t}</button>`).join('')}</div>${h.puasa=='uzur'?'':sen().map(([k,t])=>sm(k,esc(t),h)).join('')}</div>`;
 }
 const sm=(k,t,h)=>`<button class="sm ${h.c[k]?'ok':''}" role="checkbox" aria-checked="${!!h.c[k]}" data-sm="${k}"><span class="tk">${ik('bintang')}</span><span>${t}</span></button>`;
 function sPeta(){
- const P=[...Array(30)].map((_,i)=>{const r=Math.floor(i/5),c=r%2?4-i%5:i%5;return[40+c*70,590-r*102-(c%2?14:0)]}),W=['#ffc53d','#7fd1b9','#f59a86','#b7a3ea'];
- let d=`M${P[0]}`;P.slice(1).forEach((p,i)=>{const q=P[i];d+=q[0]==p[0]?`C${q[0]+(q[0]>180?34:-34)} ${q[1]} ${p[0]+(q[0]>180?34:-34)} ${p[1]} ${p}`:`L${p}`});
- return `<div class="peta"><h1>Peta misi</h1><p class="sub">Main setiap hari untuk sampai ke masjid.</p><svg class="p" viewBox="0 0 360 640"><g transform="translate(8 -2) scale(.5)">${G.masjid}</g><path d="${d}" fill="none" stroke="#f7e6bd" stroke-width="13" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#c99f55" stroke-width="2" stroke-dasharray="7 6"/>${P.map(([x,y],i)=>{const n=i+1,m=anak().hari[n]?.main,b=buka(n);return`<g role="button" tabindex="0" data-hari="${n}" aria-label="Hari ${n}${m?', siap':b?'':', terkunci'}"><circle cx="${x}" cy="${y}" r="25" fill="${b?W[mg(n)]:'#8d91b8'}" stroke="#1d2350" stroke-width="2.5"/>${m?`<g transform="translate(${x-20} ${y-22}) scale(1)" stroke="#1d2350"><g fill="#fff">${G.ikon.bintang.replace('#ffc53d','#fff')}</g></g>`:''}<text x="${x}" y="${y+7}" text-anchor="middle" font-family="B" font-weight="800" font-size="19" fill="#1d2350">${n}</text></g>`}).join('')}</svg></div>`;
+ const j=jKunci(),t=tahap(j),nx=TAHAP[t+1],r=rentak();
+ return `<div class="peta"><h1>Cabaran 30 kunci</h1><p class="sub">Siapkan tugasan setiap hari. Satu hari, satu kunci.</p>${G.hero}
+ <div class="kad stat"><div><b>${j}<small> / 30</small></b>kunci dibuka</div><div><b>${r}</b>hari berturut-turut</div><div class="lvl"><div class="bar2"><i style="width:${nx?(j-TAHAP[t][0])/(nx[0]-TAHAP[t][0])*100:100}%"></i></div>${nx?`${nx[0]-j} kunci lagi untuk jadi <b>${nx[1]}</b>`:'<b>Kamu Juara 30 kunci!</b>'}</div></div>
+ <div class="km">${[...Array(30)].map((_,i)=>{const n=i+1,o=terbuka(n),c=capai(n);return`<button data-hari="${n}" class="${c&&!o?'sedia':''}" aria-label="Kunci ${n}, ${o?'terbuka, huruf '+hrf(n):c?'boleh dicuba sekarang':'terkunci'}">${mangga(o?'buka':c?'kini':'tutup',n)}</button>`}).join('')}</div></div>`;
 }
-const siapM=m=>[...D.minggu[m].kod].every((_,i)=>anak().hari[mula[m]+i]?.main);
+const siapM=m=>[...D.minggu[m].kod].every((_,i)=>terbuka(mula[m]+i));
 function sGanjaran(){
  const H_=Object.values(anak().hari),p=H_.filter(h=>h.puasa=='penuh').length,s=H_.reduce((a,h)=>a+['subuh','zuhur','asar','maghrib','isyak'].filter(k=>h.c[k]).length,0),b=H_.filter(h=>h.c.misi).length;
- return `<div class="gj"><h1>Peti Tok Wan</h1><p class="sub">Cari semua huruf untuk membuka setiap peti.</p>${D.minggu.map((w,m)=>`<div class="kad"><div class="pt"><svg viewBox="0 -12 120 106" aria-hidden="true">${siapM(m)?G.petiBuka:G.peti}</svg><div><h2>${w.nama}</h2><p>${siapM(m)?w.maksud:`Hari ${mula[m]} hingga ${mula[m]+w.kod.length-1}`}</p></div></div><div class="huruf">${[...w.kod].map((c,i)=>{const o=anak().hari[mula[m]+i]?.main;return`<span class="${o?'ok':''}">${o?c:''}</span>`}).join('')}</div></div>`).join('')}
+ return `<div class="gj"><h1>Peti Tok Wan</h1><p class="sub">Setiap kunci memberi satu huruf. Lengkapkan perkataan untuk membuka peti.</p>${D.minggu.map((w,m)=>`<div class="kad"><div class="pt"><svg viewBox="0 -12 120 106" aria-hidden="true">${siapM(m)?G.petiBuka:G.peti}</svg><div><h2>${w.nama}</h2><p>${siapM(m)?w.maksud:`Hari ${mula[m]} hingga ${mula[m]+w.kod.length-1}`}</p></div></div><div class="huruf">${[...w.kod].map((c,i)=>{const o=terbuka(mula[m]+i);return`<span class="${o?'ok':''}">${o?c:''}</span>`}).join('')}</div></div>`).join('')}
  <div class="kad ilmu"><h2>Usaha ${esc(anak().nama||'kamu')} setakat ini</h2><p>${p} hari puasa penuh, ${s} solat fardu dan ${b} misi kebaikan.</p></div></div>`;
 }
 function sIbu(){
  const a=anak();
+ if(!lulusIbu)return `<div class="ib"><h1>Ibu bapa</h1><p class="sub">Bahagian ini untuk orang dewasa.</p><div class="kad"><form id="fl"><label class="f" for="lahir" style="margin:0">Masukkan tahun lahir ibu atau bapa<input id="lahir" inputmode="numeric" maxlength="4" autocomplete="off"></label><div class="btns"><button class="btn">Masuk</button></div></form></div></div>`;
  return `<div class="ib"><h1>Ibu bapa</h1><p class="sub">Tetapan untuk keluarga.</p>
  <div class="kad"><h2>Anak</h2><div class="org">${S.anak.map((x,i)=>`<button data-anak="${i}" aria-pressed="${i==S.aktif}" class="${i==S.aktif?'ok':''}"><svg viewBox="6 0 88 100" aria-hidden="true">${G[x.watak]}</svg>${esc(x.nama||'Anak '+(i+1))}</button>`).join('')}</div>
  <label class="f" for="nama">Nama anak<input id="nama" maxlength="16" autocomplete="off" value="${esc(a.nama)}"></label><div class="btns"><button class="btn g" data-watak="adam">Guna Adam</button><button class="btn g" data-watak="sofea">Guna Sofea</button>${S.anak.length<5?'<button class="btn k" data-baru>Tambah anak</button>':''}</div></div>
  <div class="kad"><h2>Checklist sendiri</h2>${a.tambah.map(t=>`<div class="tg"><span style="flex:1">${esc(t.nama)}</span><button class="btn g" data-buang="${t.id}">Buang</button></div>`).join('')}<form id="ft"><label class="f" for="tugas">Tugasan baharu<input id="tugas" maxlength="40" placeholder="Contoh: Hafal satu doa" autocomplete="off"></label><div class="btns"><button class="btn">Tambah</button></div></form></div>
- <div class="kad"><h2>Tetapan</h2><label class="f" for="mula">Hari pertama Ramadan<input type="date" id="mula" value="${S.mula}"></label><p style="margin:6px 0">Tukar jika tarikh rasmi berbeza.</p><label class="tg"><input type="checkbox" id="semua" ${S.semua?'checked':''}>Buka semua hari sekarang</label><label class="tg"><input type="checkbox" id="bunyi" ${S.bunyi?'checked':''}>Bunyi permainan</label></div>
- <div class="kad misi"><h2>Nota untuk ibu bapa</h2><p>Bintang ialah ganjaran usaha dalam permainan, bukan ukuran pahala. Benarkan anak berbuka jika pening, lemah atau sakit.</p></div>
+ <div class="kad"><h2>Tetapan</h2><label class="f" for="mula">Hari pertama Ramadan<input type="date" id="mula" value="${S.mula}"></label><p style="margin:6px 0">Tukar jika tarikh rasmi berbeza.</p><p style="margin-top:14px">Checklist yang perlu ditanda untuk buka kunci</p><div class="pil" style="grid-template-columns:repeat(3,1fr)">${[3,5,99].map(n=>`<button data-sasar="${n}" aria-pressed="${S.sasar==n}" class="${S.sasar==n?'ok':''}">${n==99?'Semua':n+' ibadah'}</button>`).join('')}</div><label class="tg"><input type="checkbox" id="kejar" ${S.kejar?'checked':''}>Benarkan anak mengejar hari yang tertinggal</label><label class="tg"><input type="checkbox" id="uji" ${S.uji?'checked':''}>Mod cubaan: tidak perlu tunggu esok</label><label class="tg"><input type="checkbox" id="bunyi" ${S.bunyi?'checked':''}>Bunyi permainan</label></div>
+ <div class="kad misi"><h2>Nota untuk ibu bapa</h2><p>Bintang ialah ganjaran usaha dalam permainan, bukan ukuran pahala. Galakkan anak menanda dengan jujur. Rumi dalam hafalan hanya panduan, jadi bimbing sebutan anak dengan mushaf atau guru. Benarkan anak berbuka jika pening, lemah atau sakit.</p></div>
  <div class="kad"><h2>Simpanan</h2><p>Kemajuan disimpan dalam telefon ini sahaja. Salin kod ini untuk pindah ke telefon lain.</p><div class="btns"><button class="btn" data-salin>Salin kod</button></div><label class="f" for="kod">Tampal kod simpanan<textarea id="kod" rows="3"></textarea></label><div class="btns"><button class="btn g" data-pulih>Pulihkan</button></div></div></div>`;
 }
 const pergi=()=>{lukis();scrollTo(0,0)};
 document.addEventListener('click',e=>{
  const b=e.target.closest('button,[data-hari]');if(!b||b.closest('#mj'))return;const d=b.dataset;
- if(d.tab){tab=d.tab;pergi()}
+ if(d.tab){tab=d.tab;if(tab=='hari')hari=hariUtama();pergi()}
+ else if('buka'in d)bukaKunci();
+ else if(d.sasar){S.sasar=+d.sasar;simpan();lukis()}
  else if(d.go){hari+=+d.go;pergi()}
- else if(d.hari){if(buka(+d.hari)){hari=+d.hari;tab='hari';pergi()}else toast('Hari ini belum dibuka')}
+ else if(d.hari){const n=+d.hari;if(capai(n)){hari=n;tab='hari';pergi()}else{bunyi(180);toast(n>semasa()?`Buka kunci ${semasa()} dahulu`:`Kunci ${n} boleh dicuba ${bila(n)}`)}}
  else if(d.sm){const h=H(hari);h.c[d.sm]=!h.c[d.sm];simpan();bunyi(...(h.c[d.sm]?[660,880]:[330]));lukis();$(`[data-sm="${d.sm}"]`).focus({preventScroll:true})}
  else if(d.puasa){const h=H(hari);h.puasa=h.puasa==d.puasa?'':d.puasa;simpan();bunyi(660,880);lukis();$(`[data-puasa="${d.puasa}"]`).focus({preventScroll:true})}
  else if('main'in d)mulaMain();
- else if(d.anak){S.aktif=+d.anak;simpan();lukis()}
+ else if(d.skrin)({ilmu:mulaIlmu,hafal:mulaHafal})[d.skrin]();
+ else if(d.anak){S.aktif=+d.anak;hari=hariUtama();simpan();lukis()}
  else if(d.watak){anak().watak=d.watak;simpan();lukis()}
- else if('baru'in d){S.anak.push({nama:'',watak:S.anak.length%2?'sofea':'adam',hari:{},tambah:[]});S.aktif=S.anak.length-1;simpan();lukis();$('#nama').focus()}
+ else if('baru'in d){S.anak.push({nama:'',watak:S.anak.length%2?'sofea':'adam',hari:{},tambah:[]});S.aktif=S.anak.length-1;hari=1;simpan();lukis();$('#nama').focus()}
  else if(d.buang){anak().tambah=anak().tambah.filter(t=>t.id!=d.buang);for(const h of Object.values(anak().hari))delete h.c['x'+d.buang];simpan();lukis()}
  else if('salin'in d){const k=btoa(unescape(encodeURIComponent(JSON.stringify(S))));const gagal=()=>{$('#kod').value=k;$('#kod').select();toast('Salin kod dalam kotak')};navigator.clipboard?navigator.clipboard.writeText(k).then(()=>toast('Kod disalin'),gagal):gagal()}
  else if('pulih'in d){try{const t=JSON.parse(decodeURIComponent(escape(atob($('#kod').value.trim()))));
    if(!Array.isArray(t.anak)||!t.anak.length||!/^\d{4}-\d\d-\d\d$/.test(t.mula))throw 0;
-   S={...BAKU(),aktif:0,mula:t.mula,semua:!!t.semua,bunyi:!!t.bunyi,anak:t.anak.slice(0,5).map(a=>({nama:String(a.nama||'').slice(0,16),watak:a.watak=='sofea'?'sofea':'adam',tambah:(Array.isArray(a.tambah)?a.tambah:[]).map(x=>({id:+x.id||0,nama:String(x.nama).slice(0,40)})),hari:Object.fromEntries(Object.entries(a.hari||{}).filter(([n])=>n>=1&&n<=30).map(([n,h])=>[+n,{c:{...h.c},puasa:String(h.puasa||''),main:h.main?1:0}]))}))};
-   simpan();lukis();toast('Simpanan dipulihkan')}catch{toast('Kod tidak sah. Salin semula kod penuh.')}}
+   S={...BAKU(),aktif:0,mula:t.mula,uji:!!t.uji,kejar:!!t.kejar,sasar:[3,5].includes(t.sasar)?t.sasar:99,bunyi:!!t.bunyi,anak:t.anak.slice(0,5).map(a=>({nama:String(a.nama||'').slice(0,16),watak:a.watak=='sofea'?'sofea':'adam',tambah:(Array.isArray(a.tambah)?a.tambah:[]).map(x=>({id:+x.id||0,nama:String(x.nama).slice(0,40)})),hari:Object.fromEntries(Object.entries(a.hari||{}).filter(([n])=>n>=1&&n<=30).map(([n,h])=>[+n,{c:{...h.c},puasa:PUASA.some(p=>p[0]==h.puasa)?h.puasa:'',main:h.main?1:0,il:h.il?1:0,hf:h.hf?1:0,buka:/^\d{4}-\d\d-\d\d$/.test(h.buka)?h.buka:''}]))}))};
+   hari=hariUtama();simpan();lukis();toast('Simpanan dipulihkan')}catch{toast('Kod tidak sah. Salin semula kod penuh.')}}
 });
 document.addEventListener('keydown',e=>{if((e.key=='Enter'||e.key==' ')&&e.target.dataset?.hari){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}if(e.key=='Escape'&&!$('#mj').hidden)tutup()});
-document.addEventListener('input',e=>{const t=e.target;if(t.id=='nama'){anak().nama=t.value.trim();simpan();$('.atas .b').textContent=anak().nama||'Penjelajah'}});
-document.addEventListener('change',e=>{const t=e.target;if(t.id=='mula'&&t.value){S.mula=t.value;simpan()}if(t.id=='semua'||t.id=='bunyi'){S[t.id]=t.checked;simpan()}});
-document.addEventListener('submit',e=>{e.preventDefault();const v=$('#tugas').value.trim();if(v){anak().tambah.push({id:Date.now(),nama:v});simpan();lukis();toast('Tugasan ditambah')}});
+document.addEventListener('input',e=>{const t=e.target;if(t.id=='nama'){anak().nama=t.value.trim();simpan();$('#nm').textContent=anak().nama||'Penjelajah'}});
+document.addEventListener('change',e=>{const t=e.target;if(t.id=='mula'&&t.value){S.mula=t.value;simpan()}if(['uji','kejar','bunyi'].includes(t.id)){S[t.id]=t.checked;simpan()}});
+document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id=='fl'){const u=new Date().getFullYear()-$('#lahir').value;if(u>=18&&u<100){lulusIbu=true;lukis()}else toast('Minta ibu atau bapa masukkan tahun lahir');return}const v=$('#tugas').value.trim();if(v){anak().tambah.push({id:Date.now(),nama:v});simpan();lukis();toast('Tugasan ditambah')}});
 
 /* ---------- permainan ---------- */
 let henti=null, giliran=0;
@@ -143,11 +183,42 @@ function mulaMain(){
  $('.mjh button').onclick=tutup;$('.mjh button').focus();
  const g=giliran;main[j]($('.mjb'),x,rawak(hari*977+(H(hari).main?Date.now()%99991:0)),()=>{if(g==giliran&&!m.hidden)setTimeout(()=>{if(g==giliran&&!m.hidden)menang()},600)});
 }
+function skrin(t){
+ henti?.();henti=null;giliran++;$('#tst').hidden=true;const m=$('#mj');m.hidden=false;m.scrollTop=0;document.body.style.overflow='hidden';
+ m.innerHTML=`<div class="mjh"><div class="b">${t}</div><button aria-label="Tutup">×</button></div><div class="mjb"></div>`;$('.mjh button').onclick=tutup;$('.mjh button').focus();return $('.mjb');
+}
+function siapSkrin(e,t,p){
+ const n=siapT(hari).filter(Boolean).length;e.className='mjb mng';bunyi(523,659,784);
+ e.innerHTML=`<h2>${t}</h2><svg class="pop" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#1d2350" stroke-width="2">${G.ikon.bintang}</g></svg><p>${p}</p><p>${n==TUGAS?'Semua tugasan siap. Masa untuk buka kunci!':`Tinggal ${TUGAS-n} tugasan lagi.`}</p><div class="btns"><button class="btn k">Teruskan</button></div>`;
+ const b=$('.btn',e);b.onclick=()=>{tutup();scrollTo(0,0)};b.focus();
+}
+function mulaIlmu(){
+ const[t,il]=D.hari[hari-1],[q,...J]=D.kuiz[hari-1],e=skrin('Ilmu baru');
+ e.innerHTML=`<div class="kad ilmu"><h2>${t}</h2><span style="font-size:19px">${il}</span></div><div class="b" style="font-size:23px;text-align:center">${q}</div><div class="pilih3">${kocok(J,rawak(hari*31)).map(j=>`<button>${j}</button>`).join('')}</div><div class="nota" aria-live="polite" style="min-height:40px"></div>`;
+ $$('.pilih3 button',e).forEach(b=>b.onclick=()=>{if(b.textContent==J[0]){const g=giliran;b.className='ok';$$('.pilih3 button',e).forEach(x=>x.disabled=true);H(hari).il=1;simpan();bunyi(660,880);setTimeout(()=>{if(g==giliran&&!$('#mj').hidden)siapSkrin(e,'Tepat!','Ilmu baru sudah dikutip. Kamu dapat 1 bintang.')},600)}else{b.className='salah';bunyi(220);$('.nota',e).textContent='Belum tepat. Baca semula dan cuba lagi.'}});
+}
+function mulaHafal(){
+ const[t,ar,ru,ms]=D.hafal[hari-1],W=ar.split(/\s+/),e=skrin('Hafalan ringkas');let p=0;
+ const A=['Baca kuat-kuat sambil melihat.','Sebahagian disorok. Baca, kemudian tekan petak untuk semak.','Semua disorok. Baca tanpa melihat, kemudian tekan petak untuk semak.'];
+ const t_=()=>{e.innerHTML=`<div class="b" style="font-size:23px;text-align:center">${t}</div><p style="margin:6px 0 14px">Pusingan ${p+1} daripada 3. ${A[p]}</p><div class="ayat arab" lang="ar">${W.map((w,i)=>p==2||(p==1&&i%2)?`<button class="sorok" aria-label="Perkataan ${i+1} disorok">${w}</button>`:`<span>${w}</span>`).join('')}</div>${p<2?`<p class="rumi">${ru}</p>`:''}<p style="margin-top:12px">${ms}</p><button class="btn k besar" data-lagi style="margin-top:8px">${p<2?'Sudah baca':'Saya sudah cuba menghafal'}</button>`;
+  $$('.sorok',e).forEach(b=>b.onclick=()=>{b.classList.remove('sorok');b.removeAttribute('aria-label');bunyi(520)});
+  $('[data-lagi]',e).onclick=()=>{bunyi(660);if(++p<3){t_();$('#mj').scrollTop=0;$('[data-lagi]',e).focus({preventScroll:true})}else{H(hari).hf=1;simpan();siapSkrin(e,'Syabas!','Baca hafalan ini di depan keluarga malam ini. Kamu dapat 2 bintang.')}}};t_();
+}
 function menang(){
- henti?.();henti=null;const h=H(hari),baru=!h.main;h.main=1;simpan();bunyi(523,659,784,1047);
- const w=mg(hari),pen=siapM(w),e=$('.mjb');e.className='mjb mng';
- e.innerHTML=`<h2>${pen&&baru?'Peti terbuka!':'Hebat!'}</h2>${pen&&baru?`<svg viewBox="0 -14 120 108" aria-hidden="true">${G.petiBuka}</svg><div class="b" style="font-size:44px">${D.minggu[w].kod}</div><p>${D.minggu[w].maksud}</p>`:`<p>Huruf rahsia hari ${hari} ialah</p><div class="gede pop">${hrf(hari)}</div><p>${baru?'Kamu dapat 3 bintang.':'Bagus, kamu berlatih lagi!'}</p>`}<div class="btns" style="justify-content:center"><button class="btn k">Teruskan</button></div>`;
- const b=$('.btn',e);b.onclick=tutup;b.focus();
+ henti?.();henti=null;const h=H(hari),baru=!h.main;h.main=1;simpan();bunyi(523,659,784);
+ const n=siapT(hari).filter(Boolean).length,e=$('.mjb');e.className='mjb mng';
+ e.innerHTML=`<h2>Game siap!</h2><svg viewBox="0 0 100 96" aria-hidden="true">${G.oyen}</svg><p>${!baru?'Bagus, kamu berlatih lagi!':n==TUGAS?'Semua tugasan siap. Masa untuk buka kunci!':`Kamu dapat 3 bintang. Tinggal ${TUGAS-n} tugasan lagi.`}</p><div class="btns" style="justify-content:center"><button class="btn k">Teruskan</button></div>`;
+ const b=$('.btn',e);b.onclick=()=>{tutup();scrollTo(0,0)};b.focus();
+}
+function bukaKunci(){
+ const h=H(hari);if(terbuka(hari)||!capai(hari)||siapT(hari).includes(false))return;
+ const t0=tahap(jKunci());h.buka=tkh();simpan();giliran++;const g=giliran,w=mg(hari),pen=siapM(w),j=jKunci(),naik=tahap(j)>t0,m=$('#mj');m.hidden=false;document.body.style.overflow='hidden';
+ m.innerHTML=`<div class="mjb mng bk"><div class="manggaB">${mangga('kini',hari)}</div><div class="hasil" hidden></div></div>`;bunyi(220,220,330);
+ setTimeout(()=>{if(g!=giliran)return;bunyi(523,659,784,1047,1319);const W=['#ffc53d','#e4572e','#1f9d8f','#b7a3ea','#fff'];
+  $('.manggaB').innerHTML=mangga('buka',hrf(hari));$('.manggaB').classList.add('pop');
+  $('.mjb').insertAdjacentHTML('beforeend',[...Array(36)].map((_,i)=>`<i class="kf" style="left:${(i*37)%100}%;background:${W[i%5]};animation-delay:${(i%9)*.09}s"></i>`).join(''));
+  const e=$('.hasil');e.hidden=false;e.innerHTML=`<h2>Kunci ${hari} terbuka!</h2><p>Huruf rahsia: <b>${hrf(hari)}</b>. Kamu dapat 5 bintang.</p>${naik?`<p class="naik">Tahap baharu: <b>${TAHAP[tahap(j)][1]}</b></p>`:''}${pen?`<div class="naik"><p>Peti Tok Wan terbuka!</p><div class="b" style="font-size:38px">${D.minggu[w].kod}</div><p>${D.minggu[w].maksud}</p></div>`:''}<p>${j} daripada 30 kunci${hari<30&&!capai(hari+1)?`. Kunci ${hari+1} boleh dicuba ${bila(hari+1)}.`:'.'}</p><button class="btn k besar">${j==30?'Tamat cabaran':'Lihat semua kunci'}</button>`;
+  const b=$('.btn',e);b.onclick=()=>{tab='peta';tutup();scrollTo(0,0)};b.focus()},900);
 }
 const main={
  maze(e,n,r,ok){
@@ -225,7 +296,8 @@ const main={
   henti=()=>{cancelAnimationFrame(id);removeEventListener('keydown',kd);removeEventListener('keyup',ku)};
  }
 };
-const mulakan=d=>{if(d?.hari){hari=d.hari;tab=d.tab}lukis()};
+const mulakan=d=>{hari=hariUtama();if(d?.hari&&capai(d.hari)){hari=d.hari;tab=d.tab}lukis()};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&$('#mj').hidden&&tab!='ib')lukis()});
 window.claude?.hot?.snapshot(()=>({hari,tab}));
 window.claude?.hot?.ready?window.claude.hot.ready(mulakan):mulakan(window.claude?.hot?.data);
 }
