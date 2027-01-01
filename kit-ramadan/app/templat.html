@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Misi 30 Hari Ramadan</title>
+<meta name="claude:search" content="Aplikasi Ramadan kanak-kanak dalam Bahasa Melayu: checklist ibadah harian, 30 misi, permainan mini setiap hari, peta bintang dan peti kod rahsia. Ramadan checklist and mini-game app for kids, night-sky illustrated style.">
+<style>
+/*FON*/
+:root{--malam:#232a6b;--malam2:#39408f;--ink:#1d2350;--kuning:#ffc53d;--teal:#1f9d8f;--krim:#fff8e6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--malam);color:var(--ink);color-scheme:light;font:600 17px/1.45 N,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,.b{font-family:B,N,sans-serif;font-weight:800;line-height:1.1;margin:0}p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid #ff8a5c;outline-offset:2px}[hidden]{display:none!important}
+.app{max-width:620px;margin:auto;min-height:100vh;padding:0 16px 104px}
+.atas{color:#fff;display:flex;align-items:center;gap:12px;padding:16px 0 0}.atas .b{font-size:20px}.atas .muka{width:48px;height:48px;border-radius:50%;background:#cdeee6;overflow:hidden;flex:none}.atas .muka svg{width:48px;height:54px}
+.mata{margin-left:auto;background:var(--kuning);color:var(--ink);border-radius:99px;padding:6px 14px;font:800 18px B;display:flex;gap:6px;align-items:center}.mata svg{width:22px;height:22px}.mata polygon{fill:#fff}
+.hero{color:#fff;padding:18px 0 0;position:relative}.hero h1{font-size:clamp(32px,9vw,46px)}.hero small{font-size:16px;color:#ffe08a}
+.hero .gbr{display:block;width:100%;margin-top:8px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px}.bulat{width:44px;height:44px;border-radius:50%;background:var(--malam2);color:#fff;font:800 24px/44px B}.bulat:disabled{opacity:.3}
+.kad{background:#fff;border-radius:20px;padding:18px;margin-bottom:14px}.kad h2{font-size:24px;margin-bottom:8px}
+.ilmu{background:var(--kuning)}.misi{background:#cdeee6}
+.main{background:#e4572e;color:#fff;display:flex;align-items:center;gap:14px;width:100%;text-align:left;border-radius:20px;padding:16px 18px;margin-bottom:14px}.main svg{width:64px;height:64px;flex:none}.main .b{font-size:23px;display:block}.main.siap{background:var(--teal)}
+.sm{display:flex;align-items:center;gap:14px;width:100%;min-height:52px;text-align:left;border-bottom:1px solid #e3e4f0}.sm:last-child{border:0}
+.tk{width:32px;height:32px;border:3px solid var(--ink);border-radius:10px;flex:none;display:grid;place-items:center;background:#fff}.ok .tk{background:var(--kuning)}.tk svg{width:24px;height:24px;visibility:hidden}.ok .tk svg{visibility:visible}
+.pil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:4px 0 10px}.pil button{min-height:48px;border:2.5px solid var(--ink);border-radius:12px;font-size:15px;line-height:1.1;padding:4px}.pil .ok{background:var(--kuning);font-weight:800}
+.tab{position:fixed;inset:auto 0 0;background:#fff;display:flex;justify-content:center;z-index:5;padding-bottom:env(safe-area-inset-bottom)}.tab button{flex:1;max-width:155px;min-height:66px;font-size:14px;color:#565b85}.tab svg{display:block;width:28px;height:28px;margin:0 auto 2px;opacity:.55}.tab .ok{color:var(--ink);font-weight:800;box-shadow:inset 0 4px var(--kuning)}.tab .ok svg{opacity:1}
+.btn{min-height:48px;border-radius:14px;background:var(--ink);color:#fff;font:800 18px B;padding:8px 20px}.btn.k{background:var(--kuning);color:var(--ink)}.btn.g{background:#eceef8;color:var(--ink)}.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.peta svg.p{display:block;width:100%}.peta g[role=button]{cursor:pointer}.peta h1,.gj h1,.ib h1{color:#fff;font-size:36px;margin:18px 0 6px}.sub{color:#ffe08a;margin-bottom:14px}
+.huruf{display:flex;gap:4px;margin:12px 0 8px}.huruf span{flex:1;max-width:48px;aspect-ratio:5/6;border:2.5px solid var(--ink);border-radius:8px;background:var(--krim);display:grid;place-items:center;font:800 clamp(17px,5.4vw,26px)/1 B}.huruf .ok{background:var(--kuning)}
+.pt{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;align-items:center}.pt>svg{width:92px}
+label.f{display:block;margin-top:12px}input:not([type=checkbox]),textarea{display:block;width:100%;min-height:48px;border:2.5px solid var(--ink);border-radius:12px;padding:8px 12px;background:#fff;font-size:17px;margin-top:4px}
+.tg{display:flex;gap:12px;align-items:center;min-height:48px}.tg input{width:26px;height:26px;accent-color:var(--teal)}
+.org{display:flex;flex-wrap:wrap;gap:8px}.org button{border:2.5px solid var(--ink);border-radius:14px;padding:6px 14px 6px 6px;display:flex;align-items:center;gap:8px;min-height:52px}.org .ok{background:var(--kuning)}.org svg{width:38px;height:40px}
+.mj{position:fixed;inset:0;background:var(--krim);z-index:10;overflow:auto;display:flex;flex-direction:column}.mjh{background:#e4572e;color:#fff;display:flex;align-items:center;gap:12px;padding:10px 16px}.mjh .b{font-size:22px;flex:1}.mjh button{width:44px;height:44px;font:800 28px/1 B;color:#fff}
+.mjb{flex:1;width:100%;max-width:560px;margin:auto;padding:14px 16px 28px;display:flex;flex-direction:column;justify-content:center}.mjb>p{margin-bottom:12px;text-align:center}
+.mz{display:block;margin:auto;width:100%;max-height:56vh;touch-action:none}.dp{display:grid;grid-template-columns:repeat(3,62px);gap:6px;justify-content:center;margin-top:12px}.dp button{height:54px;border-radius:14px;background:var(--ink);display:grid;place-items:center}.dp svg{width:26px}
+.gr{display:grid;gap:4px;touch-action:none;user-select:none;-webkit-user-select:none}.gr button{aspect-ratio:1;border-radius:8px;background:#fff;border:2px solid var(--ink);font:800 clamp(14px,4.6vw,22px)/1 B;display:grid;place-items:center}.gr .ok{background:var(--kuning)}.gr .pilih{background:#8fdccf}.gr .salah{background:#f59a86}.gr svg{width:76%}
+.sl{display:flex;flex-wrap:wrap;gap:12px 18px;justify-content:center;margin-bottom:18px}.sl>div{display:flex;gap:4px}.sl i{font-style:normal;width:clamp(24px,7.6vw,38px);text-align:center;font:800 22px/1.5 B;border-bottom:4px solid var(--ink)}.sl i svg{display:block;width:100%}.sl .kini{background:#ffe08a}
+.kk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.kk button{background:#fff;border:2.5px solid var(--ink);border-radius:12px;min-height:72px;font:800 22px/1 B;padding:4px}.kk svg{display:block;width:30px;margin:0 auto 4px}
+.ktr{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;font:800 19px B;margin-bottom:12px}.ktr .ok{text-decoration:line-through;color:#0b7f81}
+.soal{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:24px 18px;font:600 23px/1.3 B;min-height:170px;display:grid;place-items:center;text-align:center}.dua{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.dua .btn{min-height:64px;font-size:22px}.nota{min-height:84px;margin-top:14px;text-align:center}
+.pd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.pd button{min-height:96px;border:3px solid var(--ink);border-radius:14px;background:var(--malam);font:600 clamp(14px,4.2vw,18px)/1.15 B;padding:6px;display:grid;place-items:center}.pd .bk{background:#fff}.pd .ok{background:#cdeee6}.pd svg{width:54px}
+.tp{position:relative;height:min(62vh,520px);background:var(--malam);border-radius:20px;overflow:hidden;touch-action:none}.tp svg{position:absolute;left:0;top:0;will-change:transform}
+.mng{text-align:center;align-items:center}.mng .gede{font:800 88px/120px B;width:120px;background:var(--kuning);border:5px solid var(--ink);border-radius:22px;margin:14px auto}.mng h2{font-size:34px}.mng svg{width:150px}
+.tst{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:#fff;border:3px solid var(--ink);border-radius:99px;padding:8px 18px;z-index:20;font-weight:800;width:max-content;max-width:92vw}
+@media(prefers-reduced-motion:no-preference){.pop{animation:p .35s}@keyframes p{50%{transform:scale(1.15)}}}
+</style></head><body>
+<div class="app" id="app"></div><nav class="tab" id="tab" aria-label="Menu utama"></nav><div class="mj" id="mj" role="dialog" aria-modal="true" aria-label="Permainan" hidden></div><div class="tst" id="tst" role="status" hidden></div>
+<script>
+{
+const D=/*DATA*/null, G=/*GAMBAR*/null;
+const $=(s,e=document)=>e.querySelector(s), $$=(s,e=document)=>[...e.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ik=n=>`<svg viewBox="0 0 40 40" aria-hidden="true"><g stroke="#1d2350" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none">${G.ikon[n]}</g></svg>`;
+const KUNCI='misi30ramadan', BAKU=()=>({v:1,aktif:0,mula:'2027-02-08',semua:true,bunyi:true,anak:[{nama:'',watak:'adam',hari:{},tambah:[]}]});
+let S=BAKU(); try{const t=JSON.parse(localStorage.getItem(KUNCI));if(t?.anak?.length)S={...S,...t}}catch{}
+const simpan=()=>{try{localStorage.setItem(KUNCI,JSON.stringify(S))}catch{}};
+const anak=()=>S.anak[S.aktif]||S.anak[S.aktif=0];
+const H=n=>anak().hari[n]??={c:{},puasa:'',main:0};
+const sen=()=>[...D.semak,...anak().tambah.map((t,i)=>['x'+t.id,t.nama])];
+const kira=n=>{const h=anak().hari[n];return h?Object.values(h.c).filter(Boolean).length+(h.puasa?1:0)+(h.main?3:0):0};
+const jumlah=()=>Object.keys(anak().hari).reduce((a,n)=>a+kira(n),0);
+const mg=n=>n<=7?0:n<=14?1:n<=21?2:3, mula=[1,8,15,22];
+const hrf=n=>D.minggu[mg(n)].kod[n-mula[mg(n)]];
+const tarikhMula=()=>{const[a,b,c]=S.mula.split('-').map(Number);return new Date(a,b-1,c)};
+const hariIni=()=>{const t=new Date();t.setHours(0,0,0,0);return Math.round((t-tarikhMula())/864e5)+1};
+const buka=n=>S.semua||n<=hariIni();
+let tab='hari', hari=Math.min(30,Math.max(1,hariIni()));
+if(hariIni()<1||hariIni()>30){hari=1;while(hari<30&&anak().hari[hari]?.main)hari++}
+let ac;const bunyi=(...f)=>{if(!S.bunyi)return;try{ac??=new AudioContext();ac.resume();f.forEach((q,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.11;o.type='triangle';o.frequency.value=q;g.gain.setValueAtTime(.13,t);g.gain.exponentialRampToValueAtTime(.001,t+.2);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.21)})}catch{}};
+let tt;const toast=s=>{const e=$('#tst');e.textContent=s;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,2400)};
+const rawak=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const kocok=(a,r)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const NAMA={maze:'Bawa Oyen keluar',sifer:'Pecahkan tulisan rahsia',ganda:'Jubin gandaan',cari:'Papan cari kata',betul:'Betul atau salah?',sudoku:'Sudoku juadah',padan:'Padankan kad',tangkap:'Tangkap dengan bakul'};
+const MUKA=()=>`<svg viewBox="6 0 88 100" aria-hidden="true">${G[anak().watak]}</svg>`;
+
+/* ---------- skrin ---------- */
+function lukis(){
+ $('#tab').innerHTML=[['hari','pelita','Hari ini'],['peta','bintang','Peta'],['gj','sampul','Ganjaran'],['ib','hati','Ibu bapa']].map(([k,i,t])=>`<button data-tab="${k}" class="${tab==k?'ok':''}" ${tab==k?'aria-current="page"':''}>${ik(i)}${t}</button>`).join('');
+ const a=anak(), kepala=`<div class="atas"><div class="muka">${MUKA()}</div><div class="b">${a.nama?esc(a.nama):'Penjelajah'}</div><div class="mata" aria-label="${jumlah()} bintang">${ik('bintang')}${jumlah()}</div></div>`;
+ $('#app').innerHTML=kepala+({hari:sHari,peta:sPeta,gj:sGanjaran,ib:sIbu}[tab])();
+}
+function sHari(){
+ const h=H(hari),[t,il,ms,j]=D.hari[hari-1];
+ return `<div class="hero"><div class="nav"><button class="bulat" data-go="-1" aria-label="Hari sebelum" ${hari<2?'disabled':''}>‹</button><small>Hari ${hari} · ${D.minggu[mg(hari)].nama}</small><button class="bulat" data-go="1" aria-label="Hari berikut" ${hari>29||!buka(hari+1)?'disabled':''}>›</button></div><h1>${t}</h1>${G.hero}</div>
+ <div class="kad ilmu"><h2>Ilmu hari ini</h2><p>${il}</p></div>
+ <button class="main ${h.main?'siap':''}" data-main>${h.main?`<span class="b" style="font-size:52px;width:64px;text-align:center">${hrf(hari)}</span>`:`<svg viewBox="8 0 92 96" aria-hidden="true">${G.oyen}</svg>`}<span><span class="b">${h.main?'Huruf sudah dijumpai!':NAMA[j]}</span>${h.main?'Main sekali lagi':'Main untuk dapat huruf rahsia dan 3 bintang'}</span></button>
+ <div class="kad misi"><h2>Misi kebaikan</h2>${sm('misi',ms,h)}</div>
+ <div class="kad"><h2>Checklist ibadah</h2><p>Puasa hari ini</p><div class="pil">${[['penuh','Penuh'],['separuh','Separuh hari'],['cuba','Beberapa jam'],['rehat','Tidak berpuasa']].map(([k,t])=>`<button data-puasa="${k}" aria-pressed="${h.puasa==k}" class="${h.puasa==k?'ok':''}">${t}</button>`).join('')}</div>${sen().map(([k,t])=>sm(k,esc(t),h)).join('')}</div>`;
+}
+const sm=(k,t,h)=>`<button class="sm ${h.c[k]?'ok':''}" role="checkbox" aria-checked="${!!h.c[k]}" data-sm="${k}"><span class="tk">${ik('bintang')}</span><span>${t}</span></button>`;
+function sPeta(){
+ const P=[...Array(30)].map((_,i)=>{const r=Math.floor(i/5),c=r%2?4-i%5:i%5;return[40+c*70,590-r*102-(c%2?14:0)]}),W=['#ffc53d','#7fd1b9','#f59a86','#b7a3ea'];
+ let d=`M${P[0]}`;P.slice(1).forEach((p,i)=>{const q=P[i];d+=q[0]==p[0]?`C${q[0]+(q[0]>180?34:-34)} ${q[1]} ${p[0]+(q[0]>180?34:-34)} ${p[1]} ${p}`:`L${p}`});
+ return `<div class="peta"><h1>Peta misi</h1><p class="sub">Main setiap hari untuk sampai ke masjid.</p><svg class="p" viewBox="0 0 360 640"><g transform="translate(8 -2) scale(.5)">${G.masjid}</g><path d="${d}" fill="none" stroke="#f7e6bd" stroke-width="13" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#c99f55" stroke-width="2" stroke-dasharray="7 6"/>${P.map(([x,y],i)=>{const n=i+1,m=anak().hari[n]?.main,b=buka(n);return`<g role="button" tabindex="0" data-hari="${n}" aria-label="Hari ${n}${m?', siap':b?'':', terkunci'}"><circle cx="${x}" cy="${y}" r="25" fill="${b?W[mg(n)]:'#8d91b8'}" stroke="#1d2350" stroke-width="2.5"/>${m?`<g transform="translate(${x-20} ${y-22}) scale(1)" stroke="#1d2350"><g fill="#fff">${G.ikon.bintang.replace('#ffc53d','#fff')}</g></g>`:''}<text x="${x}" y="${y+7}" text-anchor="middle" font-family="B" font-weight="800" font-size="19" fill="#1d2350">${n}</text></g>`}).join('')}</svg></div>`;
+}
+const siapM=m=>[...D.minggu[m].kod].every((_,i)=>anak().hari[mula[m]+i]?.main);
+function sGanjaran(){
+ const H_=Object.values(anak().hari),p=H_.filter(h=>h.puasa=='penuh').length,s=H_.reduce((a,h)=>a+['subuh','zuhur','asar','maghrib','isyak'].filter(k=>h.c[k]).length,0),b=H_.filter(h=>h.c.misi).length;
+ return `<div class="gj"><h1>Peti Tok Wan</h1><p class="sub">Cari semua huruf untuk membuka setiap peti.</p>${D.minggu.map((w,m)=>`<div class="kad"><div class="pt"><svg viewBox="0 -12 120 106" aria-hidden="true">${siapM(m)?G.petiBuka:G.peti}</svg><div><h2>${w.nama}</h2><p>${siapM(m)?w.maksud:`Hari ${mula[m]} hingga ${mula[m]+w.kod.length-1}`}</p></div></div><div class="huruf">${[...w.kod].map((c,i)=>{const o=anak().hari[mula[m]+i]?.main;return`<span class="${o?'ok':''}">${o?c:''}</span>`}).join('')}</div></div>`).join('')}
+ <div class="kad ilmu"><h2>Usaha ${esc(anak().nama||'kamu')} setakat ini</h2><p>${p} hari puasa penuh, ${s} solat fardu dan ${b} misi kebaikan.</p></div></div>`;
+}
+function sIbu(){
+ const a=anak();
+ return `<div class="ib"><h1>Ibu bapa</h1><p class="sub">Tetapan untuk keluarga.</p>
+ <div class="kad"><h2>Anak</h2><div class="org">${S.anak.map((x,i)=>`<button data-anak="${i}" aria-pressed="${i==S.aktif}" class="${i==S.aktif?'ok':''}"><svg viewBox="6 0 88 100" aria-hidden="true">${G[x.watak]}</svg>${esc(x.nama||'Anak '+(i+1))}</button>`).join('')}</div>
+ <label class="f" for="nama">Nama anak<input id="nama" maxlength="16" autocomplete="off" value="${esc(a.nama)}"></label><div class="btns"><button class="btn g" data-watak="adam">Guna Adam</button><button class="btn g" data-watak="sofea">Guna Sofea</button>${S.anak.length<5?'<button class="btn k" data-baru>Tambah anak</button>':''}</div></div>
+ <div class="kad"><h2>Checklist sendiri</h2>${a.tambah.map(t=>`<div class="tg"><span style="flex:1">${esc(t.nama)}</span><button class="btn g" data-buang="${t.id}">Buang</button></div>`).join('')}<form id="ft"><label class="f" for="tugas">Tugasan baharu<input id="tugas" maxlength="40" placeholder="Contoh: Hafal satu doa" autocomplete="off"></label><div class="btns"><button class="btn">Tambah</button></div></form></div>
+ <div class="kad"><h2>Tetapan</h2><label class="f" for="mula">Hari pertama Ramadan<input type="date" id="mula" value="${S.mula}"></label><p style="margin:6px 0">Tukar jika tarikh rasmi berbeza.</p><label class="tg"><input type="checkbox" id="semua" ${S.semua?'checked':''}>Buka semua hari sekarang</label><label class="tg"><input type="checkbox" id="bunyi" ${S.bunyi?'checked':''}>Bunyi permainan</label></div>
+ <div class="kad misi"><h2>Nota untuk ibu bapa</h2><p>Bintang ialah ganjaran usaha dalam permainan, bukan ukuran pahala. Benarkan anak berbuka jika pening, lemah atau sakit.</p></div>
+ <div class="kad"><h2>Simpanan</h2><p>Kemajuan disimpan dalam telefon ini sahaja. Salin kod ini untuk pindah ke telefon lain.</p><div class="btns"><button class="btn" data-salin>Salin kod</button></div><label class="f" for="kod">Tampal kod simpanan<textarea id="kod" rows="3"></textarea></label><div class="btns"><button class="btn g" data-pulih>Pulihkan</button></div></div></div>`;
+}
+const pergi=()=>{lukis();scrollTo(0,0)};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button,[data-hari]');if(!b||b.closest('#mj'))return;const d=b.dataset;
+ if(d.tab){tab=d.tab;pergi()}
+ else if(d.go){hari+=+d.go;pergi()}
+ else if(d.hari){if(buka(+d.hari)){hari=+d.hari;tab='hari';pergi()}else toast('Hari ini belum dibuka')}
+ else if(d.sm){const h=H(hari);h.c[d.sm]=!h.c[d.sm];simpan();bunyi(...(h.c[d.sm]?[660,880]:[330]));lukis();$(`[data-sm="${d.sm}"]`).focus({preventScroll:true})}
+ else if(d.puasa){const h=H(hari);h.puasa=h.puasa==d.puasa?'':d.puasa;simpan();bunyi(660,880);lukis();$(`[data-puasa="${d.puasa}"]`).focus({preventScroll:true})}
+ else if('main'in d)mulaMain();
+ else if(d.anak){S.aktif=+d.anak;simpan();lukis()}
+ else if(d.watak){anak().watak=d.watak;simpan();lukis()}
+ else if('baru'in d){S.anak.push({nama:'',watak:S.anak.length%2?'sofea':'adam',hari:{},tambah:[]});S.aktif=S.anak.length-1;simpan();lukis();$('#nama').focus()}
+ else if(d.buang){anak().tambah=anak().tambah.filter(t=>t.id!=d.buang);for(const h of Object.values(anak().hari))delete h.c['x'+d.buang];simpan();lukis()}
+ else if('salin'in d){const k=btoa(unescape(encodeURIComponent(JSON.stringify(S))));const gagal=()=>{$('#kod').value=k;$('#kod').select();toast('Salin kod dalam kotak')};navigator.clipboard?navigator.clipboard.writeText(k).then(()=>toast('Kod disalin'),gagal):gagal()}
+ else if('pulih'in d){try{const t=JSON.parse(decodeURIComponent(escape(atob($('#kod').value.trim()))));
+   if(!Array.isArray(t.anak)||!t.anak.length||!/^\d{4}-\d\d-\d\d$/.test(t.mula))throw 0;
+   S={...BAKU(),aktif:0,mula:t.mula,semua:!!t.semua,bunyi:!!t.bunyi,anak:t.anak.slice(0,5).map(a=>({nama:String(a.nama||'').slice(0,16),watak:a.watak=='sofea'?'sofea':'adam',tambah:(Array.isArray(a.tambah)?a.tambah:[]).map(x=>({id:+x.id||0,nama:String(x.nama).slice(0,40)})),hari:Object.fromEntries(Object.entries(a.hari||{}).filter(([n])=>n>=1&&n<=30).map(([n,h])=>[+n,{c:{...h.c},puasa:String(h.puasa||''),main:h.main?1:0}]))}))};
+   simpan();lukis();toast('Simpanan dipulihkan')}catch{toast('Kod tidak sah. Salin semula kod penuh.')}}
+});
+document.addEventListener('keydown',e=>{if((e.key=='Enter'||e.key==' ')&&e.target.dataset?.hari){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}if(e.key=='Escape'&&!$('#mj').hidden)tutup()});
+document.addEventListener('input',e=>{const t=e.target;if(t.id=='nama'){anak().nama=t.value.trim();simpan();$('.atas .b').textContent=anak().nama||'Penjelajah'}});
+document.addEventListener('change',e=>{const t=e.target;if(t.id=='mula'&&t.value){S.mula=t.value;simpan()}if(t.id=='semua'||t.id=='bunyi'){S[t.id]=t.checked;simpan()}});
+document.addEventListener('submit',e=>{e.preventDefault();const v=$('#tugas').value.trim();if(v){anak().tambah.push({id:Date.now(),nama:v});simpan();lukis();toast('Tugasan ditambah')}});
+
+/* ---------- permainan ---------- */
+let henti=null, giliran=0;
+function tutup(){henti?.();henti=null;$('#mj').hidden=true;document.body.style.overflow='';lukis()}
+function mulaMain(){
+ henti?.();henti=null;giliran++;$('#tst').hidden=true;
+ const [,,,j,x]=D.hari[hari-1],m=$('#mj');m.hidden=false;document.body.style.overflow='hidden';
+ m.innerHTML=`<div class="mjh"><div class="b">${NAMA[j]}</div><button aria-label="Tutup permainan">×</button></div><div class="mjb"></div>`;
+ $('.mjh button').onclick=tutup;$('.mjh button').focus();
+ const g=giliran;main[j]($('.mjb'),x,rawak(hari*977+(H(hari).main?Date.now()%99991:0)),()=>{if(g==giliran&&!m.hidden)setTimeout(()=>{if(g==giliran&&!m.hidden)menang()},600)});
+}
+function menang(){
+ henti?.();henti=null;const h=H(hari),baru=!h.main;h.main=1;simpan();bunyi(523,659,784,1047);
+ const w=mg(hari),pen=siapM(w),e=$('.mjb');e.className='mjb mng';
+ e.innerHTML=`<h2>${pen&&baru?'Peti terbuka!':'Hebat!'}</h2>${pen&&baru?`<svg viewBox="0 -14 120 108" aria-hidden="true">${G.petiBuka}</svg><div class="b" style="font-size:44px">${D.minggu[w].kod}</div><p>${D.minggu[w].maksud}</p>`:`<p>Huruf rahsia hari ${hari} ialah</p><div class="gede pop">${hrf(hari)}</div><p>${baru?'Kamu dapat 3 bintang.':'Bagus, kamu berlatih lagi!'}</p>`}<div class="btns" style="justify-content:center"><button class="btn k">Teruskan</button></div>`;
+ const b=$('.btn',e);b.onclick=tutup;b.focus();
+}
+const main={
+ maze(e,n,r,ok){
+  const W=n,T=n+2,k=(x,y)=>y*W+x,bk=new Set,nm=(a,b)=>a<b?a+'_'+b:b+'_'+a,AR={ArrowRight:[1,0],ArrowLeft:[-1,0],ArrowDown:[0,1],ArrowUp:[0,-1]};
+  const seen=new Set([0]),st=[[0,0]];
+  while(st.length){const[x,y]=st.at(-1),o=Object.values(AR).map(([a,b])=>[x+a,y+b]).filter(([a,b])=>a>=0&&b>=0&&a<W&&b<T&&!seen.has(k(a,b)));if(!o.length){st.pop();continue}const p=o[Math.floor(r()*o.length)];seen.add(k(...p));bk.add(nm(k(x,y),k(...p)));st.push(p)}
+  let d='';for(let y=0;y<T;y++)for(let x=0;x<W;x++){if(x<W-1&&!bk.has(nm(k(x,y),k(x+1,y))))d+=`M${x*20+20} ${y*20}v20`;if(y<T-1&&!bk.has(nm(k(x,y),k(x,y+1))))d+=`M${x*20} ${y*20+20}h20`}
+  e.innerHTML=`<p>Leret atau tekan anak panah. Bawa Oyen kepada kurma.</p><svg class="mz" viewBox="-2 -2 ${W*20+4} ${T*20+4}"><rect width="${W*20}" height="${T*20}" fill="#fff"/><path id="jj" fill="none" stroke="#ffc53d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(${W*20-18} ${T*20-18}) scale(.4)" stroke="#1d2350" stroke-width="2">${G.ikon.kurma}</g><path d="${d}M0 0h${W*20}v${T*20}H0z" stroke="#1d2350" stroke-width="2.6" stroke-linecap="round" fill="none"/><g id="oy"><g transform="translate(1 1) scale(.18)">${G.oyen}</g></g></svg><div class="dp">${[['','' ],['ArrowUp',0],['',''],['ArrowLeft',270],['ArrowDown',180],['ArrowRight',90]].map(([a,g])=>a?`<button data-a="${a}" aria-label="${{ArrowUp:'Atas',ArrowDown:'Bawah',ArrowLeft:'Kiri',ArrowRight:'Kanan'}[a]}"><svg viewBox="0 0 24 24" style="transform:rotate(${g}deg)"><path d="M12 4L21 19H3Z" fill="#fff"/></svg></button>`:'<span></span>').join('')}</div>`;
+  let x=0,y=0,tamat=0;const jl=[[0,0]];
+  const bol=(a,b)=>x+a>=0&&y+b>=0&&x+a<W&&y+b<T&&bk.has(nm(k(x,y),k(x+a,y+b)));
+  const gerak=q=>{if(tamat||!AR[q])return;const[a,b]=AR[q];let n=0;
+   while(bol(a,b)){x+=a;y+=b;n++;jl.push([x,y]);if((x==W-1&&y==T-1)||Object.values(AR).some(([c,d])=>c*a+d*b==0&&bol(c,d)))break}
+   if(!n){bunyi(180);return}bunyi(440);$('#oy').setAttribute('transform',`translate(${x*20} ${y*20})`);$('#jj').setAttribute('d','M'+jl.map(([a,b])=>`${a*20+10} ${b*20+10}`).join('L'));if(x==W-1&&y==T-1){tamat=1;ok()}};
+  $$('.dp button',e).forEach(b=>b.onclick=()=>gerak(b.dataset.a));
+  const kd=v=>{if(AR[v.key]){v.preventDefault();gerak(v.key)}};addEventListener('keydown',kd);henti=()=>removeEventListener('keydown',kd);
+  let p;const s=$('.mz',e);s.onpointerdown=v=>{p=[v.clientX,v.clientY];s.setPointerCapture(v.pointerId)};s.onpointermove=v=>{if(!p)return;const a=v.clientX-p[0],b=v.clientY-p[1];if(Math.hypot(a,b)>26){gerak(Math.abs(a)>Math.abs(b)?(a>0?'ArrowRight':'ArrowLeft'):(b>0?'ArrowDown':'ArrowUp'));p=[v.clientX,v.clientY]}};s.onpointerup=s.onpointercancel=()=>p=null;
+ },
+ sifer(e,t,r,ok){
+  const hu=[...new Set(t.replace(/ /g,''))],im=kocok(Object.keys(G.ikon),r),pt=Object.fromEntries(hu.map((h,i)=>[h,im[i]])),b=[...t].filter(c=>c!=' ');let i=0;
+  e.innerHTML=`<p>Gambar mana mewakili huruf mana? Tekan huruf yang sepadan dengan petak kuning.</p><div class="sl">${t.split(' ').map(w=>`<div>${[...w].map(c=>`<i>${ik(pt[c])}<span>&nbsp;</span></i>`).join('')}</div>`).join('')}</div><div class="kk">${kocok(hu,r).map(h=>`<button data-h="${h}">${ik(pt[h])}${h}</button>`).join('')}</div>`;
+  const s=$$('.sl i',e);const tanda=()=>s.forEach((x,j)=>x.classList.toggle('kini',j==i));tanda();
+  $$('.kk button',e).forEach(q=>q.onclick=()=>{if(i>=b.length)return;if(q.dataset.h==b[i]){b.forEach((c,j)=>{if(c==b[i])$('span',s[j]).textContent=c});q.disabled=true;q.style.opacity=.35;while(i<b.length&&$('span',s[i]).textContent.trim())i++;bunyi(660);tanda();if(i>=b.length)ok()}else{bunyi(180);toast('Cuba gambar lain')}});
+ },
+ ganda(e,[n,bt],r,ok){
+  const P={bulan:['..XXX..','.XX....','XX.....','XX.....','XX.....','.XX....','..XXX..'],hati:['.XX.XX.','XXXXXXX','XXXXXXX','XXXXXXX','.XXXXX.','..XXX..','...X...'],ketupat:['...X...','..X.X..','.X.X.X.','X.X.X.X','.X.X.X.','..X.X..','...X...']}[bt].join('');
+  const num=[...P].map(c=>{let v;do v=2+Math.floor(r()*(n*12-2));while((v%n==0)!=(c=='X'));return v});let baki=[...P].filter(c=>c=='X').length;
+  e.innerHTML=`<p>Tekan semua nombor <b>gandaan ${n}</b>. Gambar apa yang muncul?<br>Baki: <b id="bk">${baki}</b></p><div class="gr" style="grid-template-columns:repeat(7,1fr)">${num.map(v=>`<button>${v}</button>`).join('')}</div>`;
+  $$('.gr button',e).forEach((b,i)=>b.onclick=()=>{if(b.classList.contains('ok')||!baki)return;if(num[i]%n==0){b.classList.add('ok');$('#bk').textContent=--baki;bunyi(520+(30-baki)*12);if(!baki)ok()}else{b.classList.add('salah');bunyi(180);toast(`${num[i]} bukan gandaan ${n}`);setTimeout(()=>b.classList.remove('salah'),700)}});
+ },
+ cari(e,K,r,ok){
+  const N=8,A=[[1,0],[0,1],[1,1]];let g;
+  for(;;){g=Array(64).fill('');const jd=kocok(K,r).sort((a,b)=>b.length-a.length).every((w,j)=>{for(let c=0;c<150;c++){const[a,b]=A[(j+(c>60?c:0))%3],x=Math.floor(r()*N),y=Math.floor(r()*N);if(x+a*(w.length-1)>=N||y+b*(w.length-1)>=N)continue;const p=[...w].map((_,i)=>(y+b*i)*N+x+a*i);if(p.every((q,i)=>!g[q]||g[q]==w[i])){p.forEach((q,i)=>g[q]=w[i]);return 1}}return 0});if(!jd)continue;
+   // pengisi jarang digunakan supaya tiada perkataan tersembunyi yang tidak sesuai
+   g=g.map(c=>c||'CFGJLPVWDE'[Math.floor(r()*10)]);break}
+  e.innerHTML=`<p>Leret dari huruf pertama ke huruf terakhir, atau tekan kedua-duanya.</p><div class="ktr">${K.map(w=>`<span>${w}</span>`).join('')}</div><div class="gr" style="grid-template-columns:repeat(8,1fr)">${g.map((c,i)=>`<button data-i="${i}">${c}</button>`).join('')}</div>`;
+  const B=$$('.gr button',e),jm=new Set;let a=null,gr=0;
+  const garis=(p,q)=>{const x=q%N-p%N,y=(q/N|0)-(p/N|0),l=Math.max(Math.abs(x),Math.abs(y));return x&&y&&Math.abs(x)!=Math.abs(y)?null:[...Array(l+1)].map((_,i)=>p+(l?(y/l*N+x/l)*i:0))};
+  const sor=L=>B.forEach((b,i)=>b.classList.toggle('pilih',!!L?.includes(i)));
+  const semak=q=>{const L=garis(a,q),w=L?.map(i=>g[i]).join(''),s=K.find(k=>k==w||k==[...(w||'')].reverse().join(''));a=null;sor();if(s&&!jm.has(s)){jm.add(s);L.forEach(i=>B[i].classList.add('ok'));$$('.ktr span',e)[K.indexOf(s)].classList.add('ok');bunyi(660,880);if(jm.size==K.length)ok()}else if(!s)bunyi(180)};
+  const di=v=>{const b=document.elementFromPoint(v.clientX,v.clientY)?.closest('.gr button');return b?+b.dataset.i:null},G_=$('.gr',e);
+  G_.onpointerdown=v=>{const q=di(v);if(q==null)return;v.target.releasePointerCapture?.(v.pointerId);if(a!=null&&q!=a){semak(q);gr=0}else{a=q;gr=1;sor([q])}};
+  G_.onpointermove=v=>{if(gr&&a!=null){const q=di(v);if(q!=null)sor(garis(a,q))}};
+  G_.onpointerup=v=>{if(gr&&a!=null){const q=di(v);if(q!=null&&q!=a)semak(q)}gr=0};
+  G_.onclick=v=>{if(v.detail==0){const q=+v.target.closest('button')?.dataset.i;if(a==null){a=q;sor([q])}else semak(q)}};
+ },
+ betul(e,Q,r,ok){
+  Q=kocok(Q,r);let i=0;const t=()=>{const[s,b,n]=Q[i];e.innerHTML=`<p>Soalan ${i+1} daripada ${Q.length}</p><div class="soal">${s}</div><div class="dua"><button class="btn" data-j="1" style="background:#0b7f81">Betul</button><button class="btn" data-j="0" style="background:#c43c2f">Salah</button></div><div class="nota" aria-live="polite"></div>`;
+   $$('.dua button',e).forEach(q=>q.onclick=()=>{const y=+q.dataset.j==b;bunyi(...(y?[660,880]:[220]));$$('.dua button',e).forEach(z=>z.disabled=true);$('.nota',e).innerHTML=`<p><b>${y?'Tepat!':'Belum tepat.'}</b> ${n}</p><div class="btns" style="justify-content:center"><button class="btn k">${y?'Seterusnya':'Jawab semula nanti'}</button></div>`;if(!y)Q.push(Q[i]);$('.nota .btn',e).onclick=()=>{if(y&&i+1>=Q.length){$('.nota',e).textContent='';ok()}else{i++;t()}};$('.nota .btn',e).focus()})};t();
+ },
+ sudoku(e,tahap,r,ok){
+  const im=['kurma','cawan','tembikai','sup'],p=kocok([0,1,2,3],r);let s=[0,1,2,3,2,3,0,1,1,0,3,2,3,2,1,0].map(v=>p[v]);
+  if(r()<.5)s=s.map((_,i)=>s[(i%4)*4+(i>>2)]);
+  const sah=(g,i,v)=>{const x=i%4,y=i>>2;for(let j=0;j<16;j++)if(j!=i&&g[j]==v&&(j%4==x||j>>2==y||((j%4)>>1==x>>1&&j>>3==y>>1)))return 0;return 1};
+  const kr=g=>{const i=g.indexOf(-1);if(i<0)return 1;let n=0;for(let v=0;v<4&&n<2;v++)if(sah(g,i,v)){g[i]=v;n+=kr(g);g[i]=-1}return n};
+  const g=[...s];let bg=16;for(const i of kocok([...g.keys()],r)){if(bg<=9-tahap*2)break;const v=g[i];g[i]=-1;if(kr([...g])!=1)g[i]=v;else bg--}
+  const tt=g.map(v=>v>=0);
+  e.innerHTML=`<p>Setiap baris, lajur dan kotak 2 × 2 mesti ada empat makanan berbeza. Tekan petak untuk menukar makanan.</p><div class="gr" style="grid-template:auto auto 4px auto auto/1fr 1fr 4px 1fr 1fr;max-width:380px;width:100%;margin:0 auto">${g.map((v,i)=>`<button aria-label="Petak ${i+1}" style="grid-area:${(i>>2)+1+(i>7)}/${i%4+1+(i%4>1)};${tt[i]?'background:#ffe9b3':''}" ${tt[i]?'disabled':''}>${v>=0?ik(im[v]):''}</button>`).join('')}</div>`;
+  let sd=0;$$('.gr button',e).forEach((b,i)=>b.onclick=()=>{if(sd)return;g[i]=g[i]==3?-1:g[i]+1;b.innerHTML=g[i]>=0?ik(im[g[i]]):'';bunyi(500);$$('.gr button',e).forEach((c,j)=>c.classList.toggle('salah',!tt[j]&&g[j]>=0&&!sah(g,j,g[j])));if(g.every((v,j)=>v>=0&&sah(g,j,v))){sd=1;ok()}});
+ },
+ padan(e,P,r,ok){
+  P=P||['bulan','bintang','pelita','ketupat','kurma','sampul'].map(k=>[ik(k),ik(k)]);const K=kocok(P.flatMap((p,i)=>[[p[0],i],[p[1],i]]),r);let a=null,kunci=0,n=0;
+  e.innerHTML=`<p>Buka dua kad. Cari pasangan yang sepadan.</p><div class="pd">${K.map((_,i)=>`<button aria-label="Kad ${i+1}, tertutup">${ik('bintang')}</button>`).join('')}</div>`;const B=$$('.pd button',e);
+  const tkr=(i,b)=>{B[i].classList.toggle('bk',b);B[i].innerHTML=b?K[i][0]:ik('bintang');b?B[i].removeAttribute('aria-label'):B[i].setAttribute('aria-label',`Kad ${i+1}, tertutup`)};
+  B.forEach((b,i)=>b.onclick=()=>{if(kunci||b.classList.contains('bk'))return;tkr(i,1);bunyi(520);if(a==null){a=i;return}const c=a;a=null;if(K[c][1]==K[i][1]){[c,i].forEach(j=>B[j].classList.add('ok'));bunyi(660,880);if(++n==P.length)ok()}else{kunci=1;setTimeout(()=>{tkr(c,0);tkr(i,0);kunci=0},1100)}});
+ },
+ tangkap(e,B,r,ok){
+  e.innerHTML=`<p>Gerakkan bakul dengan jari. Tangkap <b>15</b> ${B.map(k=>({bintang:'bintang',bulan:'bulan',hati:'hati',kurma:'kurma',cawan:'air',tembikai:'tembikai',ketupat:'ketupat',sampul:'sampul',pelita:'pelita'}[k])).join(', ')}. Elak awan!<br>Dapat: <b id="dp">0</b></p><div class="tp" tabindex="0" aria-label="Kawasan permainan. Guna anak panah kiri dan kanan."><svg id="bkl" viewBox="0 0 90 60" width="90" height="60"><g stroke="#1d2350" stroke-width="3" stroke-linejoin="round"><path d="M15 22Q45 -18 75 22" fill="none" stroke="#a8632f" stroke-width="6"/><path d="M4 20H86L76 57H14Z" fill="#c47a3c"/><path d="M8 33H82M11 45H79M30 20L34 57M60 20L56 57" fill="none" stroke-width="2"/></g></svg></div>`;
+  const K=$('.tp',e),b=$('#bkl');let L=K.clientWidth,T=K.clientHeight,x=L/2,n=0,it=[],ak=0,l=performance.now(),id,kk=0;
+  const t=s=>{const dt=Math.min(50,s-l)/1000;l=s;L=K.clientWidth;T=K.clientHeight;ak-=dt;x=Math.max(45,Math.min(L-45,x+kk*dt*340));b.style.transform=`translate(${x-45}px,${T-62}px)`;
+   if(ak<=0){ak=.75-.015*n;const bad=r()<.22,k=bad?'awan':B[Math.floor(r()*B.length)],w=document.createElement('div');w.innerHTML=ik(k);const o=w.firstChild;o.setAttribute('width',46);o.setAttribute('height',46);o.dataset.k=bad?'x':'';K.append(o);it.push({o,bad,x:8+r()*(L-62),y:-46,v:130+r()*60+n*4})}
+   it=it.filter(i=>{i.y+=i.v*dt;i.o.style.transform=`translate(${i.x}px,${i.y}px)`;if(i.y>T-80&&i.y<T-30&&Math.abs(i.x+23-x)<54){i.o.remove();n=i.bad?Math.max(0,n-1):n+1;bunyi(i.bad?180:600+n*20);$('#dp').textContent=n;return 0}if(i.y>T){i.o.remove();return 0}return 1});
+   if(n>=15){id=0;ok()}else id=requestAnimationFrame(t)};id=requestAnimationFrame(t);
+  K.onpointerdown=K.onpointermove=v=>{x=Math.max(45,Math.min(L-45,v.clientX-K.getBoundingClientRect().left))};
+  const kd=v=>{if(/^Arrow(Left|Right)$/.test(v.key)){v.preventDefault();kk=v.key=='ArrowLeft'?-1:1}},ku=()=>kk=0;addEventListener('keydown',kd);addEventListener('keyup',ku);
+  henti=()=>{cancelAnimationFrame(id);removeEventListener('keydown',kd);removeEventListener('keyup',ku)};
+ }
+};
+const mulakan=d=>{if(d?.hari){hari=d.hari;tab=d.tab}lukis()};
+window.claude?.hot?.snapshot(()=>({hari,tab}));
+window.claude?.hot?.ready?window.claude.hot.ready(mulakan):mulakan(window.claude?.hot?.data);
+}
+</script></body></html>
