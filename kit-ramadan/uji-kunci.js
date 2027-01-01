@@ -2,7 +2,7 @@
 const {chromium}=require('playwright'),path=require('path');
 (async()=>{const b=await chromium.launch(),p=await(await b.newContext({timezoneId:'Asia/Kuala_Lumpur'})).newPage();p.setDefaultTimeout(6000);let gagal=0;const ok=(n,x)=>{if(!x)gagal++;console.log(x?'ok   ':'GAGAL',n)};
 p.on('pageerror',e=>ok('ralat '+e.message,false));
-const url='file://'+path.join(__dirname,'app/index.html');await p.clock.install({time:new Date('2027-02-01T10:00:00+08:00')});await p.goto(url);
+const url='file://'+path.join(__dirname,'app/index.html');await p.clock.install({time:new Date('2027-02-01T10:00:00+08:00')});await p.goto(url);await p.click('[data-w=sofea]');await p.fill('#nk','Nur');await p.click('.kenal .btn');ok('pengenalan menyimpan nama dan watak',await p.textContent('#nm')=='Nur'&&await p.evaluate(()=>JSON.parse(localStorage.misi30ramadan).anak[0].watak=='sofea'));await p.reload();ok('pengenalan sekali sahaja',!await p.$('.kenal'));
 const isi=()=>p.evaluate(()=>{const s=JSON.parse(localStorage.misi30ramadan||'null');return s});
 const buat=async()=>{await p.evaluate(()=>{const s=JSON.parse(localStorage.misi30ramadan),h=s.anak[0].hari;let n=1;while(h[n]?.buka)n++;h[n]={...h[n],c:{},puasa:'penuh',main:1,il:1,hf:1};localStorage.misi30ramadan=JSON.stringify(s)});await p.reload();for(const k of['misi',...require('./data.json').semak.map(x=>x[0])])await p.click(`[data-sm=${k}]`);await p.click('[data-buka]');await p.clock.runFor(1200);await p.click('.hasil .btn')};
 const label=n=>p.getAttribute(`.km [data-hari="${n}"]`,'aria-label'),pergi=async t=>{await p.clock.setFixedTime(new Date(t));await p.reload();await p.click('[data-tab=peta]')};
