@@ -3,6 +3,12 @@ import json, pathlib
 import bina as b
 P = pathlib.Path(__file__).parent; D = json.loads((P/"data.json").read_text())
 b.ms.clear()
+LK = json.loads((P/"app/lukisan.json").read_text())["G"]  # lukisan doodle daripada doodle.js
+_g = lambda k, x, y, s: f'<g transform="translate({x} {y}) scale({s})">{LK[k]}</g>'
+b.watak = lambda n, x=0, y=0, s=1, teruja=False: _g(n, x, y, s)
+b.oyen = lambda x=0, y=0, s=1: _g("oyen", x, y, s)
+b.peti = lambda x=0, y=0, s=1, buka=False: _g("petiBuka" if buka else "peti", x, y, s)
+b.IK.update(LK["ikon"])
 CW = ["#ffe08a", "#bfe8dc", "#fbd0c6", "#dcd2f6"]
 mg = lambda n: 0 if n <= 7 else 1 if n <= 14 else 2 if n <= 21 else 3
 LAJ = ["Sahur","Puasa","Subuh","Zuhur","Asar","Maghrib","Isyak","Tarawih","Quran","Kebaikan"]
