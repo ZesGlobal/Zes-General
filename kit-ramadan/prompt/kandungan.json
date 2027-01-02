@@ -1,0 +1,3076 @@
+{
+ "minggu": [
+  {
+   "nama": "Kenal Ramadan",
+   "kod": "PEMURAH",
+   "maksud": "Nabi Muhammad ﷺ paling pemurah pada bulan Ramadan. Pilih satu cara untuk memberi hari ini."
+  },
+  {
+   "nama": "Jaga diri",
+   "kod": "BERADAB",
+   "maksud": "Orang yang beradab menjaga tutur kata, tingkah laku dan dirinya sendiri."
+  },
+  {
+   "nama": "Sayang orang lain",
+   "kod": "BERBUDI",
+   "maksud": "Budi yang kecil pun boleh menggembirakan orang lain."
+  },
+  {
+   "nama": "10 malam terakhir",
+   "kod": "BERSYUKUR",
+   "maksud": "Terima kasih kerana berusaha sepanjang Ramadan. Ucap alhamdulillah!"
+  }
+ ],
+ "checklist": [
+  {
+   "id": "sahur",
+   "nama": "Bangun sahur"
+  },
+  {
+   "id": "subuh",
+   "nama": "Solat Subuh"
+  },
+  {
+   "id": "zuhur",
+   "nama": "Solat Zuhur"
+  },
+  {
+   "id": "asar",
+   "nama": "Solat Asar"
+  },
+  {
+   "id": "maghrib",
+   "nama": "Solat Maghrib"
+  },
+  {
+   "id": "isyak",
+   "nama": "Solat Isyak"
+  },
+  {
+   "id": "tarawih",
+   "nama": "Solat Tarawih"
+  },
+  {
+   "id": "quran",
+   "nama": "Baca al-Quran atau Iqra"
+  }
+ ],
+ "hari": [
+  {
+   "hari": 1,
+   "tajuk": "Selamat datang, Ramadan!",
+   "ilmu": "Ramadan ialah bulan ke-9 dalam kalendar Hijrah. Ramadan ada 29 atau 30 hari.",
+   "kuiz": {
+    "soalan": "Ramadan bulan ke berapa dalam kalendar Hijrah?",
+    "betul": "Ke-9",
+    "salah": [
+     "Ke-1",
+     "Ke-12"
+    ]
+   },
+   "misiKebaikan": "Ucap “Selamat berpuasa” kepada 3 orang",
+   "gameHarian": "maze",
+   "hafalan": {
+    "tajuk": "Al-Fatihah, ayat 1",
+    "arab": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+    "rumi": "Bismillahir rahmanir rahim",
+    "maksud": "Dengan nama Allah, Yang Maha Pemurah, lagi Maha Mengasihani."
+   },
+   "kataArab": [
+    {
+     "arab": "كِتَاب",
+     "rumi": "kitab",
+     "melayu": "buku",
+     "english": "book"
+    },
+    {
+     "arab": "قَلَم",
+     "rumi": "qalam",
+     "melayu": "pen",
+     "english": "pen"
+    },
+    {
+     "arab": "مَدْرَسَة",
+     "rumi": "madrasah",
+     "melayu": "sekolah",
+     "english": "school"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Nabi Adam belajar",
+    "babak": [
+     {
+      "petunjukGambar": "taman:tanah,pokok",
+      "teks": "Allah mencipta Nabi Adam daripada tanah. Baginda ialah manusia pertama."
+     },
+     {
+      "petunjukGambar": "taman:pokok,burung",
+      "teks": "Allah mengajar Nabi Adam nama semua benda. Setiap yang baginda lihat ada namanya."
+     },
+     {
+      "petunjukGambar": "langit:cahaya",
+      "teks": "Kemudian, para malaikat ditanya tentang nama-nama itu. Mereka berkata, “Kami tidak tahu, melainkan apa yang Engkau ajarkan kepada kami.”"
+     },
+     {
+      "petunjukGambar": "taman:buku,pokok",
+      "teks": "Nabi Adam pun menyebut nama-nama itu satu demi satu. Allah memuliakan manusia dengan ilmu."
+     }
+    ],
+    "pengajaran": "Belajar ialah satu kemuliaan. Jangan malu untuk berkata “saya belum tahu”.",
+    "kuiz": {
+     "soalan": "Apa yang Allah ajarkan kepada Nabi Adam?",
+     "betul": "Nama-nama benda",
+     "salah": [
+      "Cara berenang",
+      "Cara berniaga"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Sudut Ramadan",
+    "langkah": [
+     "Pilih satu sudut kecil di rumah.",
+     "Hias dengan lukisan bulan dan bintang.",
+     "Letak buku dan sejadah di situ."
+    ]
+   },
+   "soalanDiari": "Apa yang paling kamu nantikan pada bulan Ramadan?"
+  },
+  {
+   "hari": 2,
+   "tajuk": "Semuanya bermula dengan niat",
+   "ilmu": "Niat ialah azam di dalam hati. Untuk puasa Ramadan, kita berniat pada waktu malam, sebelum masuk waktu Subuh.",
+   "kuiz": {
+    "soalan": "Bila kita berniat untuk puasa Ramadan?",
+    "betul": "Waktu malam, sebelum Subuh",
+    "salah": [
+     "Waktu tengah hari",
+     "Selepas berbuka"
+    ]
+   },
+   "misiKebaikan": "Belajar niat puasa dengan ibu, ayah atau guru",
+   "gameHarian": "sifer",
+   "hafalan": {
+    "tajuk": "Al-Fatihah, ayat 2",
+    "arab": "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ",
+    "rumi": "Alhamdu lillahi rabbil ‘alamin",
+    "maksud": "Segala puji bagi Allah, Tuhan sekalian alam."
+   },
+   "kataArab": [
+    {
+     "arab": "بَيْت",
+     "rumi": "bait",
+     "melayu": "rumah",
+     "english": "house"
+    },
+    {
+     "arab": "بَاب",
+     "rumi": "bab",
+     "melayu": "pintu",
+     "english": "door"
+    },
+    {
+     "arab": "كُرْسِيّ",
+     "rumi": "kursi",
+     "melayu": "kerusi",
+     "english": "chair"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Kapal Nabi Nuh",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:rumah,rumah",
+      "teks": "Nabi Nuh mengajak kaumnya menyembah Allah siang dan malam, bertahun-tahun lamanya. Hanya sedikit yang mahu mendengar."
+     },
+     {
+      "petunjukGambar": "gurun:kapal,kayu",
+      "teks": "Allah menyuruh baginda membina sebuah kapal. Orang yang lalu di situ mengejeknya, tetapi Nabi Nuh terus bekerja."
+     },
+     {
+      "petunjukGambar": "ribut:kapal",
+      "teks": "Hujan turun dengan lebat dan air memancar dari bumi. Orang beriman naik ke kapal bersama haiwan yang berpasangan."
+     },
+     {
+      "petunjukGambar": "laut:kapal,gunung",
+      "teks": "Banjir surut dengan izin Allah. Kapal itu berhenti dengan selamat di Bukit Judi."
+     }
+    ],
+    "pengajaran": "Teruskan berbuat baik walaupun ada orang yang mengejek kita.",
+    "kuiz": {
+     "soalan": "Apa yang Nabi Nuh buat apabila diejek?",
+     "betul": "Terus membina kapal",
+     "salah": [
+      "Berhenti bekerja",
+      "Membalas ejekan"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Regangan pagi",
+    "langkah": [
+     "Regangkan tangan ke atas 10 saat.",
+     "Sentuh hujung kaki perlahan-lahan 5 kali.",
+     "Tarik nafas dalam-dalam 5 kali."
+    ]
+   },
+   "soalanDiari": "Kebaikan rahsia apa yang kamu buat hari ini?"
+  },
+  {
+   "hari": 3,
+   "tajuk": "Jom bangun sahur!",
+   "ilmu": "Nabi Muhammad ﷺ bersabda, “Bersahurlah, kerana pada sahur itu ada keberkatan.” (Riwayat al-Bukhari dan Muslim)",
+   "kuiz": {
+    "soalan": "Apa yang ada pada sahur?",
+    "betul": "Keberkatan",
+    "salah": [
+     "Hadiah",
+     "Kerugian"
+    ]
+   },
+   "misiKebaikan": "Tolong kemas meja selepas sahur",
+   "gameHarian": "ganda",
+   "hafalan": {
+    "tajuk": "Al-Fatihah, ayat 3",
+    "arab": "ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+    "rumi": "Ar-rahmanir rahim",
+    "maksud": "Yang Maha Pemurah, lagi Maha Mengasihani."
+   },
+   "kataArab": [
+    {
+     "arab": "مَاء",
+     "rumi": "ma’",
+     "melayu": "air",
+     "english": "water"
+    },
+    {
+     "arab": "خُبْز",
+     "rumi": "khubz",
+     "melayu": "roti",
+     "english": "bread"
+    },
+    {
+     "arab": "تَمْر",
+     "rumi": "tamr",
+     "melayu": "kurma",
+     "english": "dates"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Api yang sejuk",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:berhala,rumah",
+      "teks": "Kaum Nabi Ibrahim menyembah patung yang mereka buat sendiri. Baginda bertanya, “Bolehkah patung ini mendengar kamu?”"
+     },
+     {
+      "petunjukGambar": "gurun:berhala,batu",
+      "teks": "Nabi Ibrahim memecahkan patung-patung itu untuk menyedarkan mereka. Kaumnya berasa sangat marah."
+     },
+     {
+      "petunjukGambar": "malam:api",
+      "teks": "Mereka menyalakan api yang besar lalu mencampakkan baginda ke dalamnya. Nabi Ibrahim tetap yakin kepada Allah."
+     },
+     {
+      "petunjukGambar": "taman:bara,pokok",
+      "teks": "Allah berfirman kepada api itu supaya menjadi sejuk dan selamat. Nabi Ibrahim keluar tanpa terbakar."
+     }
+    ],
+    "pengajaran": "Yakinlah kepada Allah ketika kita berada di pihak yang benar.",
+    "kuiz": {
+     "soalan": "Apa yang berlaku kepada api itu?",
+     "betul": "Menjadi sejuk dan selamat",
+     "salah": [
+      "Menjadi lebih besar",
+      "Bertukar menjadi batu"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Menu sahur keluarga",
+    "langkah": [
+     "Tanya setiap orang makanan kegemarannya.",
+     "Tulis menu sahur untuk 3 hari.",
+     "Tampal menu itu di dapur."
+    ]
+   },
+   "soalanDiari": "Siapa yang kamu mahu ucapkan terima kasih hari ini?"
+  },
+  {
+   "hari": 4,
+   "tajuk": "Dari fajar hingga Maghrib",
+   "ilmu": "Ketika berpuasa, kita menahan diri daripada perkara yang membatalkan puasa, dari terbit fajar hingga terbenam matahari.",
+   "kuiz": {
+    "soalan": "Puasa berakhir apabila masuk waktu apa?",
+    "betul": "Maghrib",
+    "salah": [
+     "Zuhur",
+     "Asar"
+    ]
+   },
+   "misiKebaikan": "Catat waktu Subuh dan Maghrib di tempatmu",
+   "gameHarian": "cari",
+   "hafalan": {
+    "tajuk": "Al-Fatihah, ayat 4",
+    "arab": "مَٰلِكِ يَوۡمِ ٱلدِّينِ",
+    "rumi": "Maliki yaumid din",
+    "maksud": "Yang menguasai hari pembalasan."
+   },
+   "kataArab": [
+    {
+     "arab": "شَمْس",
+     "rumi": "syams",
+     "melayu": "matahari",
+     "english": "sun"
+    },
+    {
+     "arab": "قَمَر",
+     "rumi": "qamar",
+     "melayu": "bulan",
+     "english": "moon"
+    },
+    {
+     "arab": "نَجْم",
+     "rumi": "najm",
+     "melayu": "bintang",
+     "english": "star"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Hajar dan air zamzam",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:unta,batu",
+      "teks": "Hajar dan bayinya, Ismail, tinggal di sebuah lembah yang kering. Hajar yakin Allah tidak akan membiarkan mereka."
+     },
+     {
+      "petunjukGambar": "gurun:gunung,gunung",
+      "teks": "Air mereka habis dan Ismail menangis. Hajar berlari ke Bukit Safa, kemudian ke Bukit Marwah, mencari bantuan."
+     },
+     {
+      "petunjukGambar": "gurun:gunung,batu",
+      "teks": "Tujuh kali Hajar berulang-alik. Dia penat, tetapi dia tidak berhenti berharap."
+     },
+     {
+      "petunjukGambar": "gurun:air,kurma",
+      "teks": "Dengan izin Allah, air memancar dari tanah. Itulah air zamzam yang masih diminum hingga hari ini."
+     }
+    ],
+    "pengajaran": "Berusaha bersungguh-sungguh, kemudian serahkan hasilnya kepada Allah.",
+    "kuiz": {
+     "soalan": "Berapa kali Hajar berlari antara Safa dan Marwah?",
+     "betul": "Tujuh kali",
+     "salah": [
+      "Tiga kali",
+      "Sepuluh kali"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Jam bayang-bayang",
+    "langkah": [
+     "Letak sebatang pensel tegak di tempat terang.",
+     "Tandakan hujung bayangnya pada kertas.",
+     "Semak semula selepas satu jam. Apa berubah?"
+    ]
+   },
+   "soalanDiari": "Apa yang kamu rasa ketika lapar tadi?"
+  },
+  {
+   "hari": 5,
+   "tajuk": "Batal atau tidak?",
+   "ilmu": "Makan dan minum dengan sengaja membatalkan puasa. Kalau benar-benar terlupa, puasa masih sah. Berhenti sebaik sahaja teringat.",
+   "kuiz": {
+    "soalan": "Terlupa lalu minum. Apa patut dibuat?",
+    "betul": "Berhenti dan terus berpuasa",
+    "salah": [
+     "Habiskan minuman",
+     "Terus berbuka"
+    ]
+   },
+   "misiKebaikan": "Ajar seorang ahli keluarga satu fakta hari ini",
+   "gameHarian": "betul",
+   "hafalan": {
+    "tajuk": "Al-Fatihah, ayat 5",
+    "arab": "إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ",
+    "rumi": "Iyyaka na‘budu wa iyyaka nasta‘in",
+    "maksud": "Hanya Engkau yang kami sembah, dan hanya kepada Engkau kami memohon pertolongan."
+   },
+   "kataArab": [
+    {
+     "arab": "أَب",
+     "rumi": "ab",
+     "melayu": "ayah",
+     "english": "father"
+    },
+    {
+     "arab": "أُمّ",
+     "rumi": "umm",
+     "melayu": "ibu",
+     "english": "mother"
+    },
+    {
+     "arab": "أَخ",
+     "rumi": "akh",
+     "melayu": "saudara lelaki",
+     "english": "brother"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Membina Kaabah",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:batu,batu",
+      "teks": "Allah memerintahkan Nabi Ibrahim meninggikan binaan Kaabah. Anaknya, Nabi Ismail, sedia membantu."
+     },
+     {
+      "petunjukGambar": "gurun:batu,kaabah",
+      "teks": "Nabi Ismail mengangkat batu dan Nabi Ibrahim menyusunnya. Mereka bekerja sebagai satu pasukan."
+     },
+     {
+      "petunjukGambar": "senja:kaabah",
+      "teks": "Sambil bekerja, mereka berdoa, “Wahai Tuhan kami, terimalah daripada kami.”"
+     },
+     {
+      "petunjukGambar": "malam:kaabah,cahaya",
+      "teks": "Hingga hari ini, umat Islam di seluruh dunia menghadap Kaabah ketika solat."
+     }
+    ],
+    "pengajaran": "Bantu ibu bapa dan mohon Allah menerima kerja baik kita.",
+    "kuiz": {
+     "soalan": "Siapa yang membantu Nabi Ibrahim?",
+     "betul": "Nabi Ismail",
+     "salah": [
+      "Nabi Yusuf",
+      "Nabi Musa"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Kotak sedekah",
+    "langkah": [
+     "Cari kotak atau botol kosong.",
+     "Hias dan tulis nama kamu.",
+     "Masukkan syiling pertama hari ini."
+    ]
+   },
+   "soalanDiari": "Apa perkara baharu yang kamu belajar hari ini?"
+  },
+  {
+   "hari": 6,
+   "tajuk": "Detik berbuka",
+   "ilmu": "Apabila masuk waktu Maghrib, kita digalakkan segera berbuka. Nabi ﷺ berbuka dengan kurma, dan jika tiada, dengan air. (Riwayat Abu Daud dan al-Tirmizi)",
+   "kuiz": {
+    "soalan": "Nabi ﷺ berbuka dengan apa?",
+    "betul": "Kurma atau air",
+    "salah": [
+     "Roti dan madu",
+     "Nasi"
+    ]
+   },
+   "misiKebaikan": "Hidangkan kurma dan air untuk keluarga",
+   "gameHarian": "sudoku",
+   "hafalan": {
+    "tajuk": "Al-Fatihah, ayat 6",
+    "arab": "ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ",
+    "rumi": "Ihdinas siratal mustaqim",
+    "maksud": "Tunjukkanlah kami jalan yang lurus."
+   },
+   "kataArab": [
+    {
+     "arab": "وَاحِد",
+     "rumi": "wahid",
+     "melayu": "satu",
+     "english": "one"
+    },
+    {
+     "arab": "اِثْنَان",
+     "rumi": "ithnan",
+     "melayu": "dua",
+     "english": "two"
+    },
+    {
+     "arab": "ثَلَاثَة",
+     "rumi": "thalathah",
+     "melayu": "tiga",
+     "english": "three"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Nabi Yusuf memaafkan",
+    "babak": [
+     {
+      "petunjukGambar": "malam:bintang,rumah",
+      "teks": "Nabi Yusuf bermimpi melihat sebelas bintang, matahari dan bulan sujud kepadanya. Ayahnya berpesan supaya mimpi itu dirahsiakan."
+     },
+     {
+      "petunjukGambar": "gurun:telaga",
+      "teks": "Abang-abangnya cemburu lalu memasukkannya ke dalam telaga. Rombongan musafir menemuinya dan membawanya ke Mesir."
+     },
+     {
+      "petunjukGambar": "gurun:istana,gandum",
+      "teks": "Nabi Yusuf melalui banyak ujian dengan sabar. Akhirnya, baginda dipercayai menjaga hasil makanan di Mesir."
+     },
+     {
+      "petunjukGambar": "istana:gandum,hati",
+      "teks": "Abang-abangnya datang meminta makanan. Nabi Yusuf memaafkan mereka dan keluarganya bersatu semula."
+     }
+    ],
+    "pengajaran": "Memaafkan menjadikan hati tenang dan keluarga bersatu.",
+    "kuiz": {
+     "soalan": "Apa yang Nabi Yusuf buat kepada abang-abangnya?",
+     "betul": "Memaafkan mereka",
+     "salah": [
+      "Menghalau mereka",
+      "Memarahi mereka"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Lipat sampul surat",
+    "langkah": [
+     "Lipat kertas A4 menjadi sampul.",
+     "Lukis corak di bahagian depan.",
+     "Simpan untuk kad raya nanti."
+    ]
+   },
+   "soalanDiari": "Apa makanan yang kamu syukuri hari ini?"
+  },
+  {
+   "hari": 7,
+   "tajuk": "Puasa ikut kemampuan",
+   "ilmu": "Kanak-kanak yang belum baligh belum wajib berpuasa, tetapi elok berlatih. Orang sakit dan musafir juga diberi kelonggaran.",
+   "kuiz": {
+    "soalan": "Siapa yang belum wajib berpuasa?",
+    "betul": "Kanak-kanak yang belum baligh",
+    "salah": [
+     "Semua orang dewasa",
+     "Orang yang mengantuk"
+    ]
+   },
+   "misiKebaikan": "Tetapkan sasaran latihan puasa dengan ibu ayah",
+   "gameHarian": "padan",
+   "hafalan": {
+    "tajuk": "Al-Fatihah, ayat 7",
+    "arab": "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ",
+    "rumi": "Siratal lazina an‘amta ‘alaihim, ghairil maghdubi ‘alaihim wa lad dallin",
+    "maksud": "Iaitu jalan orang yang Engkau beri nikmat, bukan jalan orang yang dimurkai, dan bukan jalan orang yang sesat."
+   },
+   "kataArab": [
+    {
+     "arab": "أَرْبَعَة",
+     "rumi": "arba‘ah",
+     "melayu": "empat",
+     "english": "four"
+    },
+    {
+     "arab": "خَمْسَة",
+     "rumi": "khamsah",
+     "melayu": "lima",
+     "english": "five"
+    },
+    {
+     "arab": "سِتَّة",
+     "rumi": "sittah",
+     "melayu": "enam",
+     "english": "six"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Nabi Ayub yang sabar",
+    "babak": [
+     {
+      "petunjukGambar": "taman:rumah,pokok",
+      "teks": "Nabi Ayub mempunyai keluarga dan harta yang banyak. Baginda sentiasa bersyukur kepada Allah."
+     },
+     {
+      "petunjukGambar": "ribut:rumah",
+      "teks": "Kemudian, baginda diuji. Hartanya hilang, keluarganya tiada dan badannya sakit."
+     },
+     {
+      "petunjukGambar": "malam:rumah,cahaya",
+      "teks": "Nabi Ayub tidak menyalahkan Allah. Baginda berdoa dengan lembut dan terus bersabar."
+     },
+     {
+      "petunjukGambar": "taman:air,rumah",
+      "teks": "Allah menyuruhnya menghentakkan kaki ke tanah. Air yang sejuk keluar untuk mandi dan minum, lalu baginda sembuh."
+     }
+    ],
+    "pengajaran": "Apabila sakit atau sedih, kita bersabar, berubat dan berdoa.",
+    "kuiz": {
+     "soalan": "Apakah sifat Nabi Ayub yang patut dicontohi?",
+     "betul": "Sabar",
+     "salah": [
+      "Sombong",
+      "Malas"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Rehat seperti juara",
+    "langkah": [
+     "Baring dan tutup mata 5 minit.",
+     "Dengar bunyi di sekeliling.",
+     "Ceritakan tiga bunyi yang kamu dengar."
+    ]
+   },
+   "soalanDiari": "Apa yang membuat kamu bangga minggu ini?"
+  },
+  {
+   "hari": 8,
+   "tajuk": "Jaga solat lima waktu",
+   "ilmu": "Solat ialah rukun Islam yang kedua. Solat fardu lima waktu berjumlah 17 rakaat sehari.",
+   "kuiz": {
+    "soalan": "Berapa rakaat solat fardu sehari?",
+    "betul": "17",
+    "salah": [
+     "10",
+     "20"
+    ]
+   },
+   "misiKebaikan": "Solat pada awal waktu hari ini",
+   "gameHarian": "tangkap",
+   "hafalan": {
+    "tajuk": "Al-Ikhlas, ayat 1",
+    "arab": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
+    "rumi": "Qul huwallahu ahad",
+    "maksud": "Katakanlah: Dialah Allah, Yang Maha Esa."
+   },
+   "kataArab": [
+    {
+     "arab": "سَبْعَة",
+     "rumi": "sab‘ah",
+     "melayu": "tujuh",
+     "english": "seven"
+    },
+    {
+     "arab": "ثَمَانِيَة",
+     "rumi": "thamaniyah",
+     "melayu": "lapan",
+     "english": "eight"
+    },
+    {
+     "arab": "تِسْعَة",
+     "rumi": "tis‘ah",
+     "melayu": "sembilan",
+     "english": "nine"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Bayi di sungai",
+    "babak": [
+     {
+      "petunjukGambar": "malam:rumah,istana",
+      "teks": "Firaun ialah raja yang zalim. Dia mahu membunuh bayi lelaki Bani Israil."
+     },
+     {
+      "petunjukGambar": "sungai:peti",
+      "teks": "Allah mengilhamkan ibu Nabi Musa supaya meletakkan bayinya di dalam peti dan menghanyutkannya ke sungai."
+     },
+     {
+      "petunjukGambar": "sungai:istana,peti",
+      "teks": "Keluarga Firaun menemui peti itu. Isteri Firaun menyayangi bayi tersebut dan meminta supaya dia tidak dibunuh."
+     },
+     {
+      "petunjukGambar": "istana:hati",
+      "teks": "Bayi itu tidak mahu menyusu dengan sesiapa. Akhirnya, dia dikembalikan kepada ibunya sendiri."
+     }
+    ],
+    "pengajaran": "Allah menjaga kita dengan cara yang tidak kita sangka.",
+    "kuiz": {
+     "soalan": "Di mana Nabi Musa diletakkan semasa bayi?",
+     "betul": "Di dalam peti di sungai",
+     "salah": [
+      "Di atas gunung",
+      "Di dalam gua"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Kemas sejadah",
+    "langkah": [
+     "Lipat semua sejadah di rumah.",
+     "Susun telekung, songkok atau kopiah.",
+     "Sediakan tempat solat untuk keluarga."
+    ]
+   },
+   "soalanDiari": "Bagaimana perasaan kamu selepas solat hari ini?"
+  },
+  {
+   "hari": 9,
+   "tajuk": "Makan cukup, badan kuat",
+   "ilmu": "Air, buah dan sayur membantu badan kekal bertenaga. Makan secukupnya dan jangan membazir.",
+   "kuiz": {
+    "soalan": "Apa yang membantu badan bertenaga?",
+    "betul": "Air, buah dan sayur",
+    "salah": [
+     "Gula-gula sahaja",
+     "Tidak minum air"
+    ]
+   },
+   "misiKebaikan": "Minum air secukupnya antara berbuka dan sahur",
+   "gameHarian": "cari",
+   "hafalan": {
+    "tajuk": "Al-Ikhlas, ayat 2",
+    "arab": "ٱللَّهُ ٱلصَّمَدُ",
+    "rumi": "Allahus samad",
+    "maksud": "Allah ialah tempat semua makhluk bergantung."
+   },
+   "kataArab": [
+    {
+     "arab": "أَحْمَر",
+     "rumi": "ahmar",
+     "melayu": "merah",
+     "english": "red"
+    },
+    {
+     "arab": "أَخْضَر",
+     "rumi": "akhdar",
+     "melayu": "hijau",
+     "english": "green"
+    },
+    {
+     "arab": "أَزْرَق",
+     "rumi": "azraq",
+     "melayu": "biru",
+     "english": "blue"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Laut terbelah",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:gunung,unta",
+      "teks": "Nabi Musa membawa Bani Israil keluar dari Mesir. Firaun dan tenteranya mengejar mereka."
+     },
+     {
+      "petunjukGambar": "laut:tongkat",
+      "teks": "Di hadapan mereka laut, di belakang mereka musuh. Nabi Musa berkata, “Tuhanku bersamaku. Dia akan memberi petunjuk kepadaku.”"
+     },
+     {
+      "petunjukGambar": "belah:tongkat",
+      "teks": "Allah menyuruh baginda memukul laut dengan tongkat. Laut terbelah dan menjadi jalan yang kering."
+     },
+     {
+      "petunjukGambar": "laut:gunung",
+      "teks": "Nabi Musa dan pengikutnya selamat sampai ke seberang. Firaun dan tenteranya tenggelam."
+     }
+    ],
+    "pengajaran": "Jangan putus harapan. Allah boleh membuka jalan yang tidak kita nampak.",
+    "kuiz": {
+     "soalan": "Apa yang digunakan oleh Nabi Musa?",
+     "betul": "Tongkat",
+     "salah": [
+      "Pedang",
+      "Tali"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Detektif sayur",
+    "langkah": [
+     "Cari 5 sayur atau buah di dapur.",
+     "Susun mengikut warna.",
+     "Teka bahagian yang dimakan: daun, buah atau akar."
+    ]
+   },
+   "soalanDiari": "Apa yang kamu buat untuk menjaga badan hari ini?"
+  },
+  {
+   "hari": 10,
+   "tajuk": "Jaga lidah",
+   "ilmu": "Nabi ﷺ berpesan supaya orang yang berpuasa tidak berkata kotor atau bergaduh. Jika diganggu, katakan, “Aku berpuasa.” (Riwayat al-Bukhari dan Muslim)",
+   "kuiz": {
+    "soalan": "Kalau diajak bergaduh, kita kata apa?",
+    "betul": "“Aku berpuasa.”",
+    "salah": [
+     "“Jom lawan!”",
+     "“Aku benci kamu.”"
+    ]
+   },
+   "misiKebaikan": "Elakkan kata-kata yang menyakiti orang",
+   "gameHarian": "betul",
+   "hafalan": {
+    "tajuk": "Al-Ikhlas, ayat 3",
+    "arab": "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ",
+    "rumi": "Lam yalid wa lam yulad",
+    "maksud": "Dia tidak beranak dan tidak diperanakkan."
+   },
+   "kataArab": [
+    {
+     "arab": "أَبْيَض",
+     "rumi": "abyad",
+     "melayu": "putih",
+     "english": "white"
+    },
+    {
+     "arab": "أَسْوَد",
+     "rumi": "aswad",
+     "melayu": "hitam",
+     "english": "black"
+    },
+    {
+     "arab": "أَصْفَر",
+     "rumi": "asfar",
+     "melayu": "kuning",
+     "english": "yellow"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Dalam perut ikan",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:rumah,rumah",
+      "teks": "Nabi Yunus meninggalkan kaumnya kerana mereka tidak mahu mendengar. Baginda pergi sebelum mendapat izin Allah."
+     },
+     {
+      "petunjukGambar": "ribut:kapal",
+      "teks": "Baginda menaiki kapal yang penuh. Undian dibuat, dan Nabi Yunus terpaksa turun ke laut."
+     },
+     {
+      "petunjukGambar": "dasar:ikan",
+      "teks": "Seekor ikan besar menelannya. Dalam kegelapan, baginda mengaku kesilapannya dan memuji Allah."
+     },
+     {
+      "petunjukGambar": "laut:pokok,ikan",
+      "teks": "Allah menyelamatkannya ke pantai dan menumbuhkan pokok untuk meneduhkannya. Kemudian, kaumnya pun beriman."
+     }
+    ],
+    "pengajaran": "Apabila tersilap, mengaku, minta ampun dan cuba lagi.",
+    "kuiz": {
+     "soalan": "Apa yang Nabi Yunus buat dalam perut ikan?",
+     "betul": "Berdoa kepada Allah",
+     "salah": [
+      "Tidur",
+      "Menjerit marah"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Satu jam kata manis",
+    "langkah": [
+     "Cakap dengan kata yang baik selama satu jam.",
+     "Guna “tolong” dan “terima kasih”.",
+     "Kira berapa kali kamu menyebutnya."
+    ]
+   },
+   "soalanDiari": "Kata baik apa yang kamu sebut hari ini?"
+  },
+  {
+   "hari": 11,
+   "tajuk": "Rehat dari skrin",
+   "ilmu": "Masa ialah nikmat. Apabila kurang melihat skrin, kita ada lebih masa untuk keluarga, membaca dan beribadah.",
+   "kuiz": {
+    "soalan": "Apa faedah mengurangkan masa skrin?",
+    "betul": "Ada lebih masa untuk keluarga",
+    "salah": [
+     "Jadi lebih lapar",
+     "Telefon jadi lebih besar"
+    ]
+   },
+   "misiKebaikan": "Letak telefon selama satu jam sebelum berbuka",
+   "gameHarian": "maze",
+   "hafalan": {
+    "tajuk": "Al-Ikhlas, ayat 4",
+    "arab": "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ",
+    "rumi": "Wa lam yakul lahu kufuwan ahad",
+    "maksud": "Dan tidak ada sesiapa pun yang setara dengan-Nya."
+   },
+   "kataArab": [
+    {
+     "arab": "رَأْس",
+     "rumi": "ra’s",
+     "melayu": "kepala",
+     "english": "head"
+    },
+    {
+     "arab": "عَيْن",
+     "rumi": "‘ain",
+     "melayu": "mata",
+     "english": "eye"
+    },
+    {
+     "arab": "يَد",
+     "rumi": "yad",
+     "melayu": "tangan",
+     "english": "hand"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Nabi Sulaiman dan semut",
+    "babak": [
+     {
+      "petunjukGambar": "istana:mahkota",
+      "teks": "Allah memberi Nabi Sulaiman kerajaan yang besar. Baginda juga memahami bahasa haiwan."
+     },
+     {
+      "petunjukGambar": "gurun:sarang,batu",
+      "teks": "Suatu hari, tenteranya tiba di Lembah Semut. Seekor semut berkata, “Masuklah ke sarang kamu supaya kamu tidak dipijak.”"
+     },
+     {
+      "petunjukGambar": "taman:semut,sarang",
+      "teks": "Nabi Sulaiman mendengarnya lalu tersenyum. Baginda tidak memandang rendah makhluk sekecil itu."
+     },
+     {
+      "petunjukGambar": "taman:semut,hati",
+      "teks": "Baginda berdoa supaya dapat bersyukur dan melakukan amalan yang Allah reda."
+     }
+    ],
+    "pengajaran": "Orang yang kuat tetap menjaga yang kecil dan bersyukur.",
+    "kuiz": {
+     "soalan": "Apa reaksi Nabi Sulaiman?",
+     "betul": "Tersenyum dan bersyukur",
+     "salah": [
+      "Marah",
+      "Tidak peduli"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Masa tanpa skrin",
+    "langkah": [
+     "Letak semua telefon dalam satu bakul.",
+     "Main satu permainan papan atau teka-teki.",
+     "Ajak sekurang-kurangnya seorang ahli keluarga."
+    ]
+   },
+   "soalanDiari": "Apa yang kamu buat ketika tiada telefon?"
+  },
+  {
+   "hari": 12,
+   "tajuk": "Wuduk yang sempurna",
+   "ilmu": "Rukun wuduk ada enam: niat, basuh muka, basuh tangan hingga siku, sapu sebahagian kepala, basuh kaki hingga buku lali, dan tertib.",
+   "kuiz": {
+    "soalan": "Ada berapa rukun wuduk?",
+    "betul": "6",
+    "salah": [
+     "3",
+     "10"
+    ]
+   },
+   "misiKebaikan": "Berwuduk tanpa membazir air",
+   "gameHarian": "ganda",
+   "hafalan": {
+    "tajuk": "Al-Kauthar, ayat 1",
+    "arab": "إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ",
+    "rumi": "Inna a‘tainakal kauthar",
+    "maksud": "Sesungguhnya Kami telah memberimu kebaikan yang banyak."
+   },
+   "kataArab": [
+    {
+     "arab": "أُذُن",
+     "rumi": "uzun",
+     "melayu": "telinga",
+     "english": "ear"
+    },
+    {
+     "arab": "أَنْف",
+     "rumi": "anf",
+     "melayu": "hidung",
+     "english": "nose"
+    },
+    {
+     "arab": "فَم",
+     "rumi": "fam",
+     "melayu": "mulut",
+     "english": "mouth"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Burung hud-hud",
+    "babak": [
+     {
+      "petunjukGambar": "istana:burung",
+      "teks": "Nabi Sulaiman memeriksa burung-burungnya. Burung hud-hud tidak kelihatan."
+     },
+     {
+      "petunjukGambar": "langit:hud",
+      "teks": "Hud-hud pulang membawa berita. Di negeri Saba, ada seorang ratu dan rakyatnya menyembah matahari."
+     },
+     {
+      "petunjukGambar": "istana:surat,hud",
+      "teks": "Nabi Sulaiman tidak terus percaya. Baginda menghantar hud-hud dengan sepucuk surat untuk menyemak berita itu."
+     },
+     {
+      "petunjukGambar": "istana:mahkota,hati",
+      "teks": "Ratu Saba datang bertemu Nabi Sulaiman. Akhirnya, dia beriman kepada Allah."
+     }
+    ],
+    "pengajaran": "Semak berita sebelum percaya atau berkongsi.",
+    "kuiz": {
+     "soalan": "Apa pengajaran kisah ini?",
+     "betul": "Semak berita dahulu",
+     "salah": [
+      "Percaya semua berita",
+      "Jangan berkawan"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Jimat air",
+    "langkah": [
+     "Letak besen di bawah paip semasa berwuduk.",
+     "Lihat berapa banyak air digunakan.",
+     "Guna air itu untuk menyiram pokok."
+    ]
+   },
+   "soalanDiari": "Nikmat air apa yang kamu rasa hari ini?"
+  },
+  {
+   "hari": 13,
+   "tajuk": "Kawal marah",
+   "ilmu": "Nabi ﷺ bersabda, orang yang kuat ialah orang yang dapat mengawal dirinya ketika marah. (Riwayat al-Bukhari dan Muslim)",
+   "kuiz": {
+    "soalan": "Siapa orang yang kuat?",
+    "betul": "Yang mengawal diri ketika marah",
+    "salah": [
+     "Yang menang bergaduh",
+     "Yang menjerit paling kuat"
+    ]
+   },
+   "misiKebaikan": "Kira 1 hingga 10 apabila rasa marah",
+   "gameHarian": "sifer",
+   "hafalan": {
+    "tajuk": "Al-Kauthar, ayat 2",
+    "arab": "فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ",
+    "rumi": "Fa salli li rabbika wanhar",
+    "maksud": "Maka solatlah kerana Tuhanmu dan berkorbanlah."
+   },
+   "kataArab": [
+    {
+     "arab": "قِطَّة",
+     "rumi": "qittah",
+     "melayu": "kucing",
+     "english": "cat"
+    },
+    {
+     "arab": "طَائِر",
+     "rumi": "ta’ir",
+     "melayu": "burung",
+     "english": "bird"
+    },
+    {
+     "arab": "سَمَكَة",
+     "rumi": "samakah",
+     "melayu": "ikan",
+     "english": "fish"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Nabi Daud bekerja sendiri",
+    "babak": [
+     {
+      "petunjukGambar": "istana:mahkota",
+      "teks": "Nabi Daud ialah seorang raja. Baginda juga rajin beribadah dan bersuara merdu ketika memuji Allah."
+     },
+     {
+      "petunjukGambar": "gunung:burung,gunung",
+      "teks": "Gunung dan burung turut bertasbih bersama baginda."
+     },
+     {
+      "petunjukGambar": "bengkel:besi",
+      "teks": "Allah melembutkan besi untuknya. Nabi Daud membuat baju besi yang melindungi orang."
+     },
+     {
+      "petunjukGambar": "bengkel:roti,besi",
+      "teks": "Walaupun seorang raja, baginda makan daripada hasil kerja tangannya sendiri."
+     }
+    ],
+    "pengajaran": "Kerja yang jujur ialah kerja yang mulia.",
+    "kuiz": {
+     "soalan": "Nabi Daud makan daripada hasil apa?",
+     "betul": "Kerja tangannya sendiri",
+     "salah": [
+      "Meminta-minta",
+      "Hadiah rakyat"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Botol tenang",
+    "langkah": [
+     "Isi botol lut sinar dengan air.",
+     "Masukkan manik atau kertas berkilat, kemudian tutup rapat.",
+     "Goncang dan perhatikan sehingga semuanya tenang."
+    ]
+   },
+   "soalanDiari": "Apa yang membantu kamu bertenang hari ini?"
+  },
+  {
+   "hari": 14,
+   "tajuk": "Kawan baik al-Quran",
+   "ilmu": "Al-Quran mula diturunkan pada bulan Ramadan. Al-Quran ada 30 juzuk dan 114 surah.",
+   "kuiz": {
+    "soalan": "Al-Quran ada berapa juzuk?",
+    "betul": "30",
+    "salah": [
+     "12",
+     "114"
+    ]
+   },
+   "misiKebaikan": "Baca sekurang-kurangnya satu muka surat",
+   "gameHarian": "padan",
+   "hafalan": {
+    "tajuk": "Al-Kauthar, ayat 3",
+    "arab": "إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ",
+    "rumi": "Inna syani’aka huwal abtar",
+    "maksud": "Sesungguhnya orang yang membencimu, dialah yang terputus."
+   },
+   "kataArab": [
+    {
+     "arab": "جَمَل",
+     "rumi": "jamal",
+     "melayu": "unta",
+     "english": "camel"
+    },
+    {
+     "arab": "حِصَان",
+     "rumi": "hisan",
+     "melayu": "kuda",
+     "english": "horse"
+    },
+    {
+     "arab": "فِيل",
+     "rumi": "fil",
+     "melayu": "gajah",
+     "english": "elephant"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Maryam dan pokok kurma",
+    "babak": [
+     {
+      "petunjukGambar": "malam:rumah,cahaya",
+      "teks": "Maryam seorang yang taat dan menjaga diri. Malaikat membawa berita bahawa dia akan mendapat seorang anak yang suci."
+     },
+     {
+      "petunjukGambar": "gurun:kurma",
+      "teks": "Ketika hampir melahirkan, Maryam bersendirian di bawah pokok kurma. Dia berasa sangat letih dan sedih."
+     },
+     {
+      "petunjukGambar": "gurun:air,kurma",
+      "teks": "Satu suara memujuknya supaya tidak bersedih. Allah menyediakan anak sungai di bawahnya."
+     },
+     {
+      "petunjukGambar": "taman:kurma,buahkurma",
+      "teks": "Dia disuruh menggoyangkan pangkal pokok. Kurma yang masak pun gugur untuk dimakan."
+     }
+    ],
+    "pengajaran": "Buat sedikit usaha yang kita mampu. Allah membantu hamba-Nya.",
+    "kuiz": {
+     "soalan": "Buah apa yang gugur?",
+     "betul": "Kurma",
+     "salah": [
+      "Anggur",
+      "Delima"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Penanda buku",
+    "langkah": [
+     "Potong kertas tebal berbentuk panjang.",
+     "Hias dengan corak bintang atau bunga.",
+     "Guna dalam buku bacaan kamu."
+    ]
+   },
+   "soalanDiari": "Ayat atau surah apa yang kamu suka? Kenapa?"
+  },
+  {
+   "hari": 15,
+   "tajuk": "Bantu ibu dan ayah",
+   "ilmu": "Berbuat baik kepada ibu bapa ialah perintah Allah. Bantuan kecil pun sangat bermakna.",
+   "kuiz": {
+    "soalan": "Berbuat baik kepada ibu bapa ialah…",
+    "betul": "Perintah Allah",
+    "salah": [
+     "Kerja orang dewasa sahaja",
+     "Hanya untuk hari raya"
+    ]
+   },
+   "misiKebaikan": "Buat satu kerja rumah tanpa disuruh",
+   "gameHarian": "cari",
+   "hafalan": {
+    "tajuk": "Al-‘Asr, ayat 1",
+    "arab": "وَٱلۡعَصۡرِ",
+    "rumi": "Wal ‘asr",
+    "maksud": "Demi masa."
+   },
+   "kataArab": [
+    {
+     "arab": "شَجَرَة",
+     "rumi": "syajarah",
+     "melayu": "pokok",
+     "english": "tree"
+    },
+    {
+     "arab": "زَهْرَة",
+     "rumi": "zahrah",
+     "melayu": "bunga",
+     "english": "flower"
+    },
+    {
+     "arab": "بَحْر",
+     "rumi": "bahr",
+     "melayu": "laut",
+     "english": "sea"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Bayi yang bercakap",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:rumah,kurma",
+      "teks": "Maryam pulang kepada kaumnya bersama bayinya. Mereka terkejut dan menuduhnya."
+     },
+     {
+      "petunjukGambar": "gurun:buaian",
+      "teks": "Maryam tidak bertengkar. Dia hanya menunjuk kepada bayinya di dalam buaian."
+     },
+     {
+      "petunjukGambar": "langit:cahaya,buaian",
+      "teks": "Dengan izin Allah, Nabi Isa bercakap, “Sesungguhnya aku hamba Allah.”"
+     },
+     {
+      "petunjukGambar": "taman:hati,pokok",
+      "teks": "Baginda berkata bahawa Allah menyuruhnya solat, berzakat dan berbuat baik kepada ibunya."
+     }
+    ],
+    "pengajaran": "Berbuat baik kepada ibu ialah pesanan para nabi.",
+    "kuiz": {
+     "soalan": "Siapa yang bercakap semasa bayi?",
+     "betul": "Nabi Isa",
+     "salah": [
+      "Nabi Nuh",
+      "Nabi Daud"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Ketua dapur kecil",
+    "langkah": [
+     "Tanya apa yang boleh dibantu di dapur.",
+     "Basuh sayur atau susun pinggan.",
+     "Kemas meja selepas berbuka."
+    ]
+   },
+   "soalanDiari": "Bagaimana kamu membantu ibu atau ayah hari ini?"
+  },
+  {
+   "hari": 16,
+   "tajuk": "Senyum itu sedekah",
+   "ilmu": "Nabi ﷺ bersabda, senyuman kepada saudaramu ialah sedekah. (Riwayat al-Tirmizi)",
+   "kuiz": {
+    "soalan": "Senyuman kepada saudara kita ialah…",
+    "betul": "Sedekah",
+    "salah": [
+     "Hutang",
+     "Hukuman"
+    ]
+   },
+   "misiKebaikan": "Senyum dan beri salam kepada 5 orang",
+   "gameHarian": "sifer",
+   "hafalan": {
+    "tajuk": "Al-‘Asr, ayat 2",
+    "arab": "إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ",
+    "rumi": "Innal insana lafi khusr",
+    "maksud": "Sesungguhnya manusia berada dalam kerugian."
+   },
+   "kataArab": [
+    {
+     "arab": "جَبَل",
+     "rumi": "jabal",
+     "melayu": "gunung",
+     "english": "mountain"
+    },
+    {
+     "arab": "نَهْر",
+     "rumi": "nahr",
+     "melayu": "sungai",
+     "english": "river"
+    },
+    {
+     "arab": "مَطَر",
+     "rumi": "matar",
+     "melayu": "hujan",
+     "english": "rain"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Pemuda di dalam gua",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:istana,berhala",
+      "teks": "Beberapa orang pemuda beriman kepada Allah. Raja mereka memaksa rakyat menyembah selain Allah."
+     },
+     {
+      "petunjukGambar": "gunung:gunung,anjing",
+      "teks": "Mereka meninggalkan kota dan berlindung di dalam gua. Seekor anjing turut bersama mereka."
+     },
+     {
+      "petunjukGambar": "gua:anjing,cahaya",
+      "teks": "Allah menidurkan mereka selama ratusan tahun. Badan mereka dipusingkan ke kanan dan ke kiri."
+     },
+     {
+      "petunjukGambar": "gurun:syiling,rumah",
+      "teks": "Apabila bangun, mereka menyangka hanya tidur sehari. Wang lama mereka membuat orang di kota kehairanan."
+     }
+    ],
+    "pengajaran": "Jaga iman dan pilih kawan yang membantu kita berbuat baik.",
+    "kuiz": {
+     "soalan": "Kenapa mereka masuk ke dalam gua?",
+     "betul": "Menjaga iman mereka",
+     "salah": [
+      "Mencari emas",
+      "Bermain sorok-sorok"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Kad senyuman",
+    "langkah": [
+     "Lukis muka tersenyum pada 3 kad kecil.",
+     "Tulis satu pesanan baik.",
+     "Letak secara rahsia untuk ahli keluarga."
+    ]
+   },
+   "soalanDiari": "Siapa yang tersenyum kerana kamu hari ini?"
+  },
+  {
+   "hari": 17,
+   "tajuk": "Kongsi juadah",
+   "ilmu": "Orang yang memberi makanan berbuka mendapat pahala seperti orang yang berpuasa itu. (Riwayat al-Tirmizi)",
+   "kuiz": {
+    "soalan": "Apa kelebihan memberi makanan berbuka?",
+    "betul": "Pahala seperti orang yang berpuasa itu",
+    "salah": [
+     "Tidak perlu solat",
+     "Boleh ponteng sekolah"
+    ]
+   },
+   "misiKebaikan": "Kongsi juadah dengan seseorang",
+   "gameHarian": "tangkap",
+   "hafalan": {
+    "tajuk": "Al-‘Asr, ayat 3",
+    "arab": "إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ",
+    "rumi": "Illal lazina amanu wa ‘amilus salihati wa tawasau bil haqqi wa tawasau bis sabr",
+    "maksud": "Kecuali orang yang beriman, beramal soleh, dan saling berpesan dengan kebenaran serta kesabaran."
+   },
+   "kataArab": [
+    {
+     "arab": "تُفَّاح",
+     "rumi": "tuffah",
+     "melayu": "epal",
+     "english": "apple"
+    },
+    {
+     "arab": "مَوْز",
+     "rumi": "mauz",
+     "melayu": "pisang",
+     "english": "banana"
+    },
+    {
+     "arab": "عِنَب",
+     "rumi": "‘inab",
+     "melayu": "anggur",
+     "english": "grapes"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Tentera bergajah",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:gajah",
+      "teks": "Abrahah mahu meruntuhkan Kaabah. Dia datang ke Makkah dengan tentera bergajah."
+     },
+     {
+      "petunjukGambar": "gunung:gunung,kaabah",
+      "teks": "Penduduk Makkah tidak mampu melawan, lalu berlindung di bukit. Mereka berharap kepada Tuhan yang memiliki Kaabah."
+     },
+     {
+      "petunjukGambar": "langit:burung,burung",
+      "teks": "Allah menghantar burung berkumpulan. Burung-burung itu melontar batu daripada tanah yang keras."
+     },
+     {
+      "petunjukGambar": "senja:kaabah",
+      "teks": "Tentera itu musnah dan Kaabah selamat. Kisah ini ada dalam Surah Al-Fil."
+     }
+    ],
+    "pengajaran": "Tiada kuasa yang lebih besar daripada Allah.",
+    "kuiz": {
+     "soalan": "Apa yang Allah hantar?",
+     "betul": "Burung-burung",
+     "salah": [
+      "Ribut salji",
+      "Singa"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Bungkus dan kongsi",
+    "langkah": [
+     "Pilih kuih atau buah bersama ibu ayah.",
+     "Masukkan ke dalam bekas yang bersih.",
+     "Hantar kepada jiran bersama orang dewasa."
+    ]
+   },
+   "soalanDiari": "Apa yang kamu kongsi hari ini?"
+  },
+  {
+   "hari": 18,
+   "tajuk": "Memaafkan",
+   "ilmu": "Memaafkan orang menjadikan hati lebih tenang. Kita pun pernah buat silap.",
+   "kuiz": {
+    "soalan": "Memaafkan menjadikan hati…",
+    "betul": "Lebih tenang",
+    "salah": [
+     "Lebih marah",
+     "Lebih takut"
+    ]
+   },
+   "misiKebaikan": "Maafkan seseorang atau minta maaf",
+   "gameHarian": "betul",
+   "hafalan": {
+    "tajuk": "An-Nasr, ayat 1",
+    "arab": "إِذَا جَآءَ نَصۡرُ ٱللَّهِ وَٱلۡفَتۡحُ",
+    "rumi": "Iza ja’a nasrullahi wal fath",
+    "maksud": "Apabila datang pertolongan Allah dan kemenangan."
+   },
+   "kataArab": [
+    {
+     "arab": "حَلِيب",
+     "rumi": "halib",
+     "melayu": "susu",
+     "english": "milk"
+    },
+    {
+     "arab": "أَرُزّ",
+     "rumi": "aruzz",
+     "melayu": "nasi",
+     "english": "rice"
+    },
+    {
+     "arab": "لَحْم",
+     "rumi": "lahm",
+     "melayu": "daging",
+     "english": "meat"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Nabi kecil yang yatim",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:khemah,kambing",
+      "teks": "Nabi Muhammad ﷺ lahir sebagai anak yatim. Semasa kecil, baginda disusukan oleh Halimah di kampung."
+     },
+     {
+      "petunjukGambar": "gurun:rumah,hati",
+      "teks": "Ibunya, Aminah, meninggal ketika baginda berumur enam tahun. Datuknya, Abdul Muttalib, menjaganya dengan kasih sayang."
+     },
+     {
+      "petunjukGambar": "taman:kambing,kambing",
+      "teks": "Selepas datuknya meninggal, Abu Talib menjaganya. Baginda membantu dengan mengembala kambing."
+     },
+     {
+      "petunjukGambar": "gurun:unta,hati",
+      "teks": "Baginda membesar sebagai orang yang jujur. Orang Makkah menggelarnya al-Amin, yang dipercayai."
+     }
+    ],
+    "pengajaran": "Sayangi anak yatim dan jadilah orang yang boleh dipercayai.",
+    "kuiz": {
+     "soalan": "Siapa yang menjaga Nabi ﷺ selepas ibunya meninggal?",
+     "betul": "Datuknya, kemudian bapa saudaranya",
+     "salah": [
+      "Gurunya",
+      "Jirannya"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Surat maaf",
+    "langkah": [
+     "Fikirkan seseorang yang pernah kamu sakiti.",
+     "Tulis tiga ayat meminta maaf.",
+     "Beri atau bacakan kepadanya."
+    ]
+   },
+   "soalanDiari": "Apa yang kamu rasa selepas memaafkan seseorang?"
+  },
+  {
+   "hari": 19,
+   "tajuk": "Muliakan jiran",
+   "ilmu": "Nabi ﷺ menyuruh orang yang beriman memuliakan jirannya. (Riwayat al-Bukhari dan Muslim)",
+   "kuiz": {
+    "soalan": "Bagaimana kita melayan jiran?",
+    "betul": "Memuliakan mereka",
+    "salah": [
+     "Mengganggu mereka",
+     "Tidak mempedulikan mereka"
+    ]
+   },
+   "misiKebaikan": "Tegur jiran dan tanya khabar",
+   "gameHarian": "sudoku",
+   "hafalan": {
+    "tajuk": "An-Nasr, ayat 2",
+    "arab": "وَرَأَيۡتَ ٱلنَّاسَ يَدۡخُلُونَ فِي دِينِ ٱللَّهِ أَفۡوَاجࣰ ا",
+    "rumi": "Wa ra’aitan nasa yadkhuluna fi dinillahi afwaja",
+    "maksud": "Dan engkau melihat manusia masuk ke dalam agama Allah beramai-ramai."
+   },
+   "kataArab": [
+    {
+     "arab": "صَبَاح",
+     "rumi": "sabah",
+     "melayu": "pagi",
+     "english": "morning"
+    },
+    {
+     "arab": "لَيْل",
+     "rumi": "lail",
+     "melayu": "malam",
+     "english": "night"
+    },
+    {
+     "arab": "يَوْم",
+     "rumi": "yaum",
+     "melayu": "hari",
+     "english": "day"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Selendang dan batu",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:kaabah,batu",
+      "teks": "Kaabah rosak selepas banjir, lalu kaum Quraisy membinanya semula. Semua bekerja bersama."
+     },
+     {
+      "petunjukGambar": "gurun:hajar",
+      "teks": "Apabila tiba masa meletakkan Hajar Aswad, setiap kumpulan mahu melakukannya. Mereka hampir berperang."
+     },
+     {
+      "petunjukGambar": "gurun:kain",
+      "teks": "Mereka meminta Nabi Muhammad ﷺ membuat keputusan. Baginda meletakkan batu itu di atas sehelai kain."
+     },
+     {
+      "petunjukGambar": "senja:kaabah,hati",
+      "teks": "Setiap ketua memegang hujung kain dan mengangkatnya bersama. Nabi ﷺ kemudian meletakkan batu itu di tempatnya."
+     }
+    ],
+    "pengajaran": "Cari jalan yang adil supaya semua orang dihargai.",
+    "kuiz": {
+     "soalan": "Bagaimana Nabi ﷺ menyelesaikan masalah?",
+     "betul": "Mengajak semua mengangkat bersama",
+     "salah": [
+      "Mengangkat seorang diri",
+      "Membuang batu itu"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Peta kejiranan",
+    "langkah": [
+     "Lukis rumah kamu di tengah kertas.",
+     "Tambah rumah jiran, surau dan kedai.",
+     "Tulis nama jiran yang kamu kenal."
+    ]
+   },
+   "soalanDiari": "Apa yang kamu suka tentang jiran kamu?"
+  },
+  {
+   "hari": 20,
+   "tajuk": "Sayang haiwan",
+   "ilmu": "Seorang lelaki memberi minum kepada anjing yang kehausan, lalu Allah mengampunkannya. (Riwayat al-Bukhari dan Muslim)",
+   "kuiz": {
+    "soalan": "Lelaki itu diampunkan kerana…",
+    "betul": "Memberi minum kepada anjing yang haus",
+    "salah": [
+     "Membeli haiwan mahal",
+     "Menangkap burung"
+    ]
+   },
+   "misiKebaikan": "Letak air bersih untuk kucing atau burung",
+   "gameHarian": "maze",
+   "hafalan": {
+    "tajuk": "An-Nasr, ayat 3",
+    "arab": "فَسَبِّحۡ بِحَمۡدِ رَبِّكَ وَٱسۡتَغۡفِرۡهُۚ إِنَّهُۥ كَانَ تَوَّابَۢا",
+    "rumi": "Fa sabbih bihamdi rabbika wastaghfirh, innahu kana tawwaba",
+    "maksud": "Maka bertasbihlah memuji Tuhanmu dan mohonlah keampunan-Nya. Sesungguhnya Dia Maha Penerima taubat."
+   },
+   "kataArab": [
+    {
+     "arab": "صَدِيق",
+     "rumi": "sadiq",
+     "melayu": "kawan",
+     "english": "friend"
+    },
+    {
+     "arab": "مُعَلِّم",
+     "rumi": "mu‘allim",
+     "melayu": "guru",
+     "english": "teacher"
+    },
+    {
+     "arab": "طَالِب",
+     "rumi": "talib",
+     "melayu": "pelajar",
+     "english": "student"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Bacalah!",
+    "babak": [
+     {
+      "petunjukGambar": "malam:gunung",
+      "teks": "Nabi Muhammad ﷺ suka bersendirian di Gua Hira untuk beribadah. Ketika itu, baginda berumur empat puluh tahun."
+     },
+     {
+      "petunjukGambar": "gua:cahaya",
+      "teks": "Pada suatu malam, malaikat Jibril datang dan berkata, “Bacalah!” Baginda menjawab, “Aku tidak pandai membaca.”"
+     },
+     {
+      "petunjukGambar": "gua:buku,cahaya",
+      "teks": "Jibril mengulanginya, lalu membacakan lima ayat pertama Surah Al-‘Alaq."
+     },
+     {
+      "petunjukGambar": "malam:gunung,buku",
+      "teks": "Itulah permulaan turunnya al-Quran. Peristiwa ini berlaku pada bulan Ramadan."
+     }
+    ],
+    "pengajaran": "Membaca ialah kunci ilmu. Baca sesuatu yang baik setiap hari.",
+    "kuiz": {
+     "soalan": "Apa maksud “Iqra”?",
+     "betul": "Bacalah",
+     "salah": [
+      "Larilah",
+      "Tidurlah"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Mangkuk untuk haiwan",
+    "langkah": [
+     "Cari bekas lama yang selamat.",
+     "Isi dengan air bersih.",
+     "Letak di tempat teduh untuk kucing atau burung."
+    ]
+   },
+   "soalanDiari": "Haiwan apa yang kamu sayang? Kenapa?"
+  },
+  {
+   "hari": 21,
+   "tajuk": "Kata-kata yang baik",
+   "ilmu": "Nabi ﷺ berpesan, “Berkatalah yang baik atau diam.” (Riwayat al-Bukhari dan Muslim)",
+   "kuiz": {
+    "soalan": "Jika tiada kata yang baik, kita patut…",
+    "betul": "Diam",
+    "salah": [
+     "Mengejek",
+     "Menjerit"
+    ]
+   },
+   "misiKebaikan": "Puji tiga orang dengan ikhlas",
+   "gameHarian": "padan",
+   "hafalan": {
+    "tajuk": "Zikir ringkas",
+    "arab": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ سُبْحَانَ اللَّهِ الْعَظِيمِ",
+    "rumi": "Subhanallahi wa bihamdihi, subhanallahil ‘azim",
+    "maksud": "Maha Suci Allah dan segala puji bagi-Nya. Maha Suci Allah Yang Maha Agung."
+   },
+   "kataArab": [
+    {
+     "arab": "طَبِيب",
+     "rumi": "tabib",
+     "melayu": "doktor",
+     "english": "doctor"
+    },
+    {
+     "arab": "مُهَنْدِس",
+     "rumi": "muhandis",
+     "melayu": "jurutera",
+     "english": "engineer"
+    },
+    {
+     "arab": "طَبَّاخ",
+     "rumi": "tabbakh",
+     "melayu": "tukang masak",
+     "english": "cook"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Khadijah yang setia",
+    "babak": [
+     {
+      "petunjukGambar": "malam:rumah,gunung",
+      "teks": "Nabi Muhammad ﷺ pulang dari Gua Hira dalam keadaan menggeletar. “Selimutkan aku,” kata baginda."
+     },
+     {
+      "petunjukGambar": "rumah:pelita,kain2",
+      "teks": "Khadijah menyelimutkan baginda dan mendengar ceritanya dengan tenang."
+     },
+     {
+      "petunjukGambar": "rumah:pelita,hati",
+      "teks": "Khadijah berkata bahawa Allah tidak akan menghinakan baginda, kerana baginda membantu orang susah dan memuliakan tetamu."
+     },
+     {
+      "petunjukGambar": "gurun:rumah,cahaya",
+      "teks": "Khadijah menjadi antara orang pertama yang beriman. Dia menyokong Nabi ﷺ dengan kasih sayang dan hartanya."
+     }
+    ],
+    "pengajaran": "Dengar dan tenangkan ahli keluarga yang sedang takut.",
+    "kuiz": {
+     "soalan": "Apa yang Khadijah buat?",
+     "betul": "Menenangkan dan menyokong Nabi ﷺ",
+     "salah": [
+      "Mentertawakan Nabi ﷺ",
+      "Pergi jauh"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Pokok pujian",
+    "langkah": [
+     "Lukis sebatang pokok besar.",
+     "Tulis satu pujian pada setiap daun.",
+     "Minta ahli keluarga tambah daun mereka."
+    ]
+   },
+   "soalanDiari": "Pujian apa yang kamu beri atau terima hari ini?"
+  },
+  {
+   "hari": 22,
+   "tajuk": "Malam yang istimewa",
+   "ilmu": "Lailatulqadar lebih baik daripada seribu bulan. Ini disebut dalam Surah al-Qadr.",
+   "kuiz": {
+    "soalan": "Lailatulqadar lebih baik daripada…",
+    "betul": "Seribu bulan",
+    "salah": [
+     "Seribu hari",
+     "Sepuluh malam"
+    ]
+   },
+   "misiKebaikan": "Tanya keluarga tentang Lailatulqadar",
+   "gameHarian": "sifer",
+   "hafalan": {
+    "tajuk": "Doa Lailatulqadar",
+    "arab": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+    "rumi": "Allahumma innaka ‘afuwwun tuhibbul ‘afwa fa‘fu ‘anni",
+    "maksud": "Ya Allah, Engkau Maha Pengampun dan suka mengampunkan, maka ampunkanlah aku."
+   },
+   "kataArab": [
+    {
+     "arab": "مَسْجِد",
+     "rumi": "masjid",
+     "melayu": "masjid",
+     "english": "mosque"
+    },
+    {
+     "arab": "صَلَاة",
+     "rumi": "salah",
+     "melayu": "solat",
+     "english": "prayer"
+    },
+    {
+     "arab": "صَوْم",
+     "rumi": "saum",
+     "melayu": "puasa",
+     "english": "fasting"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Suara Bilal",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:rumah,unta",
+      "teks": "Bilal ialah seorang hamba di Makkah. Dia beriman kepada Allah walaupun tuannya sangat marah."
+     },
+     {
+      "petunjukGambar": "gurun:batu",
+      "teks": "Dia dibaringkan di atas pasir yang panas dan batu besar diletakkan di dadanya. Bilal tetap berkata, “Ahad, Ahad.”"
+     },
+     {
+      "petunjukGambar": "gurun:syiling,hati",
+      "teks": "Abu Bakar membelinya lalu membebaskannya. Bilal kini seorang yang merdeka."
+     },
+     {
+      "petunjukGambar": "senja:masjid",
+      "teks": "Di Madinah, Nabi ﷺ memilih Bilal untuk melaungkan azan kerana suaranya lantang dan merdu."
+     }
+    ],
+    "pengajaran": "Kemuliaan datang daripada iman, bukan warna kulit atau pangkat.",
+    "kuiz": {
+     "soalan": "Apakah tugas istimewa Bilal?",
+     "betul": "Melaungkan azan",
+     "salah": [
+      "Menjaga kebun",
+      "Membina kapal"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Lukisan langit malam",
+    "langkah": [
+     "Lihat langit selepas Maghrib.",
+     "Lukis bulan dan bintang yang kamu nampak.",
+     "Tulis tarikh pada lukisan itu."
+    ]
+   },
+   "soalanDiari": "Apa yang kamu mahu doakan malam ini?"
+  },
+  {
+   "hari": 23,
+   "tajuk": "Cari malam ganjil",
+   "ilmu": "Nabi ﷺ menyuruh kita mencari Lailatulqadar pada malam ganjil dalam 10 malam terakhir. (Riwayat al-Bukhari)",
+   "kuiz": {
+    "soalan": "Malam yang mana malam ganjil?",
+    "betul": "Malam ke-27",
+    "salah": [
+     "Malam ke-26",
+     "Malam ke-28"
+    ]
+   },
+   "misiKebaikan": "Buat satu ibadah tambahan malam ini",
+   "gameHarian": "betul",
+   "hafalan": {
+    "tajuk": "An-Nas, ayat 1",
+    "arab": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+    "rumi": "Qul a‘uzu bi rabbin nas",
+    "maksud": "Katakanlah: Aku berlindung dengan Tuhan manusia."
+   },
+   "kataArab": [
+    {
+     "arab": "كَبِير",
+     "rumi": "kabir",
+     "melayu": "besar",
+     "english": "big"
+    },
+    {
+     "arab": "صَغِير",
+     "rumi": "saghir",
+     "melayu": "kecil",
+     "english": "small"
+    },
+    {
+     "arab": "جَمِيل",
+     "rumi": "jamil",
+     "melayu": "cantik",
+     "english": "beautiful"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Sahabat di dalam gua",
+    "babak": [
+     {
+      "petunjukGambar": "malam:rumah,unta",
+      "teks": "Nabi Muhammad ﷺ dan Abu Bakar meninggalkan Makkah untuk berhijrah. Ada orang yang mahu menangkap mereka."
+     },
+     {
+      "petunjukGambar": "gunung:gunung",
+      "teks": "Mereka bersembunyi di Gua Thur selama tiga malam."
+     },
+     {
+      "petunjukGambar": "gua:cahaya",
+      "teks": "Orang yang mencari sampai dekat dengan gua. Abu Bakar bimbang, lalu Nabi ﷺ berkata, “Jangan bersedih, sesungguhnya Allah bersama kita.”"
+     },
+     {
+      "petunjukGambar": "gurun:unta,kurma",
+      "teks": "Allah menenangkan hati mereka dan mereka selamat. Perjalanan ke Madinah pun diteruskan."
+     }
+    ],
+    "pengajaran": "Kawan yang baik menemani kita ketika susah.",
+    "kuiz": {
+     "soalan": "Siapa bersama Nabi ﷺ di dalam gua?",
+     "betul": "Abu Bakar",
+     "salah": [
+      "Umar",
+      "Bilal"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Kira tasbih",
+    "langkah": [
+     "Sediakan 33 biji kacang atau manik.",
+     "Gerakkan satu biji bagi setiap zikir.",
+     "Cuba lengkapkan satu pusingan."
+    ]
+   },
+   "soalanDiari": "Ibadah apa yang paling kamu suka?"
+  },
+  {
+   "hari": 24,
+   "tajuk": "Masa untuk berdoa",
+   "ilmu": "Kita boleh berdoa dalam bahasa yang kita faham. Allah Maha Mendengar.",
+   "kuiz": {
+    "soalan": "Bolehkah berdoa dalam bahasa Melayu?",
+    "betul": "Boleh, Allah Maha Mendengar",
+    "salah": [
+     "Tidak boleh",
+     "Hanya pada hari raya"
+    ]
+   },
+   "misiKebaikan": "Tulis tiga doa untuk orang yang kamu sayang",
+   "gameHarian": "ganda",
+   "hafalan": {
+    "tajuk": "An-Nas, ayat 2",
+    "arab": "مَلِكِ ٱلنَّاسِ",
+    "rumi": "Malikin nas",
+    "maksud": "Yang menguasai manusia."
+   },
+   "kataArab": [
+    {
+     "arab": "حَارّ",
+     "rumi": "harr",
+     "melayu": "panas",
+     "english": "hot"
+    },
+    {
+     "arab": "بَارِد",
+     "rumi": "barid",
+     "melayu": "sejuk",
+     "english": "cold"
+    },
+    {
+     "arab": "جَدِيد",
+     "rumi": "jadid",
+     "melayu": "baharu",
+     "english": "new"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Saudara baharu",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:unta,bungkusan",
+      "teks": "Orang Muhajirin meninggalkan rumah dan harta di Makkah. Mereka tiba di Madinah dengan tangan kosong."
+     },
+     {
+      "petunjukGambar": "kebun:rumah,kurma",
+      "teks": "Nabi ﷺ mempersaudarakan mereka dengan orang Ansar. Saad bin Rabi‘ menawarkan separuh hartanya kepada Abdul Rahman bin Auf."
+     },
+     {
+      "petunjukGambar": "kebun:kedai",
+      "teks": "Abdul Rahman mendoakannya dan berkata, “Tunjukkan aku di mana pasar.” Dia mahu berusaha sendiri."
+     },
+     {
+      "petunjukGambar": "kebun:kedai,roti",
+      "teks": "Dia berniaga dengan jujur, dan Allah memberkati usahanya. (Riwayat al-Bukhari)"
+     }
+    ],
+    "pengajaran": "Kongsi apa yang ada, dan berusaha apabila dibantu.",
+    "kuiz": {
+     "soalan": "Apa yang orang Ansar buat?",
+     "betul": "Berkongsi dengan Muhajirin",
+     "salah": [
+      "Menutup pintu",
+      "Meminta bayaran"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Dinding doa",
+    "langkah": [
+     "Tulis tiga doa pada kertas kecil.",
+     "Tampal di dinding bilik kamu.",
+     "Baca selepas solat."
+    ]
+   },
+   "soalanDiari": "Apa doa kamu untuk keluarga?"
+  },
+  {
+   "hari": 25,
+   "tajuk": "Zakat fitrah",
+   "ilmu": "Zakat fitrah ditunaikan pada bulan Ramadan, sebelum solat Hari Raya. Zakat membantu orang yang memerlukan.",
+   "kuiz": {
+    "soalan": "Bila zakat fitrah perlu ditunaikan?",
+    "betul": "Sebelum solat Hari Raya",
+    "salah": [
+     "Selepas bulan Syawal",
+     "Bila-bila masa tahun depan"
+    ]
+   },
+   "misiKebaikan": "Tanya ibu ayah tentang zakat fitrah keluarga",
+   "gameHarian": "cari",
+   "hafalan": {
+    "tajuk": "An-Nas, ayat 3",
+    "arab": "إِلَٰهِ ٱلنَّاسِ",
+    "rumi": "Ilahin nas",
+    "maksud": "Tuhan yang disembah oleh manusia."
+   },
+   "kataArab": [
+    {
+     "arab": "شُكْرًا",
+     "rumi": "syukran",
+     "melayu": "terima kasih",
+     "english": "thank you"
+    },
+    {
+     "arab": "نَعَم",
+     "rumi": "na‘am",
+     "melayu": "ya",
+     "english": "yes"
+    },
+    {
+     "arab": "لَا",
+     "rumi": "la",
+     "melayu": "tidak",
+     "english": "no"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Asma yang berani",
+    "babak": [
+     {
+      "petunjukGambar": "malam:rumah,pelita",
+      "teks": "Nabi Muhammad ﷺ dan Abu Bakar bersiap untuk berhijrah. Asma, anak Abu Bakar, membantu secara rahsia."
+     },
+     {
+      "petunjukGambar": "rumah:roti,bungkusan",
+      "teks": "Dia menyediakan bekalan makanan, tetapi tiada tali untuk mengikatnya."
+     },
+     {
+      "petunjukGambar": "rumah:tali,bungkusan",
+      "teks": "Asma mengoyakkan tali pinggangnya kepada dua bahagian untuk mengikat bekalan itu."
+     },
+     {
+      "petunjukGambar": "gunung:gunung,bungkusan",
+      "teks": "Sejak itu, dia dikenali sebagai “pemilik dua tali pinggang”. (Riwayat al-Bukhari)"
+     }
+    ],
+    "pengajaran": "Kita boleh membantu dengan apa yang ada pada kita.",
+    "kuiz": {
+     "soalan": "Apa yang Asma gunakan untuk mengikat bekalan?",
+     "betul": "Tali pinggangnya",
+     "salah": [
+      "Daun",
+      "Rantai besi"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Kedai zakat mini",
+    "langkah": [
+     "Sukat beras menggunakan cawan.",
+     "Kira berapa cawan untuk memenuhi satu bekas.",
+     "Tanya ibu ayah tentang zakat fitrah."
+    ]
+   },
+   "soalanDiari": "Siapa yang kamu mahu bantu, dan bagaimana?"
+  },
+  {
+   "hari": 26,
+   "tajuk": "Kenang kembali",
+   "ilmu": "Muhasabah bermaksud menilai diri: apa yang sudah baik, dan apa yang boleh diperbaiki.",
+   "kuiz": {
+    "soalan": "Apa maksud muhasabah?",
+    "betul": "Menilai diri",
+    "salah": [
+     "Menilai kawan",
+     "Membeli baju raya"
+    ]
+   },
+   "misiKebaikan": "Tulis satu perkara yang kamu banggakan",
+   "gameHarian": "maze",
+   "hafalan": {
+    "tajuk": "An-Nas, ayat 4",
+    "arab": "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ",
+    "rumi": "Min syarril waswasil khannas",
+    "maksud": "Daripada kejahatan pembisik yang bersembunyi."
+   },
+   "kataArab": [
+    {
+     "arab": "سَيَّارَة",
+     "rumi": "sayyarah",
+     "melayu": "kereta",
+     "english": "car"
+    },
+    {
+     "arab": "طَائِرَة",
+     "rumi": "ta’irah",
+     "melayu": "kapal terbang",
+     "english": "aeroplane"
+    },
+    {
+     "arab": "سَفِينَة",
+     "rumi": "safinah",
+     "melayu": "kapal",
+     "english": "ship"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Sebiji kurma",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:rumah,kurma",
+      "teks": "Seorang ibu dan dua anak perempuannya mengetuk pintu rumah Aisyah. Mereka lapar."
+     },
+     {
+      "petunjukGambar": "rumah:buahkurma",
+      "teks": "Aisyah mencari makanan, tetapi hanya ada sebiji kurma. Dia memberikannya kepada ibu itu."
+     },
+     {
+      "petunjukGambar": "rumah:duakurma",
+      "teks": "Ibu itu membelah kurma tersebut kepada dua untuk anak-anaknya. Dia sendiri tidak makan."
+     },
+     {
+      "petunjukGambar": "rumah:hati,pelita",
+      "teks": "Aisyah menceritakannya kepada Nabi ﷺ. Baginda menerangkan ganjaran besar bagi orang yang berbuat baik kepada anak perempuannya. (Riwayat al-Bukhari)"
+     }
+    ],
+    "pengajaran": "Pemberian kecil yang ikhlas tetap bernilai besar.",
+    "kuiz": {
+     "soalan": "Apa yang Aisyah berikan?",
+     "betul": "Sebiji kurma",
+     "salah": [
+      "Sebuku roti",
+      "Semangkuk susu"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Tiga bintang dan satu harapan",
+    "langkah": [
+     "Tulis tiga perkara yang kamu buat dengan baik.",
+     "Tulis satu perkara untuk diperbaiki.",
+     "Kongsi dengan ibu atau ayah."
+    ]
+   },
+   "soalanDiari": "Apa yang kamu mahu perbaiki esok?"
+  },
+  {
+   "hari": 27,
+   "tajuk": "Hidupkan malam",
+   "ilmu": "Nabi ﷺ lebih bersungguh-sungguh beribadah dalam 10 malam terakhir Ramadan. (Riwayat Muslim)",
+   "kuiz": {
+    "soalan": "Bila Nabi ﷺ lebih bersungguh beribadah?",
+    "betul": "10 malam terakhir Ramadan",
+    "salah": [
+     "Hari pertama sahaja",
+     "Selepas raya"
+    ]
+   },
+   "misiKebaikan": "Solat bersama keluarga malam ini",
+   "gameHarian": "sudoku",
+   "hafalan": {
+    "tajuk": "An-Nas, ayat 5",
+    "arab": "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ",
+    "rumi": "Allazi yuwaswisu fi sudurin nas",
+    "maksud": "Yang membisikkan kejahatan ke dalam hati manusia."
+   },
+   "kataArab": [
+    {
+     "arab": "قَمِيص",
+     "rumi": "qamis",
+     "melayu": "baju",
+     "english": "shirt"
+    },
+    {
+     "arab": "حِذَاء",
+     "rumi": "hiza’",
+     "melayu": "kasut",
+     "english": "shoes"
+    },
+    {
+     "arab": "حَقِيبَة",
+     "rumi": "haqibah",
+     "melayu": "beg",
+     "english": "bag"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Telaga Uthman",
+    "babak": [
+     {
+      "petunjukGambar": "kebun:telaga,rumah",
+      "teks": "Di Madinah, ada sebuah telaga bernama Rumah. Airnya perlu dibeli, dan orang miskin berasa susah."
+     },
+     {
+      "petunjukGambar": "kebun:telaga",
+      "teks": "Nabi ﷺ menggalakkan sahabat membelinya untuk orang Islam, dengan balasan yang lebih baik di syurga."
+     },
+     {
+      "petunjukGambar": "kebun:syiling,telaga",
+      "teks": "Uthman bin Affan membeli telaga itu dengan hartanya sendiri."
+     },
+     {
+      "petunjukGambar": "kebun:telaga,kurma",
+      "teks": "Dia membenarkan semua orang mengambil air secara percuma. Dia pun mengambil air seperti orang lain."
+     }
+    ],
+    "pengajaran": "Sedekah yang berterusan memberi manfaat kepada ramai orang.",
+    "kuiz": {
+     "soalan": "Apa yang Uthman buat dengan telaga itu?",
+     "betul": "Memberi orang ramai guna percuma",
+     "salah": [
+      "Menjual air dengan mahal",
+      "Menimbusnya"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Imam kecil",
+    "langkah": [
+     "Bentang sejadah untuk keluarga.",
+     "Bantu susun saf yang lurus.",
+     "Solat berjemaah bersama-sama."
+    ]
+   },
+   "soalanDiari": "Apa perkara paling seronok pada waktu malam Ramadan?"
+  },
+  {
+   "hari": 28,
+   "tajuk": "Kemas untuk raya",
+   "ilmu": "Islam menyukai kebersihan. Rumah dan diri yang bersih menyenangkan semua orang.",
+   "kuiz": {
+    "soalan": "Islam menyukai…",
+    "betul": "Kebersihan",
+    "salah": [
+     "Pembaziran",
+     "Sampah"
+    ]
+   },
+   "misiKebaikan": "Kemas bilik atau rak buku sendiri",
+   "gameHarian": "tangkap",
+   "hafalan": {
+    "tajuk": "An-Nas, ayat 6",
+    "arab": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ",
+    "rumi": "Minal jinnati wan nas",
+    "maksud": "Daripada kalangan jin dan manusia."
+   },
+   "kataArab": [
+    {
+     "arab": "سَاعَة",
+     "rumi": "sa‘ah",
+     "melayu": "jam",
+     "english": "clock"
+    },
+    {
+     "arab": "هَاتِف",
+     "rumi": "hatif",
+     "melayu": "telefon",
+     "english": "telephone"
+    },
+    {
+     "arab": "مِفْتَاح",
+     "rumi": "miftah",
+     "melayu": "kunci",
+     "english": "key"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Idea Salman",
+    "babak": [
+     {
+      "petunjukGambar": "kebun:rumah,masjid",
+      "teks": "Berita sampai ke Madinah bahawa tentera yang besar akan menyerang. Nabi ﷺ berbincang dengan sahabat."
+     },
+     {
+      "petunjukGambar": "kebun:cangkul",
+      "teks": "Salman al-Farisi mencadangkan supaya parit digali, seperti yang dilakukan di negerinya, Parsi."
+     },
+     {
+      "petunjukGambar": "parit:cangkul,batu",
+      "teks": "Semua orang menggali walaupun lapar dan sejuk. Nabi ﷺ turut mengangkat tanah bersama mereka."
+     },
+     {
+      "petunjukGambar": "parit:khemah,angin",
+      "teks": "Musuh tidak dapat menyeberang. Allah menghantar angin yang kuat dan mereka pun pulang."
+     }
+    ],
+    "pengajaran": "Dengar idea orang lain dan bekerja sebagai satu pasukan.",
+    "kuiz": {
+     "soalan": "Apakah idea Salman?",
+     "betul": "Menggali parit",
+     "salah": [
+      "Membina menara",
+      "Berpindah"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Misi bilik bersih",
+    "langkah": [
+     "Pilih satu rak atau laci.",
+     "Asingkan barang: simpan, derma atau buang.",
+     "Lap dan susun semula."
+    ]
+   },
+   "soalanDiari": "Apa yang kamu kemas hari ini?"
+  },
+  {
+   "hari": 29,
+   "tajuk": "Tunggu anak bulan",
+   "ilmu": "Selepas 29 hari, anak bulan Syawal dicerap. Kalau belum kelihatan, puasa digenapkan kepada 30 hari.",
+   "kuiz": {
+    "soalan": "Jika anak bulan belum kelihatan, puasa digenapkan kepada…",
+    "betul": "30 hari",
+    "salah": [
+     "28 hari",
+     "40 hari"
+    ]
+   },
+   "misiKebaikan": "Dengar pengumuman Hari Raya bersama keluarga",
+   "gameHarian": "padan",
+   "hafalan": {
+    "tajuk": "Takbir raya",
+    "arab": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ",
+    "rumi": "Allahu akbar, Allahu akbar, Allahu akbar",
+    "maksud": "Allah Maha Besar."
+   },
+   "kataArab": [
+    {
+     "arab": "سَمَاء",
+     "rumi": "sama’",
+     "melayu": "langit",
+     "english": "sky"
+    },
+    {
+     "arab": "أَرْض",
+     "rumi": "ard",
+     "melayu": "bumi",
+     "english": "earth"
+    },
+    {
+     "arab": "نُور",
+     "rumi": "nur",
+     "melayu": "cahaya",
+     "english": "light"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Hari kemaafan",
+    "babak": [
+     {
+      "petunjukGambar": "gurun:rumah,batu",
+      "teks": "Di Makkah, Nabi Muhammad ﷺ dan sahabat pernah disakiti dan dihalau dari rumah mereka."
+     },
+     {
+      "petunjukGambar": "gurun:unta,khemah",
+      "teks": "Pada bulan Ramadan tahun ke-8 Hijrah, baginda kembali bersama ribuan orang Islam."
+     },
+     {
+      "petunjukGambar": "gurun:kaabah",
+      "teks": "Baginda masuk dengan rendah hati. Patung-patung di sekeliling Kaabah dibuang."
+     },
+     {
+      "petunjukGambar": "senja:kaabah,hati",
+      "teks": "Penduduk Makkah takut akan dihukum, tetapi baginda memaafkan mereka."
+     }
+    ],
+    "pengajaran": "Orang yang hebat ialah orang yang mampu memaafkan.",
+    "kuiz": {
+     "soalan": "Bulan apakah peristiwa ini berlaku?",
+     "betul": "Ramadan",
+     "salah": [
+      "Syawal",
+      "Muharam"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Kad Hari Raya",
+    "langkah": [
+     "Lipat kertas menjadi kad.",
+     "Lukis ketupat atau pelita di depan.",
+     "Tulis ucapan untuk datuk, nenek atau guru."
+    ]
+   },
+   "soalanDiari": "Apa yang kamu akan rindu tentang Ramadan?"
+  },
+  {
+   "hari": 30,
+   "tajuk": "Syukur, kita berjaya!",
+   "ilmu": "1 Syawal ialah Hari Raya Aidilfitri. Kita tidak boleh berpuasa pada hari itu.",
+   "kuiz": {
+    "soalan": "Bolehkah berpuasa pada 1 Syawal?",
+    "betul": "Tidak boleh",
+    "salah": [
+     "Boleh",
+     "Wajib"
+    ]
+   },
+   "misiKebaikan": "Ucap terima kasih kepada keluarga",
+   "gameHarian": "betul",
+   "hafalan": {
+    "tajuk": "Doa kebaikan dunia dan akhirat (al-Baqarah, ayat 201)",
+    "arab": "رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةࣰ وَفِي ٱلۡأٓخِرَةِ حَسَنَةࣰ وَقِنَا عَذَابَ ٱلنَّارِ",
+    "rumi": "Rabbana atina fid dunya hasanah, wa fil akhirati hasanah, wa qina ‘azaban nar",
+    "maksud": "Wahai Tuhan kami, berilah kami kebaikan di dunia dan di akhirat, dan peliharalah kami daripada azab neraka."
+   },
+   "kataArab": [
+    {
+     "arab": "فَرَح",
+     "rumi": "farah",
+     "melayu": "kegembiraan",
+     "english": "joy"
+    },
+    {
+     "arab": "عِيد",
+     "rumi": "‘id",
+     "melayu": "hari raya",
+     "english": "festival"
+    },
+    {
+     "arab": "هَدِيَّة",
+     "rumi": "hadiyyah",
+     "melayu": "hadiah",
+     "english": "gift"
+    }
+   ],
+   "kisah": {
+    "tajuk": "Tiga sahabat dan batu besar",
+    "babak": [
+     {
+      "petunjukGambar": "ribut:gunung",
+      "teks": "Tiga orang musafir berteduh di dalam gua. Tiba-tiba, sebuah batu besar menutup pintunya."
+     },
+     {
+      "petunjukGambar": "gua:susu",
+      "teks": "Orang pertama menyebut kebaikannya kepada ibu bapa. Dia menunggu mereka bangun untuk memberi susu. Batu itu bergerak sedikit."
+     },
+     {
+      "petunjukGambar": "gua:batu,cahaya",
+      "teks": "Orang kedua pernah meninggalkan perbuatan dosa kerana takut kepada Allah. Batu itu bergerak lagi."
+     },
+     {
+      "petunjukGambar": "gunung:syiling,kambing",
+      "teks": "Orang ketiga menjaga upah pekerjanya dengan jujur. Batu itu terbuka dan mereka dapat keluar. (Riwayat al-Bukhari dan Muslim)"
+     }
+    ],
+    "pengajaran": "Amalan ikhlas yang tidak dilihat orang tetap dilihat Allah.",
+    "kuiz": {
+     "soalan": "Apa yang mereka sebut dalam doa?",
+     "betul": "Amalan ikhlas mereka",
+     "salah": [
+      "Harta mereka",
+      "Nama kawan mereka"
+     ]
+    }
+   },
+   "aktiviti": {
+    "tajuk": "Pentas kenangan",
+    "langkah": [
+     "Pilih tiga kenangan Ramadan terbaik.",
+     "Lukis atau ceritakan kepada keluarga.",
+     "Tetapkan satu tabiat baik untuk diteruskan."
+    ]
+   },
+   "soalanDiari": "Tabiat baik apa yang kamu mahu teruskan?"
+  }
+ ],
+ "game": {
+  "kodRahsia": [
+   "RAJIN",
+   "SABAR ITU INDAH",
+   "JOM SAHUR",
+   "JUJUR SELALU",
+   "SAYANG IBU DAN AYAH",
+   "BERKONGSI ITU SERONOK",
+   "BACA QURAN SETIAP HARI",
+   "KEBERSIHAN ITU PENTING",
+   "SOLAT PADA AWAL WAKTU",
+   "ILMU ITU CAHAYA HIDUP",
+   "HORMATI GURU DAN KAWAN",
+   "BERSYUKUR ATAS SEMUA NIKMAT"
+  ],
+  "cariKata": [
+   [
+    "ROTI",
+    "SUSU",
+    "MADU",
+    "NASI"
+   ],
+   [
+    "BUKU",
+    "PENSEL",
+    "KERUSI",
+    "MEJA"
+   ],
+   [
+    "KUCING",
+    "ARNAB",
+    "LEMBU",
+    "ITIK",
+    "AYAM"
+   ],
+   [
+    "MERAH",
+    "BIRU",
+    "HIJAU",
+    "KUNING",
+    "UNGU"
+   ],
+   [
+    "SUBUH",
+    "ZUHUR",
+    "ASAR",
+    "MAGHRIB",
+    "ISYAK"
+   ],
+   [
+    "SABAR",
+    "JUJUR",
+    "RAJIN",
+    "BERANI",
+    "ADIL"
+   ],
+   [
+    "KETUPAT",
+    "LEMANG",
+    "RENDANG",
+    "SATAY",
+    "KUIH"
+   ],
+   [
+    "ADAM",
+    "NUH",
+    "IBRAHIM",
+    "MUSA",
+    "ISA",
+    "YUSUF"
+   ],
+   [
+    "REJAB",
+    "SYAABAN",
+    "RAMADAN",
+    "SYAWAL",
+    "SAFAR"
+   ],
+   [
+    "RUKUK",
+    "SUJUD",
+    "TAKBIR",
+    "SALAM",
+    "NIAT",
+    "SAF"
+   ],
+   [
+    "GUNUNG",
+    "SUNGAI",
+    "LAUT",
+    "HUTAN",
+    "PANTAI",
+    "BUKIT"
+   ],
+   [
+    "ZAKAT",
+    "SEDEKAH",
+    "WAKAF",
+    "HADIAH",
+    "DERMA",
+    "INFAK"
+   ]
+  ],
+  "susunLangkah": [
+   {
+    "tajuk": "Pagi Ramadan",
+    "urutan": [
+     "Bangun sebelum Subuh",
+     "Makan sahur",
+     "Berhenti makan apabila masuk Subuh",
+     "Solat Subuh",
+     "Bersiap ke sekolah"
+    ]
+   },
+   {
+    "tajuk": "Berwuduk",
+    "urutan": [
+     "Berniat dan basuh muka",
+     "Basuh tangan hingga siku",
+     "Sapu sebahagian kepala",
+     "Basuh kaki hingga buku lali",
+     "Baca doa selepas wuduk"
+    ]
+   },
+   {
+    "tajuk": "Masa berbuka",
+    "urutan": [
+     "Dengar azan Maghrib",
+     "Berbuka dengan kurma atau air",
+     "Solat Maghrib",
+     "Makan malam",
+     "Solat Isyak",
+     "Solat Tarawih"
+    ]
+   },
+   {
+    "tajuk": "Waktu solat sehari",
+    "urutan": [
+     "Subuh",
+     "Zuhur",
+     "Asar",
+     "Maghrib",
+     "Isyak"
+    ]
+   },
+   {
+    "tajuk": "Satu rakaat solat",
+    "urutan": [
+     "Niat dan takbiratulihram",
+     "Baca Al-Fatihah",
+     "Rukuk",
+     "Iktidal",
+     "Sujud pertama",
+     "Duduk antara dua sujud",
+     "Sujud kedua"
+    ]
+   },
+   {
+    "tajuk": "Pagi Hari Raya",
+    "urutan": [
+     "Takbir pada malam raya",
+     "Mandi dan pakai baju bersih",
+     "Makan sedikit sebelum keluar",
+     "Solat sunat Hari Raya",
+     "Bersalaman dan bermaafan",
+     "Ziarah saudara-mara"
+    ]
+   },
+   {
+    "tajuk": "Bulan Hijrah 1 hingga 6",
+    "urutan": [
+     "Muharam",
+     "Safar",
+     "Rabiulawal",
+     "Rabiulakhir",
+     "Jamadilawal",
+     "Jamadilakhir"
+    ]
+   },
+   {
+    "tajuk": "Bulan Hijrah 7 hingga 12",
+    "urutan": [
+     "Rejab",
+     "Syaaban",
+     "Ramadan",
+     "Syawal",
+     "Zulkaedah",
+     "Zulhijah"
+    ]
+   },
+   {
+    "tajuk": "Kisah para nabi",
+    "urutan": [
+     "Nabi Adam",
+     "Nabi Nuh",
+     "Nabi Ibrahim",
+     "Nabi Yusuf",
+     "Nabi Musa",
+     "Nabi Isa",
+     "Nabi Muhammad ﷺ"
+    ]
+   },
+   {
+    "tajuk": "Surah pertama dalam al-Quran",
+    "urutan": [
+     "Al-Fatihah",
+     "Al-Baqarah",
+     "Ali ‘Imran",
+     "An-Nisa’",
+     "Al-Ma’idah",
+     "Al-An‘am"
+    ]
+   },
+   {
+    "tajuk": "Susunan surah pendek",
+    "urutan": [
+     "Al-‘Asr",
+     "Al-Fil",
+     "Quraisy",
+     "Al-Kauthar",
+     "An-Nasr",
+     "Al-Ikhlas",
+     "An-Nas"
+    ]
+   },
+   {
+    "tajuk": "Hidup Nabi Muhammad ﷺ",
+    "urutan": [
+     "Lahir di Makkah",
+     "Menerima wahyu pertama",
+     "Berhijrah ke Madinah",
+     "Perang Badar",
+     "Pembukaan Makkah",
+     "Haji terakhir"
+    ]
+   }
+  ],
+  "ejaJawi": [
+   {
+    "rumi": "ibu",
+    "jawi": "ايبو"
+   },
+   {
+    "rumi": "susu",
+    "jawi": "سوسو"
+   },
+   {
+    "rumi": "batu",
+    "jawi": "باتو"
+   },
+   {
+    "rumi": "roti",
+    "jawi": "روتي"
+   },
+   {
+    "rumi": "buku",
+    "jawi": "بوكو"
+   },
+   {
+    "rumi": "nasi",
+    "jawi": "ناسي"
+   },
+   {
+    "rumi": "baju",
+    "jawi": "باجو"
+   },
+   {
+    "rumi": "satu",
+    "jawi": "ساتو"
+   },
+   {
+    "rumi": "madu",
+    "jawi": "مادو"
+   },
+   {
+    "rumi": "hati",
+    "jawi": "هاتي"
+   },
+   {
+    "rumi": "biru",
+    "jawi": "بيرو"
+   },
+   {
+    "rumi": "rumah",
+    "jawi": "رومه"
+   },
+   {
+    "rumi": "bulan",
+    "jawi": "بولن"
+   },
+   {
+    "rumi": "ikan",
+    "jawi": "ايكن"
+   },
+   {
+    "rumi": "hutan",
+    "jawi": "هوتن"
+   },
+   {
+    "rumi": "awan",
+    "jawi": "اون"
+   },
+   {
+    "rumi": "buah",
+    "jawi": "بواه"
+   },
+   {
+    "rumi": "ayah",
+    "jawi": "ايه"
+   },
+   {
+    "rumi": "lembu",
+    "jawi": "لمبو"
+   },
+   {
+    "rumi": "jiran",
+    "jawi": "جيرن"
+   },
+   {
+    "rumi": "telur",
+    "jawi": "تلور"
+   },
+   {
+    "rumi": "tujuh",
+    "jawi": "توجوه"
+   },
+   {
+    "rumi": "sayur",
+    "jawi": "سايور"
+   },
+   {
+    "rumi": "enam",
+    "jawi": "انم"
+   },
+   {
+    "rumi": "kasut",
+    "jawi": "كاسوت"
+   },
+   {
+    "rumi": "hijau",
+    "jawi": "هيجاو"
+   },
+   {
+    "rumi": "kerusi",
+    "jawi": "كروسي"
+   },
+   {
+    "rumi": "adik",
+    "jawi": "اديق"
+   },
+   {
+    "rumi": "datuk",
+    "jawi": "داتوق"
+   },
+   {
+    "rumi": "kakak",
+    "jawi": "كاكق"
+   },
+   {
+    "rumi": "masjid",
+    "jawi": "مسجد"
+   },
+   {
+    "rumi": "sahur",
+    "jawi": "سحور"
+   },
+   {
+    "rumi": "sabar",
+    "jawi": "صبر"
+   },
+   {
+    "rumi": "iman",
+    "jawi": "ايمان"
+   },
+   {
+    "rumi": "syawal",
+    "jawi": "شوال"
+   },
+   {
+    "rumi": "takbir",
+    "jawi": "تكبير"
+   }
+  ],
+  "kumpulanKata": {
+   "haiwan": [
+    "kucing",
+    "lembu",
+    "itik",
+    "arnab",
+    "kuda",
+    "semut",
+    "unta",
+    "ayam"
+   ],
+   "makanan": [
+    "nasi",
+    "roti",
+    "satay",
+    "lemang",
+    "bubur",
+    "kuih",
+    "mi",
+    "ikan bakar"
+   ],
+   "sekolah": [
+    "pensel",
+    "buku",
+    "pemadam",
+    "pembaris",
+    "beg",
+    "krayon"
+   ],
+   "kerja": [
+    "lari",
+    "makan",
+    "tulis",
+    "baca",
+    "lompat",
+    "tidur",
+    "basuh",
+    "lukis"
+   ],
+   "sifat": [
+    "tinggi",
+    "cantik",
+    "rajin",
+    "panas",
+    "kecil",
+    "berani",
+    "lembut",
+    "cepat"
+   ],
+   "nama": [
+    "meja",
+    "sungai",
+    "guru",
+    "bola",
+    "rumah",
+    "hutan",
+    "kereta",
+    "bulan"
+   ],
+   "buah": [
+    "epal",
+    "oren",
+    "tembikai",
+    "kurma",
+    "pisang",
+    "betik",
+    "manggis",
+    "durian"
+   ],
+   "minuman": [
+    "air kosong",
+    "susu",
+    "teh",
+    "jus oren",
+    "air sirap",
+    "air kelapa"
+   ],
+   "terbang": [
+    "helang",
+    "merpati",
+    "lebah",
+    "rama-rama",
+    "nyamuk",
+    "pipit"
+   ],
+   "air": [
+    "ikan",
+    "sotong",
+    "udang",
+    "ketam",
+    "paus",
+    "obor-obor"
+   ],
+   "tumbuh": [
+    "pokok kelapa",
+    "bunga raya",
+    "rumput",
+    "padi",
+    "keladi",
+    "buluh"
+   ],
+   "benda": [
+    "kerusi",
+    "jam",
+    "cawan",
+    "kasut",
+    "payung",
+    "lampu"
+   ]
+  }
+ },
+ "kampung": [
+  {
+   "id": "rumah",
+   "nama": "Rumah Tok Wan",
+   "harga": 20
+  },
+  {
+   "id": "bunga",
+   "nama": "Taman bunga",
+   "harga": 15
+  },
+  {
+   "id": "oyen",
+   "nama": "Oyen si kucing",
+   "harga": 25
+  },
+  {
+   "id": "kelapa",
+   "nama": "Pokok kelapa",
+   "harga": 25
+  },
+  {
+   "id": "perigi",
+   "nama": "Perigi lama",
+   "harga": 30
+  },
+  {
+   "id": "pelita",
+   "nama": "Pelita buluh",
+   "harga": 35
+  },
+  {
+   "id": "ayam",
+   "nama": "Ayam dan anaknya",
+   "harga": 35
+  },
+  {
+   "id": "rambutan",
+   "nama": "Pokok rambutan",
+   "harga": 40
+  },
+  {
+   "id": "gerai",
+   "nama": "Gerai bazar",
+   "harga": 35
+  },
+  {
+   "id": "buai",
+   "nama": "Buaian tayar",
+   "harga": 45
+  },
+  {
+   "id": "basikal",
+   "nama": "Basikal",
+   "harga": 35
+  },
+  {
+   "id": "kolam",
+   "nama": "Kolam ikan",
+   "harga": 40
+  },
+  {
+   "id": "kambing",
+   "nama": "Kambing",
+   "harga": 35
+  },
+  {
+   "id": "wakaf",
+   "nama": "Wakaf",
+   "harga": 50
+  },
+  {
+   "id": "itik",
+   "nama": "Keluarga itik",
+   "harga": 40
+  },
+  {
+   "id": "lemang",
+   "nama": "Dapur lemang",
+   "harga": 50
+  },
+  {
+   "id": "beduk",
+   "nama": "Beduk",
+   "harga": 55
+  },
+  {
+   "id": "surau",
+   "nama": "Surau kampung",
+   "harga": 80
+  },
+  {
+   "id": "lampu",
+   "nama": "Lampu warna-warni",
+   "harga": 60
+  },
+  {
+   "id": "meja",
+   "nama": "Meja berbuka",
+   "harga": 70
+  },
+  {
+   "id": "perahu",
+   "nama": "Perahu",
+   "harga": 60
+  },
+  {
+   "id": "ketupat",
+   "nama": "Gerbang ketupat",
+   "harga": 75
+  },
+  {
+   "id": "bulan",
+   "nama": "Menara anak bulan",
+   "harga": 90
+  },
+  {
+   "id": "api",
+   "nama": "Bunga api raya",
+   "harga": 100
+  }
+ ]
+}
