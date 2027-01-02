@@ -3,7 +3,7 @@
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),R=f=>path.join(__dirname,f);
 (async()=>{const W=require('./app/watak.js'),bb=fs.readFileSync(R('app/babak.js'),'utf8'),km=fs.readFileSync(R('app/kampung.js'),'utf8');
  const B=new Function(bb.slice(bb.indexOf('const BND='),bb.indexOf('const TMP='))+';return BND')(),kb=Object.keys(B.semua),K=new Function(km.slice(km.indexOf('const KMP='),km.indexOf('const lkK='))+';return KMP')();
- const kerja=[...['adam','sofea','adamP','sofeaP','adamR','sofeaR','oyen','peti','petiBuka'].map(k=>['G',k,W[k],.35,8]),...Object.entries(W.ikon).map(([k,v])=>['I',k,v,.3,4]),...kb.map(k=>['B',k,B.semua[k],.65,11]),...Object.entries(K).filter(([,v])=>!/^(BND|OYEN)/.test(v[5])).map(([k,v])=>['K',k,v[5],.7,9])];
+ const kerja=[...['adam','sofea','adamP','sofeaP','adamR','sofeaR','oyen','peti','petiBuka'].map(k=>['G',k,W[k],.35,8]),...Object.entries(W.aksi).map(([k,v])=>['A',k,v,.35,8]),...Object.entries(W.ikon).map(([k,v])=>['I',k,v,.3,4]),...kb.map(k=>['B',k,B.semua[k],.65,11]),...Object.entries(K).filter(([,v])=>!/^(BND|OYEN)/.test(v[5])).map(([k,v])=>['K',k,v[5],.7,9])];
  const b=await chromium.launch(),p=await b.newPage();await p.setContent('<svg id="s" xmlns="http://www.w3.org/2000/svg"></svg>');
  const out=await p.evaluate(kerja=>{const S=document.getElementById('s'),NS='http://www.w3.org/2000/svg',f1=v=>{const s=(Math.round(v*10)/10).toString();return s.replace(/^(-?)0\./,'$1.')};
   const pecah=d=>{const T=d.match(/[a-zA-Z]|-?(?:\d*\.\d+|\d+)(?:e-?\d+)?/g),L=[];let i=0,c='',x=0,y=0,sx=0,sy=0,px=0,py=0,cur=null;const n=()=>+T[i++],bil={M:2,L:2,H:1,V:1,C:6,S:4,Q:4,T:2,A:7};
@@ -36,5 +36,5 @@ const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),R=f
        if(tt)r+=`<path d="${lic(L,1)}${lic(Rr,1)}" fill="${ink}" fill-rule="evenodd"${ox} data-k=""/>`;else r+=`<path d="${lic([...L.map((q,i)=>[q[0],q[1],q[2]||i==N-1||!i]),...Rr.reverse().map((q,i)=>[q[0],q[1],q[2]||i==N-1||!i])],1)}" fill="${ink}"${ox} data-k=""/>`}}}
     return r};
    const h=[...g.children].map(go).join('');g.remove();return[j,k,h]})},kerja);
- const O={G:{},I:{},B:{},K:{}};for(const[j,k,h]of out){if(/NaN|undefined/.test(h))console.log('RALAT',j,k);O[j][k]=h?`<g stroke="none">${h}</g>`:''}
- O.G.ikon=O.I;delete O.I;fs.writeFileSync(R('app/lukisan.json'),JSON.stringify(O));console.log('lukisan',out.length,Math.round(fs.statSync(R('app/lukisan.json')).size/1024)+' KB');await b.close()})();
+ const O={G:{},A:{},I:{},B:{},K:{}};for(const[j,k,h]of out){if(/NaN|undefined/.test(h))console.log('RALAT',j,k);O[j][k]=h?`<g stroke="none">${h}</g>`:''}
+ O.G.ikon=O.I;O.G.aksi=O.A;delete O.I;delete O.A;fs.writeFileSync(R('app/lukisan.json'),JSON.stringify(O));console.log('lukisan',out.length,Math.round(fs.statSync(R('app/lukisan.json')).size/1024)+' KB');await b.close()})();
